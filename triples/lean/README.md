@@ -18,6 +18,7 @@ In words: two finite sets of integers with the same size and the same distances 
 | --- | --- |
 | `Factorisation` | `Factorisation.ecart`, `memes_triplets`: algebra only; the link with sets is proved by hand |
 | `SeptTriplets` | `SeptTriplets.homometrique`, `triplets_eq`, `sept_triplets`: the family with seven |
+| `Brique` | `Brique.pavage`: the family with seven is a tiling with one gap (note 20) |
 | `TroisTriplets` | `TroisTriplets.un`, `deux`: 1 or 2 unmatched triples are impossible |
 | `Trois0` to `Trois3`, `Trois` | `Trois.trois_impossible`: 3 unmatched triples are impossible |
 | `Echelle1`, `Echelle2` | `Echelle.echelle`: the scale lemma |
@@ -28,7 +29,7 @@ In words: two finite sets of integers with the same size and the same distances 
 
 Run `gunzip -k trois.json.gz`, keep `trois.json` next to the files, then compile in this order:
 
-1. `Factorisation` and `SeptTriplets` (independent)
+1. `Factorisation`, `SeptTriplets` and `Brique` (independent)
 2. `Trois0`, `Trois1`, `Trois2`, `Trois3`, `Trois`
 3. `TroisTriplets`, `Parite`, `Quatre`
 4. `Echelle1`, `Echelle2`, `Echelle3`

@@ -26,7 +26,7 @@ flowchart TD
 | [Identical ends](notes/17_identical_ends.md) | English | Why 4 or 5 unmatched triples force 9 points |
 | [Six triples](notes/19_six_triples.md) | English | The computer search that gives at least 7 from 10 points up |
 | [Three-point factors](notes/18_three_point_factors.md) | English | Why pairs with 4 to 6 unmatched triples are made of two factors with three points |
-| [Why seven?](notes/20_why_seven.md) | English | Hypotheses: the family as a tiling with one gap |
+| [Why seven?](notes/20_why_seven.md) | English | The family is a tiling with one gap, why the 7 never moves, and some hypotheses |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
 | [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
 | [Bridges](notes/07_bridges_fr.md) | French | Ideas linking triples to other fields, several of them negative |
@@ -47,6 +47,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-8 | If m triples are unmatched, at least m(n−3)/4 quadruples are too | `WRITTEN_PROOF` | note 08 |
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
 | TRI-10 | From 10 points up, at least 7 triples are unmatched. Pairs with 4 to 6 have 9 points | `COMPUTED`: search with no bound on the size, exact certificates; not checked by others | note 19, [programs](computations/six_triples/README.md) |
+| TRI-23 | The family of TRI-4 is a tiling by {0, 1, 5} with one gap, for every n ≥ 10 | `LEAN_VERIFIED` for the identity | `Brique.pavage`, note 20 |
 | TRI-21 | From 10 points up, the family of TRI-4 is the only one with exactly 7, up to scaling | `CONJECTURE`; no exception known | main note |
 | TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
 | TRI-18 | Ends lemma: the sides of the unmatched triples generate all positions, starting from the two ends | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 30](computations/extended_search/README.md) | `Echelle.bouts`, note 16 |
