@@ -59,7 +59,7 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | Twins differ in at least 4 triples | ✅ Proved in Lean |
 | For every size from 10 points up, some twins differ in exactly 7 triples | ✅ Proved in Lean |
 | If all triples match, the sets are the same up to a shift or a flip | 📚 Already known |
-| From 10 points up, twins always differ in at least 7 triples | ❓ **Open.** True for every pair of length up to 29 |
+| From 10 points up, twins always differ in at least 7 triples | ❓ **Our conjecture, not proved.** Our computer search found no exception up to length 29 |
 
 **Want a challenge?** Prove that last line, or break it.
 
@@ -91,10 +91,12 @@ Everything you need for the main result is in English. Older working notes are i
 ## Please read this too
 
 - **No mathematician has reviewed this work yet.** Lean guarantees the exact statement in the file, nothing more.
-- **We do not claim it is new.** We searched and did not find the main results elsewhere, but a search can miss things.
+- **We do not claim it is new.** Others have listed homometric sets before, mostly on a circle. We found no earlier work that counts how many triples differ, but a search can miss things. [Our sources](BIBLIOGRAPHY.md).
 - **AI helped a lot.** Olivier Cedrati directed the work. Claude (Anthropic) and ChatGPT (OpenAI) wrote most of the proofs, code and notes, and checked each other.
 - **Found a mistake, a counterexample or a missing reference?** Please [open an issue](https://github.com/cedrati/homometrie/issues). It is the best help you can give.
 
 ## Cite and reuse
+
+**Keywords:** homometric sets · Z-related sets · turnpike problem · phase retrieval · triple correlation · 3-deck · combinatorics · discrete geometry · Lean 4 · Mathlib · formal verification · AI-assisted research
 
 By **Olivier Cedrati**, 2026. See [`CITATION.cff`](CITATION.cff). Code and Lean proofs: [Apache 2.0](LICENSE). Text and data: [CC BY 4.0](LICENSE-TEXT.md).

@@ -20,6 +20,17 @@
 | Rautenbach, Triesch, *Reconstruction up to isometries*, Discrete Mathematics 259 (2002), 331–336 | Unoriented triples determine a finite set on the line, up to a shift or a flip |
 | Radcliffe, Scott (1999) | Oriented triples determine a set on the line, up to a shift |
 
+| Keleti, Kolountzakis, *On the determination of sets by their triple correlation in finite cyclic groups* ([arXiv](https://arxiv.org/abs/math/0603415)) | When oriented triples do, or do not, determine a set on a circle |
+
+## Lists of homometric sets made by others
+
+| Reference | Scope |
+| --- | --- |
+| Jedrzejewski, Johnson, *The Structure of Z-related Sets* ([arXiv](https://arxiv.org/abs/1304.6608)) | Homometric sets on small circles, for music theory |
+| Erickson, Jones, *Homometric subsets of ℤₙ with cardinality 5* ([arXiv](https://arxiv.org/abs/2412.08997)) | All 5-point homometric sets on a circle |
+
+We found no list of this kind that also counts unmatched triples (searches of 22 and 23 December 2026, partly limited to abstracts and excerpts).
+
 The [main note](triples/notes/01_main_note.md) lists its own references, including the closest recent work we found.
 
 ## Tools from number theory

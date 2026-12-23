@@ -9,9 +9,14 @@ repository-code: "https://github.com/cedrati/homometrie"
 date-released: 2026-12-23
 keywords:
   - homometric sets
+  - turnpike problem
+  - phase retrieval
+  - triple correlation
   - combinatorics
+  - discrete geometry
   - reconstruction
   - Lean 4
+  - Mathlib
   - formal verification
 license:
   - Apache-2.0
