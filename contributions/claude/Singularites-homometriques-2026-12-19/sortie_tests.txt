@@ -1,0 +1,34 @@
+OK      T1 enum_k8_a.json : histogramme des dim K_σ (p1 = p2 = Q)
+OK      T1 enum_k8_a.json : nombre de K_σ distincts
+OK      T1 enum_k8_a.json : effectifs des K_σ de dimension maximale
+OK      T1 enum_k8_b.json : histogramme des dim K_σ (p1 = p2 = Q)
+OK      T1 enum_k8_b.json : nombre de K_σ distincts
+OK      T1 enum_k8_b.json : effectifs des K_σ de dimension maximale
+OK      T1 enum_k9_collision.json : histogramme des dim K_σ (p1 = p2 = Q)
+OK      T1 enum_k9_collision.json : nombre de K_σ distincts
+OK      T1 enum_k9_collision.json : effectifs des K_σ de dimension maximale
+OK      T1 enum_k9_degenerescence.json : histogramme des dim K_σ (p1 = p2 = Q)
+OK      T1 enum_k9_degenerescence.json : nombre de K_σ distincts
+OK      T1 enum_k9_degenerescence.json : effectifs des K_σ de dimension maximale
+OK      T1 enum_k9_mixte.json : histogramme des dim K_σ (p1 = p2 = Q)
+OK      T1 enum_k9_mixte.json : nombre de K_σ distincts
+OK      T1 enum_k9_mixte.json : effectifs des K_σ de dimension maximale
+OK      T2 k=8 [0, 1, 3, 4, 7, 8, 9, 13] : rang Φ = 11, dim ker Φ = 5
+OK      T2 k=8 [0, 1, 3, 4, 7, 8, 9, 13] : rangs M_σ = 12, dim K_σ = 4
+OK      T2 k=8 [0, 1, 3, 4, 7, 8, 9, 13] : K1∩K2 = <1_A,1_B,(A,B)>, K1+K2 = ker Φ
+OK      T2 k=8 [0, 1, 3, 4, 7, 9, 10, 14] : rang Φ = 11, dim ker Φ = 5
+OK      T2 k=8 [0, 1, 3, 4, 7, 9, 10, 14] : rangs M_σ = 12, dim K_σ = 4
+OK      T2 k=8 [0, 1, 3, 4, 7, 9, 10, 14] : K1∩K2 = <1_A,1_B,(A,B)>, K1+K2 = ker Φ
+OK      T2 premier cas : |L| = 12, c = 1
+OK      T3 collision pure : branches 4,4, ∩ = 3, somme = 5 = dim ker Φ
+OK      T3 dégénérescence pure : une branche de dim 4 < dim ker Φ = 5, obstruction d'ordre 2 non nulle
+OK      T3 mixte : somme des branches 5 < dim ker Φ = 6
+OK      T4 k6 : toutes lisses
+OK      T4 k7 : toutes lisses
+OK      T4 k8 : concordance avec la PR #42
+OK      T4 k9 : concordance avec la PR #42
+OK      T4 k10 : concordance avec la PR #42
+OK      T4 encadrement max_ℓ ≤ excès ≤ Σ_ℓ
+OK      T4 (≥ 2 branches) ⇔ excès de collision > 0
+OK      T4 excès = excès non réduit + excès de collision
+échecs : 0

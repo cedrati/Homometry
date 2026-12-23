@@ -1,0 +1,27 @@
+(a) formes distinctes (au signe près) : 16 ; profil formel {2: 5, 1: 11} ; |R'| = 35
+    saturation de E_F1 = (1_A,1_B,U,C) : pgcd des mineurs 4x4 = 1
+    point générique t = 20 : {'F1 (réseau égal)': 32}
+(b) rapports spéciaux :
+    t = -11    : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 32}
+    t = -10    : {'propre, rang 3, réseau égal': 160, 'F1 (réseau égal)': 32}
+    t = -9     : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 160}
+    t = -8     : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 352}
+    t = -7     : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 1120}
+    t = -6     : {'propre, rang 3, réseau égal': 3424, 'F1 (réseau égal)': 32}
+    t = -9/2   : {'propre, rang 3, réseau égal': 32, 'F1 (réseau égal)': 32}
+    t = -7/2   : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 32}
+    t = -5/2   : {'propre, rang 3, réseau égal': 160, 'F1 (réseau égal)': 32}
+    t = -3/2   : {'propre, rang 3, réseau égal': 352, 'F1 (réseau égal)': 32}
+    t = -1/2   : {'propre, rang 3, réseau égal': 544, 'F1 (réseau égal)': 32}
+    t = 3/2    : {'propre, rang 3, réseau égal': 544, 'F1 (réseau égal)': 32}
+    t = 5/2    : {'propre, rang 3, réseau égal': 352, 'F1 (réseau égal)': 32}
+    t = 7/2    : {'propre, rang 3, réseau égal': 160, 'F1 (réseau égal)': 32}
+    t = 9/2    : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 32}
+    t = 11/2   : {'propre, rang 3, réseau égal': 32, 'F1 (réseau égal)': 32}
+    t = 7      : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 3424}
+    t = 8      : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 1120}
+    t = 9      : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 352}
+    t = 10     : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 160}
+    t = 11     : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 160}
+    t = 12     : {'F1 (réseau égal)': 32, 'propre, rang 3, réseau égal': 32}
+rapports admissibles non triviaux : 22 ; appariements hors F1 / propres non saturés : 0

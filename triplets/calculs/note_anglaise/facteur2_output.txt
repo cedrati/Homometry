@@ -1,0 +1,8 @@
+DP=3 L<=48 facteurs 9 interrompus 0 paires 46442382 dont n>=10 46440534 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:68 m8:2 m9:0 m10:62 m11:10 m12:2870 | m=7: famille 68, autres 0
+DP=4 L<=56 facteurs 33 interrompus 0 paires 231286250 dont n>=10 231284934 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:0 m8:2 m9:0 m10:106 m11:0 m12:2072 | m=7: famille 0, autres 0
+DP=5 L<=52 facteurs 108 interrompus 0 paires 128491786 dont n>=10 128488820 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:44 m8:12 m9:2 m10:124 m11:4 m12:2998 | m=7: famille 44, autres 0
+DP=6 L<=50 facteurs 342 interrompus 0 paires 50526948 dont n>=10 50523608 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:22 m8:14 m9:0 m10:186 m11:54 m12:2512 | m=7: famille 22, autres 0
+DP=7 L<=44 facteurs 1053 interrompus 0 paires 4267178 dont n>=10 4265208 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:4 m8:18 m9:2 m10:92 m11:14 m12:1136 | m=7: famille 4, autres 0
+DP=8 L<=42 facteurs 3213 interrompus 0 paires 1690866 dont n>=10 1688434 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:8 m8:16 m9:0 m10:164 m11:36 m12:1722 | m=7: famille 8, autres 0
+DP=9 L<=40 facteurs 9720 interrompus 0 paires 888784 dont n>=10 886068 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:4 m8:22 m9:0 m10:112 m11:12 m12:1176 | m=7: famille 4, autres 0
+DP=10 L<=36 facteurs 29322 interrompus 0 paires 191152 dont n>=10 189688 | n>=10, histogramme: m0:0 m1:0 m2:0 m3:0 m4:0 m5:0 m6:0 m7:4 m8:2 m9:0 m10:88 m11:24 m12:816 | m=7: famille 4, autres 0

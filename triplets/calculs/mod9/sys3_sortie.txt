@@ -1,0 +1,15 @@
+formule exacte verifiee sur la paire a 9 points : True
+m4 (9 points) echelle 1 diametre 11 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+m4 (9 points) echelle 2 diametre 22 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+m4 b echelle 1 diametre 13 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+m4 b echelle 2 diametre 26 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+m4 c echelle 1 diametre 14 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+m4 c echelle 2 diametre 28 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+m7 famille n=10 echelle 1 diametre 15 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+m7 famille n=10 echelle 2 diametre 30 : n compatibles (5..30) : [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+real	0m58.230s
+user	0m57.982s
+sys	0m0.045s
+
+[exited with code 0]

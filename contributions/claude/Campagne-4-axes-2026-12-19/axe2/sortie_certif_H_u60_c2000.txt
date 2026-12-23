@@ -1,0 +1,5 @@
+méthode A : produit FG : 13 groupes (y compris coefficient nul)
+méthode A : produit F#G : 13 groupes (y compris coefficient nul)
+méthode A : 12 rapports exceptionnels : 0/1 -1/1 -2/1 1/1 2/1 3/1 -3/1 -4/1 -5/1 4/1 5/1 6/1
+méthode B : u<=60 |c|<=2000 : couples=146447 admissibles=146434 violations=12 violations admissibles=0
+méthode B : rapports rencontrés : -5/1 -4/1 -3/1 -2/1 -1/1 0/1 1/1 2/1 3/1 4/1 5/1 6/1

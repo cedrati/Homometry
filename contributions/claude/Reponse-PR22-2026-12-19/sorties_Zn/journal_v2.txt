@@ -1,0 +1,28 @@
+boite 6x3x2 : 2995251 ensembles normalises de rang 3
+  (8 s)
+v2_6_3_2.txt : fibres non triviales = 0 (classes 0) ; non-F1 ou >=3 classes = 0
+boite 4x3x3 : 3419360 ensembles normalises de rang 3
+  (9 s)
+v2_4_3_3.txt : fibres non triviales = 0 (classes 0) ; non-F1 ou >=3 classes = 0
+boite 18x2x1 : 1471656 ensembles normalises de rang 2
+  (3 s)
+v2_18_2_1.txt : fibres non triviales = 37 (classes 74) ; non-F1 ou >=3 classes = 0
+boite 20x2x1 : 2984520 ensembles normalises de rang 2
+  (7 s)
+v2_20_2_1.txt : fibres non triviales = 51 (classes 102) ; non-F1 ou >=3 classes = 0
+boite 5x4x2 : 6733111 ensembles normalises de rang 3
+  (17 s)
+v2_5_4_2.txt : fibres non triviales = 0 (classes 0) ; non-F1 ou >=3 classes = 0
+boite 4x4x3 : 27549914 ensembles normalises de rang 3
+  (73 s)
+v2_4_4_3.txt : fibres non triviales = 0 (classes 0) ; non-F1 ou >=3 classes = 0
+boite 14x3x1 : 5535192 ensembles normalises de rang 2
+  (14 s)
+v2_14_3_1.txt : fibres non triviales = 42 (classes 84) ; non-F1 ou >=3 classes = 0
+boite 10x4x1 : 4574154 ensembles normalises de rang 2
+  (12 s)
+v2_10_4_1.txt : fibres non triviales = 24 (classes 48) ; non-F1 ou >=3 classes = 0
+boite 8x5x1 : 4868948 ensembles normalises de rang 2
+  (12 s)
+v2_8_5_1.txt : fibres non triviales = 16 (classes 32) ; non-F1 ou >=3 classes = 0
+FINI

@@ -1,0 +1,57 @@
+Commande : sha256sum -c EMPREINTES_SHA256.txt (copie propre tmp.oKw7OpmLRf, 2026-12-19T17:37:14Z)
+RAPPORT_DUALITE_STRESS_DEFORMATION.md: OK
+REPRODUIRE.sh: OK
+RESULTATS_REPRODUCTION.md: OK
+bilan_dualite.py: OK
+comparer_json.py: OK
+complements.py: OK
+contre_exemples_k.py: OK
+controle_rapide_vs_lent.py: OK
+dapp_independant.py: OK
+deps/noyau_theta.py: OK
+deps/z7b_6_112.txt: OK
+dualite.py: OK
+f1_chambres.py: OK
+fibres_ambigues_k7_D26_45.json: OK
+journal_ce_k6.txt: OK
+journal_ce_k8.txt: OK
+journal_complements_109.txt: OK
+journal_complements_z7b.txt: OK
+journal_dualite_109.txt: OK
+journal_dualite_z7b_46_60.txt: OK
+journal_f1_chambres.txt: OK
+journal_lissite_k10_D20.txt: OK
+journal_lissite_k6_D40.txt: OK
+journal_lissite_k8_D24.txt: OK
+journal_lissite_k9_D22.txt: OK
+journal_reproduction_envpropre.txt: OK
+lissite_rapide.py: OK
+resultats_109.json: OK
+resultats_complements_109.json: OK
+resultats_complements_z7b_46_60.json: OK
+resultats_contre_exemples_k4_D30.json: OK
+resultats_contre_exemples_k5_D26.json: OK
+resultats_contre_exemples_k6_D28.json: OK
+resultats_contre_exemples_k8_D20.json: OK
+resultats_dualite_109.json: OK
+resultats_dualite_z7b_46_60.json: OK
+resultats_f1_chambres.json: OK
+resultats_graphes_transport_109.json: OK
+resultats_lissite_k10_D20.json: OK
+resultats_lissite_k5_D40.json: OK
+resultats_lissite_k6_D40.json: OK
+resultats_lissite_k8_D24.json: OK
+resultats_lissite_k9_D22.json: OK
+resultats_sporadiques_base.json: OK
+resultats_verif_contre_exemples.json: OK
+sortie_bilan_complements.txt: OK
+sortie_bilan_dualite.txt: OK
+sortie_controle_rapide_vs_lent.txt: OK
+sortie_f1_chambres.txt: OK
+sortie_sporadiques_base.txt: OK
+sortie_verif_contre_exemples.txt: OK
+sporadiques_base.py: OK
+verif_contre_exemples.py: OK
+code=0
+SHA-256 du manifeste : 77692221c6ad59a3222a74cfdef73ab5c734620b2881566b918fdf16d5469918
+Note : ce fichier de vérification et le manifeste lui-même sont exclus du manifeste (ils ne peuvent pas s'y inclure) ; le rapport mentionne seulement l'exclusion du manifeste — précision apportée ici.

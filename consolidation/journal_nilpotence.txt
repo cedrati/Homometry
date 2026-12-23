@@ -1,0 +1,91 @@
+{"cas": "k9_0_1_2_3_4_6_7_8_11", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_2_3_5_7_8_11_12", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 3, "dim_Sym2": 6, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2, 2, 2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_6_7_8_9_13", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_2_5_6_7_9_11_14", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_8_9_11_14", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_2_3_6_7_9_12_15", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_9_10_12_15", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_2_3_7_9_12_14_16", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_10_11_13_16", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_4_5_7_9_10_11_16", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_11_12_14_17", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_2_3_5_6_9_11_12_17", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_12_13_15_18", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_13_14_16_19", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_2_5_6_7_11_12_13_19", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_14_15_17_20", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 2, "dim_Sym2": 3, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2, 2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_15_16_18_21", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_9_10_12_19_21", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_2_6_7_9_12_13_15_21", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_7_16_17_19_22", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_1_3_4_9_10_13_18_22", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k9_0_2_4_6_8_12_14_16_22", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_5_7_8_9_11_14", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 1, "J1_carre_dans_I2": false, "exposants_generateurs": [3], "exposant_generique": 3, "exposant_max_J1": 3, "indice_nilradical_Singular": 3}
+{"cas": "k10_0_1_2_3_4_7_8_11_13_15", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_5_6_7_11_12_15", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_5_8_9_11_14_15", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 2, "dim_Sym2": 3, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2, 2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_5_6_7_8_10_12_15", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 2, "dim_Sym2": 3, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2, 2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_5_6_7_9_11_12_15", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_5_8_11_12_15_16", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_2_3_4_6_8_9_11_12_16", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_4_7_8_10_14_17", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_7_8_10_13_15_17", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_7_9_10_12_16_17", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_3_4_5_8_11_12_14_17", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_2_3_5_6_8_10_11_12_17", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_4_8_10_14_16_18", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 2, "dim_Sym2": 3, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2, 2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_4_9_10_13_17_18", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_7_9_12_13_17_18", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_4_5_9_11_12_13_18", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_3_4_6_9_10_11_12_18", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_2_3_4_8_11_14_15_19", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_1_3_6_7_8_12_14_15_19", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 2, "dim_Sym2": 3, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2, 2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_2_3_4_5_7_12_13_16_19", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_2_3_5_6_8_11_12_14_19", "type_PR43": "mixte", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_2_3_5_7_9_12_14_15_19", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+{"cas": "k10_0_2_3_4_6_8_12_15_16_20", "type_PR43": "dégénérescence pure (non réduit)", "dim_J1": 1, "dim_Sym2": 1, "rang_Sym2_vers_S2_mod_I2": 0, "J1_carre_dans_I2": true, "exposants_generateurs": [2], "exposant_generique": 2, "exposant_max_J1": 2, "indice_nilradical_Singular": 2}
+BILAN {
+ "cas": 46,
+ "dim_J1": {
+  "1": 40,
+  "3": 1,
+  "2": 5
+ },
+ "J1_carre_dans_I2": 45,
+ "rang_Sym2_pour_dimJ1_sup_1": [
+  [
+   "k9_0_1_2_3_5_7_8_11_12",
+   3,
+   0
+  ],
+  [
+   "k9_0_1_3_4_7_14_15_17_20",
+   2,
+   0
+  ],
+  [
+   "k10_0_1_2_3_5_8_9_11_14_15",
+   2,
+   0
+  ],
+  [
+   "k10_0_1_2_5_6_7_8_10_12_15",
+   2,
+   0
+  ],
+  [
+   "k10_0_1_2_3_4_8_10_14_16_18",
+   2,
+   0
+  ],
+  [
+   "k10_0_1_3_6_7_8_12_14_15_19",
+   2,
+   0
+  ]
+ ],
+ "triplets_expgen_expmax_indice": {
+  "2,2,2": 45,
+  "3,3,3": 1
+ }
+}

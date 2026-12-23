@@ -1,0 +1,2 @@
+ensembles de la liste z7b (chacun appartient à une paire non triviale) : 2070 {'OK': 2070}
+7-ensembles aléatoires de [0,29] : {'N irréductible ou 1': 2995, 'OK': 5}

@@ -1,0 +1,416 @@
+{
+ "S1": {
+  "A": [
+   0,
+   4,
+   5,
+   8,
+   10,
+   15,
+   17
+  ],
+  "B": [
+   0,
+   2,
+   4,
+   7,
+   11,
+   12,
+   17
+  ],
+  "nb_longueurs": 15,
+  "multiplicites": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dim_W_commun": 4,
+  "rang_Phi": 11,
+  "dim_ker_Phi": 3,
+  "maxwell_collapse": true,
+  "nb_appariements": 96,
+  "hist_dim_K_sigma": {
+   "3": 96
+  },
+  "dim_K_max": 3,
+  "nb_sous_espaces_K_max_distincts": 1,
+  "nb_sigma_max": 96,
+  "dim_K_somme": 3,
+  "dim_K_inter": 3,
+  "K_somme_egal_ker_Phi": true,
+  "tout_K_sigma_dans_ker_Phi": true,
+  "choix": [
+   {
+    "degF": 9,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   },
+   {
+    "degF": 8,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   }
+  ],
+  "dim_somme_V_fact": 3,
+  "somme_V_egal_K_somme": true,
+  "somme_K_max_egal_somme_V": true,
+  "D_fact": 1,
+  "formule": true,
+  "V_max_egal_ker_Phi": true,
+  "K_max_unique_egal_ker_Phi": true
+ },
+ "S2": {
+  "A": [
+   0,
+   1,
+   7,
+   9,
+   11,
+   12,
+   15
+  ],
+  "B": [
+   0,
+   1,
+   3,
+   4,
+   9,
+   11,
+   15
+  ],
+  "nb_longueurs": 14,
+  "multiplicites": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dim_W_commun": 3,
+  "rang_Phi": 11,
+  "dim_ker_Phi": 3,
+  "maxwell_collapse": true,
+  "nb_appariements": 128,
+  "hist_dim_K_sigma": {
+   "3": 128
+  },
+  "dim_K_max": 3,
+  "nb_sous_espaces_K_max_distincts": 1,
+  "nb_sigma_max": 128,
+  "dim_K_somme": 3,
+  "dim_K_inter": 3,
+  "K_somme_egal_ker_Phi": true,
+  "tout_K_sigma_dans_ker_Phi": true,
+  "choix": [
+   {
+    "degF": 12,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   },
+   {
+    "degF": 3,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   }
+  ],
+  "dim_somme_V_fact": 3,
+  "somme_V_egal_K_somme": true,
+  "somme_K_max_egal_somme_V": true,
+  "D_fact": 1,
+  "formule": true,
+  "V_max_egal_ker_Phi": true,
+  "K_max_unique_egal_ker_Phi": true
+ },
+ "S3": {
+  "A": [
+   0,
+   3,
+   5,
+   7,
+   10,
+   11,
+   12
+  ],
+  "B": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   11,
+   12
+  ],
+  "nb_longueurs": 12,
+  "multiplicites": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dim_W_commun": 1,
+  "rang_Phi": 11,
+  "dim_ker_Phi": 3,
+  "maxwell_collapse": true,
+  "nb_appariements": 1728,
+  "hist_dim_K_sigma": {
+   "3": 1728
+  },
+  "dim_K_max": 3,
+  "nb_sous_espaces_K_max_distincts": 1,
+  "nb_sigma_max": 1728,
+  "dim_K_somme": 3,
+  "dim_K_inter": 3,
+  "K_somme_egal_ker_Phi": true,
+  "tout_K_sigma_dans_ker_Phi": true,
+  "choix": [
+   {
+    "degF": 5,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   },
+   {
+    "degF": 7,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   }
+  ],
+  "dim_somme_V_fact": 3,
+  "somme_V_egal_K_somme": true,
+  "somme_K_max_egal_somme_V": true,
+  "D_fact": 1,
+  "formule": true,
+  "V_max_egal_ker_Phi": true,
+  "K_max_unique_egal_ker_Phi": true
+ },
+ "S4": {
+  "A": [
+   0,
+   2,
+   7,
+   8,
+   9,
+   12,
+   15
+  ],
+  "B": [
+   0,
+   5,
+   6,
+   8,
+   12,
+   13,
+   15
+  ],
+  "nb_longueurs": 13,
+  "multiplicites": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dim_W_commun": 2,
+  "rang_Phi": 11,
+  "dim_ker_Phi": 3,
+  "maxwell_collapse": true,
+  "nb_appariements": 384,
+  "hist_dim_K_sigma": {
+   "3": 384
+  },
+  "dim_K_max": 3,
+  "nb_sous_espaces_K_max_distincts": 1,
+  "nb_sigma_max": 384,
+  "dim_K_somme": 3,
+  "dim_K_inter": 3,
+  "K_somme_egal_ker_Phi": true,
+  "tout_K_sigma_dans_ker_Phi": true,
+  "choix": [
+   {
+    "degF": 7,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   },
+   {
+    "degF": 8,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   }
+  ],
+  "dim_somme_V_fact": 3,
+  "somme_V_egal_K_somme": true,
+  "somme_K_max_egal_somme_V": true,
+  "D_fact": 1,
+  "formule": true,
+  "V_max_egal_ker_Phi": true,
+  "K_max_unique_egal_ker_Phi": true
+ },
+ "S5": {
+  "A": [
+   0,
+   3,
+   4,
+   6,
+   11,
+   15,
+   16
+  ],
+  "B": [
+   0,
+   1,
+   4,
+   5,
+   11,
+   13,
+   16
+  ],
+  "nb_longueurs": 15,
+  "multiplicites": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dim_W_commun": 4,
+  "rang_Phi": 11,
+  "dim_ker_Phi": 3,
+  "maxwell_collapse": true,
+  "nb_appariements": 64,
+  "hist_dim_K_sigma": {
+   "3": 64
+  },
+  "dim_K_max": 3,
+  "nb_sous_espaces_K_max_distincts": 1,
+  "nb_sigma_max": 64,
+  "dim_K_somme": 3,
+  "dim_K_inter": 3,
+  "K_somme_egal_ker_Phi": true,
+  "tout_K_sigma_dans_ker_Phi": true,
+  "choix": [
+   {
+    "degF": 9,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   },
+   {
+    "degF": 7,
+    "dim_V_fact": 3,
+    "d_fact": 1,
+    "V_dans_ker_Phi": true,
+    "V_egal_un_K_sigma_max": true,
+    "V_egal_un_K_sigma": true,
+    "V_egal_K_inter": true,
+    "V_contient_K_inter": true,
+    "codim_V_dans_ker_Phi": 0
+   }
+  ],
+  "dim_somme_V_fact": 3,
+  "somme_V_egal_K_somme": true,
+  "somme_K_max_egal_somme_V": true,
+  "D_fact": 1,
+  "formule": true,
+  "V_max_egal_ker_Phi": true,
+  "K_max_unique_egal_ker_Phi": true
+ }
+}

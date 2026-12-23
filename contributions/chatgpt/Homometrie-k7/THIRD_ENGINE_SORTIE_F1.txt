@@ -1,0 +1,28 @@
+R' candidate ratios: 35
+F1 basis unit minor (1-based columns): (1, 2, 5, 8) det= 1
+Generic matchings: {('F1', 10): 32}
+t=  -11: {('F1', 10): 32, ('special', 11): 32}; unit minor cols=(1, 2, 8), det=-1
+t=  -10: {('special', 11): 160, ('F1', 10): 32}; unit minor cols=(1, 2, 8), det=-1
+t=   -9: {('F1', 10): 32, ('special', 11): 160}; unit minor cols=(1, 2, 8), det=-1
+t=   -8: {('F1', 10): 32, ('special', 11): 352}; unit minor cols=(1, 2, 8), det=-1
+t=   -7: {('F1', 10): 32, ('special', 11): 1120}; unit minor cols=(1, 2, 8), det=-1
+t=   -6: {('special', 11): 3424, ('F1', 10): 32}; unit minor cols=(1, 2, 8), det=-1
+t= -9/2: {('special', 11): 32, ('F1', 10): 32}; unit minor cols=(1, 7, 8), det=-1
+t= -7/2: {('F1', 10): 32, ('special', 11): 32}; unit minor cols=(1, 8, 13), det=1
+t= -5/2: {('special', 11): 160, ('F1', 10): 32}; unit minor cols=(1, 9, 14), det=-1
+t= -3/2: {('special', 11): 352, ('F1', 10): 32}; unit minor cols=(1, 6, 8), det=1
+t= -1/2: {('special', 11): 544, ('F1', 10): 32}; unit minor cols=(1, 5, 8), det=1
+t=  3/2: {('special', 11): 544, ('F1', 10): 32}; unit minor cols=(1, 10, 13), det=1
+t=  5/2: {('special', 11): 352, ('F1', 10): 32}; unit minor cols=(1, 9, 12), det=-1
+t=  7/2: {('special', 11): 160, ('F1', 10): 32}; unit minor cols=(1, 9, 12), det=1
+t=  9/2: {('F1', 10): 32, ('special', 11): 32}; unit minor cols=(1, 10, 12), det=-1
+t= 11/2: {('special', 11): 32, ('F1', 10): 32}; unit minor cols=(1, 10, 12), det=1
+t=    7: {('F1', 10): 32, ('special', 11): 3424}; unit minor cols=(1, 2, 8), det=-1
+t=    8: {('F1', 10): 32, ('special', 11): 1120}; unit minor cols=(1, 2, 8), det=-1
+t=    9: {('F1', 10): 32, ('special', 11): 352}; unit minor cols=(1, 2, 8), det=-1
+t=   10: {('F1', 10): 32, ('special', 11): 160}; unit minor cols=(1, 2, 8), det=-1
+t=   11: {('F1', 10): 32, ('special', 11): 160}; unit minor cols=(1, 2, 8), det=-1
+t=   12: {('F1', 10): 32, ('special', 11): 32}; unit minor cols=(1, 2, 8), det=-1
+Admissible nontrivial special ratios: 22
+Total special matchings checked: 13440
+All checks passed; no matching outside F1 / its special dilation.

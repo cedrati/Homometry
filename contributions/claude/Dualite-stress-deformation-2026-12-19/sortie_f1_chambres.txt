@@ -1,0 +1,9 @@
+critique 12 |L| 15 c 5 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 13 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+valeurs critiques : 35 ; points calculés : 58 ; exclus : [('-5', 'collision'), ('-4', 'collision'), ('-3', 'triviale'), ('-2', 'collision'), ('-1', 'collision'), ('0', 'collision'), ('1/2', 'triviale'), ('1', 'collision'), ('2', 'collision'), ('3', 'collision'), ('4', 'triviale'), ('5', 'collision'), ('6', 'collision')]
+  maxwell_collapse            : 58 / 58
+  formule                     : 58 / 58
+  K_max_unique_egal_ker_Phi   : 58 / 58
+  V_max_egal_ker_Phi          : 58 / 58
+  K_somme_egal_ker_Phi        : 58 / 58
+  tout_K_sigma_dans_ker_Phi   : 58 / 58

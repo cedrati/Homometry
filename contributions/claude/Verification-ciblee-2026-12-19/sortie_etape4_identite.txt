@@ -1,0 +1,3 @@
+F1 (1,13)                    appariements réalisés = 32 ; identité exacte vérifiée pour 32
+F1 spécial t=7               appariements réalisés = 3456 ; identité exacte vérifiée pour 3456
+sporadique S3                appariements réalisés = 1728 ; identité exacte vérifiée pour 1728

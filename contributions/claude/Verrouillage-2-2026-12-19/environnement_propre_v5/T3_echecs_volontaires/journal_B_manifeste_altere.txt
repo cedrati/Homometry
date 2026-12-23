@@ -1,0 +1,3 @@
+DIFFÉRENCES d'empreintes : voir DIFF_EMPREINTES.txt
+BILAN v5 : partie A non exécutée ; partie B ÉCHEC
+CODE 2

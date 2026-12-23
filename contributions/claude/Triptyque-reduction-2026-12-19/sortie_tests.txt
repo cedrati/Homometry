@@ -1,0 +1,15 @@
+OK      90 paires singulières dans les corpus bornés de la PR #43
+OK      A.1 nombre de branches des singuliers : 1:35, 2:49, 3:5, 4:1
+OK      triptyque : E_total = E_collision + E_tangent (1776 paires)
+OK      E_collision > 0 ⇔ ≥ 2 branches (1776 paires)
+OK      E_tangent > 0 ⇒ non réduit (critère de réduction)
+OK      critère de réduction (fonction de Hilbert) = test des puissances (s = 1)
+OK      collisions pures : toutes réduites (44)
+OK      aucun point non réduit sans défaut tangent dans le corpus
+OK      I_d ⊆ J_d contrôlé (assertion du moteur) et dim I_d ≤ dim J_d
+OK      quadriques suffisantes ensemblistement : 90/90 certificats
+OK      I = I_≤2 (schéma défini par les quadriques) : 90/90
+OK      nilpotence du défaut tangent : [2] × 45, [3] × 1, sans défaut × 44
+OK      cohérence : nilpotence ≥ 2 ⇔ E_tangent > 0
+OK      exemple abstrait (x²y, xy²) vérifié
+échecs : 0

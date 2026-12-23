@@ -1,0 +1,14 @@
+{
+ "bilan": {
+  "k": 5,
+  "Dmax": 26,
+  "paires": 0,
+  "traitees": 0,
+  "ignorees": 0,
+  "I": 0,
+  "R": 0,
+  "Rprime": 0,
+  "d_app": {}
+ },
+ "paires": []
+}

@@ -1,0 +1,282 @@
+[
+ {
+  "A": [
+   0,
+   7,
+   11,
+   13,
+   15,
+   18,
+   29
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   3,
+   9,
+   15,
+   17,
+   20,
+   28
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   1,
+   11,
+   24,
+   30,
+   35,
+   36
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   41,
+   43
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   4,
+   5,
+   13,
+   27,
+   31,
+   45
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   2,
+   9,
+   18,
+   25,
+   26,
+   35
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   1,
+   7,
+   16,
+   27,
+   32,
+   34
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   2,
+   6,
+   10,
+   12,
+   26,
+   28
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   14,
+   24,
+   25,
+   33,
+   37,
+   42
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   8,
+   15,
+   19,
+   21,
+   23,
+   31
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   9,
+   20,
+   22,
+   28,
+   40,
+   45
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   5,
+   20,
+   21,
+   24,
+   25,
+   26
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   5,
+   28,
+   29,
+   31,
+   32,
+   37
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   13,
+   16,
+   22,
+   24,
+   38,
+   43
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   3,
+   12,
+   13,
+   19,
+   35,
+   36
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   1,
+   5,
+   22,
+   29,
+   33,
+   43
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   8,
+   11,
+   13,
+   25,
+   31,
+   34
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   13,
+   32,
+   33,
+   40,
+   41,
+   42
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   8,
+   11,
+   32,
+   34,
+   39,
+   44
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ },
+ {
+  "A": [
+   0,
+   14,
+   15,
+   20,
+   35,
+   39,
+   42
+  ],
+  "choix_non_triviaux": 0,
+  "d_app_A_A": 6,
+  "d_app_A_reflet": 6
+ }
+]

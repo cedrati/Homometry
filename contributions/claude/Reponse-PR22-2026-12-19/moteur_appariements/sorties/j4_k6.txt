@@ -1,0 +1,29 @@
+  [niveau 1] q=1 noeuds=1024769 paires=21 familles=118
+  [niveau 1] q=2 noeuds=2049537 paires=42 familles=236
+  [niveau 1] q=3 noeuds=2690824 paires=51 familles=374
+  [niveau 1] q=4 noeuds=3273864 paires=87 familles=386
+  [niveau 1] q=5 noeuds=3915151 paires=96 familles=524
+  [niveau 1] q=6 noeuds=4257701 paires=96 familles=550
+  [niveau 1] q=7 noeuds=4469105 paires=96 familles=550
+  [niveau 1] q=8 noeuds=4680509 paires=96 familles=550
+  [niveau 1] q=9 noeuds=5023059 paires=96 familles=576
+  [niveau 1] q=10 noeuds=5181749 paires=96 familles=576
+  [niveau 1] q=11 noeuds=5220191 paires=96 familles=576
+  [niveau 1] q=12 noeuds=5240271 paires=96 familles=576
+  [niveau 1] q=13 noeuds=5278713 paires=96 familles=576
+  [niveau 1] q=14 noeuds=5437403 paires=96 familles=576
+k=6 paires=15 noeuds=5437403 coupes_rang=0 coupes_collision=3251224 feuilles=683200 (paires=96, rejetées=683104) familles=576 coupes_ordre=4022544 coupes_triviales=13300
+profondeur: rang/collision/feuille
+   3: 0 / 8 / 0
+   4: 0 / 64 / 0
+   5: 0 / 1284 / 0
+   6: 0 / 8710 / 0
+   7: 0 / 152590 / 0
+   8: 0 / 343020 / 0
+   9: 0 / 1215986 / 376762
+  10: 0 / 966276 / 173306
+  11: 0 / 333272 / 59672
+  12: 0 / 154972 / 45682
+  13: 0 / 57624 / 18124
+  14: 0 / 15682 / 9462
+  15: 0 / 1736 / 192

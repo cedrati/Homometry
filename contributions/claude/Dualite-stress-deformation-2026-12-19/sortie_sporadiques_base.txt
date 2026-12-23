@@ -1,0 +1,5 @@
+S1 |L| 15 c 4 kerΦ 3 Kmax 3 K∩ 3 σ 96 D_fact 1 formule True Kmax=kerΦ True V=kerΦ True
+S2 |L| 14 c 3 kerΦ 3 Kmax 3 K∩ 3 σ 128 D_fact 1 formule True Kmax=kerΦ True V=kerΦ True
+S3 |L| 12 c 1 kerΦ 3 Kmax 3 K∩ 3 σ 1728 D_fact 1 formule True Kmax=kerΦ True V=kerΦ True
+S4 |L| 13 c 2 kerΦ 3 Kmax 3 K∩ 3 σ 384 D_fact 1 formule True Kmax=kerΦ True V=kerΦ True
+S5 |L| 15 c 4 kerΦ 3 Kmax 3 K∩ 3 σ 64 D_fact 1 formule True Kmax=kerΦ True V=kerΦ True

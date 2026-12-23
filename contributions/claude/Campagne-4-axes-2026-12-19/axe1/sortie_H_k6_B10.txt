@@ -1,0 +1,1 @@
+B=10 : points=194481 admissibles=150822 admissibles violant (H)=0 ; paires distinctes (à dilatation près) = 0

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "claims": [
+    {
+      "id": "INFRA-SMOKE-001",
+      "status": "INFRA_SMOKE_TEST",
+      "kind": "infrastructure",
+      "theorem": "CedratiMaths.nat_add_comm_smoke",
+      "module_file": "Lean/CedratiMaths.lean",
+      "expected_type": "∀ (a b : Nat), a + b = b + a",
+      "scope": "Smoke test of the Lean compiler and theorem lookup only; not a research result.",
+      "notes": "This entry must never be counted as a certified research claim."
+    },
+    {
+      "id": "HOMOMETRY-LEMME-N-NEWTON-CORE",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.Newton.lemmaN_core",
+      "module_file": "Lean/CedratiMaths/Homometry/Newton.lean",
+      "expected_type": "CedratiMaths.Homometry.Newton.LemmaNCoreStatement",
+      "scope": "Algebraic core only: for two pairs with equal first power sum and an element half satisfying 2*half=1, every higher power-sum difference is divisible by the quadratic difference. Does not certify the combinatorial reduction from m_eff <= 2 to two residual pairs.",
+      "notes": "First research formalization candidate. Certification is derived only from a successful CI run on the exact commit."
+    },
+    {
+      "id": "HOMOMETRY-LEMME-N-MULTISET-CANCELLATION",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.MultisetCancellation.effective_card_zero_or_two",
+      "module_file": "Lean/CedratiMaths/Homometry/MultisetCancellation.lean",
+      "expected_type": "CedratiMaths.Homometry.MultisetCancellation.EffectiveCardZeroOrTwoIntStatement",
+      "scope": "Abstract multiset cancellation over integers: after cancelling a common multiset, equal original cardinalities and sums plus disjoint residual supports imply that residual cardinality at most two is zero or two. Does not yet instantiate signatures arising from Phi or certify the full Lemme N.",
+      "notes": "Integer-specialized alias avoids unresolved typeclass metavariables in the generated audit. Separate combinatorial bridge candidate; exact signature-to-polynomial instantiation remains pending."
+    },
+    {
+      "id": "HOMOMETRY-LEMME-N-SIGNATURE-BRIDGE",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.signature_bridge",
+      "module_file": "Lean/CedratiMaths/Homometry/SignatureBridge.lean",
+      "expected_type": "CedratiMaths.Homometry.SignatureBridge.SignatureBridgeStatement",
+      "scope": "Abstract rational-vector signature bridge plus a concrete finite-dimensional edge-signature construction: for each basis direction in the kernel of the length-class Phi rows, the A- and B-edge signature sums agree coordinatewise in every length class. The abstract cancellation theorem then gives residual cardinality 0 or 2 under the explicit residual-cardinality-at-most-two hypothesis. Does not construct the concrete homometry instance from a supplied pair A,B and computed kernel basis, prove the common multiset cancellation from a chosen edge matching, or derive the residual bound m_eff <= 2.",
+      "notes": "The concrete theorem concrete_signature_balance is included in the module but the registered claim currently checks signature_bridge. CI must validate the exact commit; all mathematical and data-instantiation obligations remain explicit."
+    },
+    {
+      "id": "HOMOMETRY-PHI-CONCRETE-SIGNATURE-BALANCE",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.concrete_signature_balance",
+      "module_file": "Lean/CedratiMaths/Homometry/SignatureBridge.lean",
+      "expected_type": "CedratiMaths.Homometry.SignatureBridge.ConcreteSignatureBalanceStatement",
+      "scope": "For a finite family of directions satisfying the length-class Phi kernel equations, derives equality of A/B edge-signature sums in Q^r for each length class. The result is abstract in the length functions and kernel directions; it does not construct those directions from an actual input pair A,B.",
+      "notes": "New concrete linear-algebra bridge. Non-certified until the exact CI build and axiom checks pass."
+    },
+    {
+      "id": "HOMOMETRY-PHI-SIGNATURE-MULTISET-SUM",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.concrete_signature_multiset_sum_eq",
+      "module_file": "Lean/CedratiMaths/Homometry/SignatureBridge.lean",
+      "expected_type": "∀ {k r : Nat} (lenA lenB : Fin k → Fin k → ℚ) (basis : Fin r → CedratiMaths.Homometry.SignatureBridge.ConfigurationDirection k), (∀ t, CedratiMaths.Homometry.SignatureBridge.PhiKernelDirection lenA lenB (basis t)) → ∀ ell, (CedratiMaths.Homometry.SignatureBridge.signatureMultisetA lenA basis ell).sum = (CedratiMaths.Homometry.SignatureBridge.signatureMultisetB lenB basis ell).sum",
+      "scope": "The finite-dimensional Phi-kernel condition gives equality of the sums of multiplicity-preserving edge-signature multisets. Together with equal edge-class cardinality, their signature multiset cardinalities also agree. Does not construct a maximal common multiset or prove the effective residual bound.",
+      "notes": "New concrete bridge theorem; status remains non-certified until exact-commit Lean build and axiom audit succeed."
+    },
+    {
+      "id": "HOMOMETRY-MAXIMAL-COMMON-MULTISET",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.MultisetCancellation.maximalResidual_card_eq",
+      "module_file": "Lean/CedratiMaths/Homometry/MultisetCancellation.lean",
+      "expected_type": "∀ (a b : Multiset ℤ), a.card = b.card → (CedratiMaths.Homometry.MultisetCancellation.leftResidual a b).card = (CedratiMaths.Homometry.MultisetCancellation.rightResidual a b).card",
+      "scope": "Canonical maximal common multiset is the pointwise minimum of signature multiplicities; left and right residuals are multiset differences. The module proves maximality among common submultisets, exact decompositions, disjoint residual supports, and equality of residual cardinalities when original cardinalities agree. It does not prove the Lemme N bound m_eff ≤ 2.",
+      "notes": "New generic multiset cancellation layer. Claim remains non-certified until exact-head Lean compilation and axiom audit succeed."
+    },
+    {
+      "id": "HOMOMETRY-CONCRETE-SIGNATURE-RESIDUALS",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.concrete_signature_residuals",
+      "module_file": "Lean/CedratiMaths/Homometry/SignatureBridge.lean",
+      "expected_type": "CedratiMaths.Homometry.SignatureBridge.ConcreteSignatureResidualStatement",
+      "scope": "For concrete finite-dimensional edge-signature multisets, Phi-kernel directions and equal edge-class cardinalities imply equal residual cardinalities, equal residual vector sums, and disjoint residual supports after cancelling the maximal common multiset. Does not prove the residual bound m_eff ≤ 2 or the full Lemme N.",
+      "notes": "This is the concrete bridge from Phi to canonical multiset residuals. Non-certified until the exact commit passes Lean build and axiom audit."
+    },
+    {
+      "id": "HOMOMETRY-HOMOMETRIC-CLASS-MULTIPLICITY",
+      "status": "LEAN_FORMALISE_NON_CERTIFIE",
+      "kind": "research",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.homometric_concrete_signature_residuals",
+      "module_file": "Lean/CedratiMaths/Homometry/SignatureBridge.lean",
+      "expected_type": "CedratiMaths.Homometry.SignatureBridge.HomometricConcreteSignatureResidualStatement",
+      "scope": "From equality of the complete edge-length multisets and the Phi-kernel condition for a finite family of directions, derives equal multiplicities in each length class and then equal residual signature cardinalities, equal residual vector sums, and disjoint residual supports. Does not construct a concrete kernel basis from an input pair or prove the residual bound m_eff ≤ 2.",
+      "notes": "The explicit per-class cardinality hypothesis is eliminated and replaced by global homometry. Non-certified until the exact-head Lean build and axiom audit succeed."
+    }
+  ]
+}

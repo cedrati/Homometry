@@ -1,0 +1,567 @@
+{
+ "bilan": {
+  "k": 6,
+  "Dmax": 28,
+  "paires": 17,
+  "traitees": 17,
+  "ignorees": 0,
+  "I": 17,
+  "R": 17,
+  "Rprime": 17,
+  "d_app": {
+   "2": 17
+  }
+ },
+ "paires": [
+  {
+   "A": [
+    0,
+    1,
+    2,
+    6,
+    8,
+    11
+   ],
+   "B": [
+    0,
+    1,
+    6,
+    7,
+    9,
+    11
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 11,
+   "c": 3,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 16,
+   "hist": {
+    "3": 15,
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    2,
+    6,
+    10,
+    13
+   ],
+   "B": [
+    0,
+    1,
+    4,
+    5,
+    11,
+    13
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 13,
+   "c": 5,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 4,
+   "hist": {
+    "3": 3,
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    3,
+    8,
+    10,
+    14
+   ],
+   "B": [
+    0,
+    1,
+    7,
+    9,
+    11,
+    14
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 13,
+   "c": 5,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 4,
+   "hist": {
+    "3": 3,
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    4,
+    10,
+    12,
+    17
+   ],
+   "B": [
+    0,
+    1,
+    8,
+    11,
+    13,
+    17
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    3,
+    8,
+    14,
+    18
+   ],
+   "B": [
+    0,
+    1,
+    5,
+    7,
+    15,
+    18
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    2,
+    3,
+    10,
+    14,
+    19
+   ],
+   "B": [
+    0,
+    2,
+    11,
+    12,
+    16,
+    19
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    5,
+    12,
+    14,
+    20
+   ],
+   "B": [
+    0,
+    1,
+    9,
+    13,
+    15,
+    20
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    2,
+    3,
+    10,
+    16,
+    21
+   ],
+   "B": [
+    0,
+    2,
+    7,
+    8,
+    18,
+    21
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    2,
+    4,
+    12,
+    16,
+    22
+   ],
+   "B": [
+    0,
+    2,
+    12,
+    14,
+    18,
+    22
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 11,
+   "c": 3,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 16,
+   "hist": {
+    "3": 15,
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    4,
+    10,
+    18,
+    23
+   ],
+   "B": [
+    0,
+    1,
+    6,
+    9,
+    19,
+    23
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    6,
+    14,
+    16,
+    23
+   ],
+   "B": [
+    0,
+    1,
+    10,
+    15,
+    17,
+    23
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    2,
+    5,
+    14,
+    18,
+    25
+   ],
+   "B": [
+    0,
+    2,
+    13,
+    16,
+    20,
+    25
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    7,
+    16,
+    18,
+    26
+   ],
+   "B": [
+    0,
+    1,
+    11,
+    17,
+    19,
+    26
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    2,
+    4,
+    12,
+    20,
+    26
+   ],
+   "B": [
+    0,
+    2,
+    8,
+    10,
+    22,
+    26
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 13,
+   "c": 5,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 4,
+   "hist": {
+    "3": 3,
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    3,
+    4,
+    14,
+    20,
+    27
+   ],
+   "B": [
+    0,
+    3,
+    16,
+    17,
+    23,
+    27
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    1,
+    5,
+    12,
+    22,
+    28
+   ],
+   "B": [
+    0,
+    1,
+    7,
+    11,
+    23,
+    28
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 15,
+   "c": 7,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 1,
+   "hist": {
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  },
+  {
+   "A": [
+    0,
+    2,
+    6,
+    16,
+    20,
+    28
+   ],
+   "B": [
+    0,
+    2,
+    14,
+    18,
+    22,
+    28
+   ],
+   "ignore": false,
+   "k": 6,
+   "nb_longueurs": 13,
+   "c": 5,
+   "dim_ker_Phi": 4,
+   "d_app": 2,
+   "nb_appariements": 4,
+   "hist": {
+    "3": 3,
+    "4": 1
+   },
+   "nb_K_max_distincts": 1,
+   "I": true,
+   "R": true,
+   "Rprime": true
+  }
+ ]
+}

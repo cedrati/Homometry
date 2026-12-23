@@ -1,0 +1,5 @@
+facteur x**9 - x**6 + 1 : certificat degrés mod p = False ; PARI polisirreducible = 1
+facteur x**9 - x**3 + 1 : certificat degrés mod p = False ; PARI polisirreducible = 1
+facteurs distincts : 59 ; irréductibles selon PARI : 59
+Capelli : factorisation de x^3 - θ sur Q(θ) : [x^3 + Mod(-y, y^3 - y^2 + 1)]~
+  -> nombre de facteurs : 1 (1 = θ n'est pas un cube, donc T(x^3) irréductible)

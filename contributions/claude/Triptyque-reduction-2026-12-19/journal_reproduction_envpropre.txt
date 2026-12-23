@@ -1,0 +1,12 @@
+Python 3.13.18
+sympy 1.14.0 ; python-flint 0.9.0
+EMPREINTES OK
+IDENTIQUE  /tmp/tmp.1qqLt288tg/resultats_reduction.json
+IDENTIQUE  /tmp/tmp.1qqLt288tg/resultats_obstructions.json
+IDENTIQUE  /tmp/tmp.1qqLt288tg/resultats_radical.json
+IDENTIQUE  /tmp/tmp.1qqLt288tg/resultats_ordres_superieurs.json
+IDENTIQUE  /tmp/tmp.1qqLt288tg/sortie_exemple_abstrait.txt
+échecs : 0
+Dossier temporaire conservé : /tmp/tmp.1qqLt288tg
+Code de sortie : 0
+EXIT 0

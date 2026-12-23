@@ -1,0 +1,2 @@
+BILAN v5 : partie A OK ; partie B OK
+code de sortie : 0

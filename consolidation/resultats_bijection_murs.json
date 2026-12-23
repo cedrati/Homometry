@@ -1,0 +1,723 @@
+{
+ "nb_murs": 35,
+ "nb_valeurs_critiques": 35,
+ "egalite_des_ensembles": true,
+ "lemme_formes_B_egales_formes_A_au_signe_pres": true,
+ "collisions": [
+  "-5",
+  "-4",
+  "-2",
+  "-1",
+  "0",
+  "1",
+  "2",
+  "3",
+  "5",
+  "6"
+ ],
+ "collisions_parmi_les_murs": true,
+ "bijection": [
+  {
+   "t": "-11",
+   "temoin_mur": [
+    "A",
+    2,
+    "A",
+    5,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    2,
+    "A",
+    5,
+    -1
+   ],
+   "nb_equations_mur": 1,
+   "nb_equations_critiques": 4,
+   "collision": false
+  },
+  {
+   "t": "-10",
+   "temoin_mur": [
+    "A",
+    2,
+    "A",
+    10,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    2,
+    "A",
+    10,
+    -1
+   ],
+   "nb_equations_mur": 3,
+   "nb_equations_critiques": 12,
+   "collision": false
+  },
+  {
+   "t": "-9",
+   "temoin_mur": [
+    "A",
+    5,
+    "A",
+    20,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    5,
+    "A",
+    20,
+    -1
+   ],
+   "nb_equations_mur": 3,
+   "nb_equations_critiques": 12,
+   "collision": false
+  },
+  {
+   "t": "-8",
+   "temoin_mur": [
+    "A",
+    1,
+    "A",
+    5,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    1,
+    "A",
+    5,
+    -1
+   ],
+   "nb_equations_mur": 4,
+   "nb_equations_critiques": 16,
+   "collision": false
+  },
+  {
+   "t": "-7",
+   "temoin_mur": [
+    "A",
+    1,
+    "A",
+    10,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    1,
+    "A",
+    10,
+    -1
+   ],
+   "nb_equations_mur": 6,
+   "nb_equations_critiques": 24,
+   "collision": false
+  },
+  {
+   "t": "-6",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    5,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    5,
+    -1
+   ],
+   "nb_equations_mur": 8,
+   "nb_equations_critiques": 32,
+   "collision": false
+  },
+  {
+   "t": "-5",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    10,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    10,
+    -1
+   ],
+   "nb_equations_mur": 11,
+   "nb_equations_critiques": 47,
+   "collision": true
+  },
+  {
+   "t": "-9/2",
+   "temoin_mur": [
+    "A",
+    5,
+    "A",
+    10,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    5,
+    "A",
+    10,
+    -1
+   ],
+   "nb_equations_mur": 1,
+   "nb_equations_critiques": 4,
+   "collision": false
+  },
+  {
+   "t": "-4",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    5,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    5,
+    1
+   ],
+   "nb_equations_mur": 12,
+   "nb_equations_critiques": 51,
+   "collision": true
+  },
+  {
+   "t": "-7/2",
+   "temoin_mur": [
+    "A",
+    5,
+    "A",
+    14,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    5,
+    "A",
+    14,
+    -1
+   ],
+   "nb_equations_mur": 1,
+   "nb_equations_critiques": 4,
+   "collision": false
+  },
+  {
+   "t": "-3",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    10,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    10,
+    1
+   ],
+   "nb_equations_mur": 17,
+   "nb_equations_critiques": 68,
+   "collision": false
+  },
+  {
+   "t": "-5/2",
+   "temoin_mur": [
+    "A",
+    3,
+    "A",
+    5,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    3,
+    "A",
+    5,
+    -1
+   ],
+   "nb_equations_mur": 3,
+   "nb_equations_critiques": 12,
+   "collision": false
+  },
+  {
+   "t": "-2",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    4,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    4,
+    -1
+   ],
+   "nb_equations_mur": 18,
+   "nb_equations_critiques": 75,
+   "collision": true
+  },
+  {
+   "t": "-3/2",
+   "temoin_mur": [
+    "A",
+    4,
+    "A",
+    14,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    4,
+    "A",
+    14,
+    -1
+   ],
+   "nb_equations_mur": 4,
+   "nb_equations_critiques": 16,
+   "collision": false
+  },
+  {
+   "t": "-1",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    3,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    3,
+    -1
+   ],
+   "nb_equations_mur": 19,
+   "nb_equations_critiques": 79,
+   "collision": true
+  },
+  {
+   "t": "-1/2",
+   "temoin_mur": [
+    "A",
+    3,
+    "A",
+    4,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    3,
+    "A",
+    4,
+    -1
+   ],
+   "nb_equations_mur": 5,
+   "nb_equations_critiques": 20,
+   "collision": false
+  },
+  {
+   "t": "0",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    4,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    4,
+    1
+   ],
+   "nb_equations_mur": 21,
+   "nb_equations_critiques": 90,
+   "collision": true
+  },
+  {
+   "t": "1/2",
+   "temoin_mur": [
+    "A",
+    3,
+    "A",
+    8,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    3,
+    "A",
+    8,
+    -1
+   ],
+   "nb_equations_mur": 8,
+   "nb_equations_critiques": 32,
+   "collision": false
+  },
+  {
+   "t": "1",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    3,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    3,
+    1
+   ],
+   "nb_equations_mur": 21,
+   "nb_equations_critiques": 90,
+   "collision": true
+  },
+  {
+   "t": "3/2",
+   "temoin_mur": [
+    "A",
+    3,
+    "A",
+    12,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    3,
+    "A",
+    12,
+    -1
+   ],
+   "nb_equations_mur": 5,
+   "nb_equations_critiques": 20,
+   "collision": false
+  },
+  {
+   "t": "2",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    8,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    8,
+    1
+   ],
+   "nb_equations_mur": 19,
+   "nb_equations_critiques": 79,
+   "collision": true
+  },
+  {
+   "t": "5/2",
+   "temoin_mur": [
+    "A",
+    3,
+    "A",
+    16,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    3,
+    "A",
+    16,
+    -1
+   ],
+   "nb_equations_mur": 4,
+   "nb_equations_critiques": 16,
+   "collision": false
+  },
+  {
+   "t": "3",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    13,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    13,
+    1
+   ],
+   "nb_equations_mur": 18,
+   "nb_equations_critiques": 75,
+   "collision": true
+  },
+  {
+   "t": "7/2",
+   "temoin_mur": [
+    "A",
+    8,
+    "A",
+    15,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    8,
+    "A",
+    15,
+    -1
+   ],
+   "nb_equations_mur": 3,
+   "nb_equations_critiques": 12,
+   "collision": false
+  },
+  {
+   "t": "4",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    12,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    12,
+    1
+   ],
+   "nb_equations_mur": 17,
+   "nb_equations_critiques": 68,
+   "collision": false
+  },
+  {
+   "t": "9/2",
+   "temoin_mur": [
+    "A",
+    12,
+    "A",
+    15,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    12,
+    "A",
+    15,
+    -1
+   ],
+   "nb_equations_mur": 1,
+   "nb_equations_critiques": 4,
+   "collision": false
+  },
+  {
+   "t": "5",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    15,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    15,
+    -1
+   ],
+   "nb_equations_mur": 12,
+   "nb_equations_critiques": 51,
+   "collision": true
+  },
+  {
+   "t": "11/2",
+   "temoin_mur": [
+    "A",
+    15,
+    "A",
+    16,
+    -1
+   ],
+   "temoin_critique": [
+    "A",
+    15,
+    "A",
+    16,
+    -1
+   ],
+   "nb_equations_mur": 1,
+   "nb_equations_critiques": 4,
+   "collision": false
+  },
+  {
+   "t": "6",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    16,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    16,
+    1
+   ],
+   "nb_equations_mur": 11,
+   "nb_equations_critiques": 47,
+   "collision": true
+  },
+  {
+   "t": "7",
+   "temoin_mur": [
+    "A",
+    0,
+    "A",
+    15,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    0,
+    "A",
+    15,
+    1
+   ],
+   "nb_equations_mur": 8,
+   "nb_equations_critiques": 32,
+   "collision": false
+  },
+  {
+   "t": "8",
+   "temoin_mur": [
+    "A",
+    1,
+    "A",
+    16,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    1,
+    "A",
+    16,
+    1
+   ],
+   "nb_equations_mur": 6,
+   "nb_equations_critiques": 24,
+   "collision": false
+  },
+  {
+   "t": "9",
+   "temoin_mur": [
+    "A",
+    1,
+    "A",
+    15,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    1,
+    "A",
+    15,
+    1
+   ],
+   "nb_equations_mur": 4,
+   "nb_equations_critiques": 16,
+   "collision": false
+  },
+  {
+   "t": "10",
+   "temoin_mur": [
+    "A",
+    7,
+    "A",
+    16,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    7,
+    "A",
+    16,
+    1
+   ],
+   "nb_equations_mur": 3,
+   "nb_equations_critiques": 12,
+   "collision": false
+  },
+  {
+   "t": "11",
+   "temoin_mur": [
+    "A",
+    2,
+    "A",
+    16,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    2,
+    "A",
+    16,
+    1
+   ],
+   "nb_equations_mur": 3,
+   "nb_equations_critiques": 12,
+   "collision": false
+  },
+  {
+   "t": "12",
+   "temoin_mur": [
+    "A",
+    2,
+    "A",
+    15,
+    1
+   ],
+   "temoin_critique": [
+    "A",
+    2,
+    "A",
+    15,
+    1
+   ],
+   "nb_equations_mur": 1,
+   "nb_equations_critiques": 4,
+   "collision": false
+  }
+ ],
+ "murs_sans_image": [],
+ "critiques_sans_antecedent": []
+}

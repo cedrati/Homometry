@@ -1,0 +1,3 @@
+sortie_k6.txt : 16417154 octets, non versionné (regénérable : moteur v1/v2/v3 avec k=6)
+s2_k6.txt : 5526272 octets, non versionné (regénérable : moteur v1/v2/v3 avec k=6)
+s3_k6.txt : 5451549 octets, non versionné (regénérable : moteur v1/v2/v3 avec k=6)

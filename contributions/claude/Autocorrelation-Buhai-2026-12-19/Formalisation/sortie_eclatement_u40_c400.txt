@@ -1,0 +1,5 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+u <= 40, |c| <= 400 : instances = 10248
+répartition (non réc. dans T(x^u), non réc. dans S(x^u,x^c)) : {(1, 1): 10248}
+ÉCLATEMENTS : 0
+facteurs réciproques rencontrés (nombre d'instances) : [('x^6 + x^5 + x^4 + x^3 + x^2 + x + 1', 1284)]

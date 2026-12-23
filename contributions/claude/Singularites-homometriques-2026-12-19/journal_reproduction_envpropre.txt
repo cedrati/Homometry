@@ -1,0 +1,24 @@
+Python 3.13.18
+sympy 1.14.0
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+EMPREINTES OK
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/enum_k8_a.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/enum_k8_b.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/enum_k9_collision.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/enum_k9_degenerescence.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/certificats_k8.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_audit_k8_sympy.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/sortie_audit_k8_sympy.txt
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_audit_exemples_sympy.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/sortie_audit_exemples_sympy.txt
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_branches_k6.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_branches_k7.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_branches_k8.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_branches_k9.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_branches_k10.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/resultats_classification.json
+IDENTIQUE  /tmp/tmp.WbU7NksVHj/sortie_classification.txt
+échecs : 0
+Dossier temporaire conservé : /tmp/tmp.WbU7NksVHj
+Code de sortie : 0
+EXIT 0

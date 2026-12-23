@@ -1,0 +1,2 @@
+D <= 40 : fibres non triviales = 39 ; tailles [2]
+paires directes (diam<=40): 39  membres moteur: 39  non couvertes: 0  moteur hors directes: 0

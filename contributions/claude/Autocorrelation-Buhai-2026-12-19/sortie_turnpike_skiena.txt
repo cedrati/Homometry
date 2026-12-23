@@ -1,0 +1,34 @@
+F1 générique  (u,c)=(1,13)    solutions=4 classes=2 identique_factorisation=OUI
+F1 générique  (u,c)=(1,20)    solutions=4 classes=2 identique_factorisation=OUI
+F1 générique  (u,c)=(1,31)    solutions=4 classes=2 identique_factorisation=OUI
+F1 générique  (u,c)=(2,29)    solutions=4 classes=2 identique_factorisation=OUI
+F1 générique  (u,c)=(3,40)    solutions=4 classes=2 identique_factorisation=OUI
+F1 générique  (u,c)=(5,77)    solutions=4 classes=2 identique_factorisation=OUI
+F1 générique  (u,c)=(7,100)   solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-11           solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-10           solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-9            solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-8            solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-7            solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-6            solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-9/2          solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-7/2          solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-5/2          solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-3/2          solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=-1/2          solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=3/2           solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=5/2           solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=7/2           solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=9/2           solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=11/2          solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=7             solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=8             solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=9             solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=10            solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=11            solutions=4 classes=2 identique_factorisation=OUI
+F1 spécial    t=12            solutions=4 classes=2 identique_factorisation=OUI
+sporadique    S1              solutions=4 classes=2 identique_factorisation=OUI
+sporadique    S2              solutions=4 classes=2 identique_factorisation=OUI
+sporadique    S3              solutions=4 classes=2 identique_factorisation=OUI
+sporadique    S4              solutions=4 classes=2 identique_factorisation=OUI
+sporadique    S5              solutions=4 classes=2 identique_factorisation=OUI

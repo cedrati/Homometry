@@ -1,0 +1,407 @@
+{
+ "separation": {
+  "N_moins_L": {
+   "seuil": 28,
+   "conformes": 1703,
+   "total": 1776,
+   "contre_exemples": 73,
+   "exemples_contre": [
+    {
+     "k": 8,
+     "valeur": 16,
+     "singulier": true
+    },
+    {
+     "k": 8,
+     "valeur": 15,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 25,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 24,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 23,
+     "singulier": true
+    }
+   ]
+  },
+  "mult_max": {
+   "seuil": 6,
+   "conformes": 1693,
+   "total": 1776,
+   "contre_exemples": 83,
+   "exemples_contre": [
+    {
+     "k": 8,
+     "valeur": 4,
+     "singulier": true
+    },
+    {
+     "k": 8,
+     "valeur": 4,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 5,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 5,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 5,
+     "singulier": true
+    }
+   ]
+  },
+  "classes_m3": {
+   "seuil": 11,
+   "conformes": 1685,
+   "total": 1776,
+   "contre_exemples": 91,
+   "exemples_contre": [
+    {
+     "k": 8,
+     "valeur": 5,
+     "singulier": true
+    },
+    {
+     "k": 8,
+     "valeur": 5,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 7,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 7,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 8,
+     "singulier": true
+    }
+   ]
+  },
+  "c": {
+   "seuil": 10,
+   "conformes": 1684,
+   "total": 1776,
+   "contre_exemples": 92,
+   "exemples_contre": [
+    {
+     "k": 8,
+     "valeur": 1,
+     "singulier": true
+    },
+    {
+     "k": 8,
+     "valeur": 2,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 1,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 0,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 1,
+     "singulier": true
+    }
+   ]
+  },
+  "dim_T": {
+   "seuil": 7,
+   "conformes": 1708,
+   "total": 1776,
+   "contre_exemples": 68,
+   "exemples_contre": [
+    {
+     "k": 8,
+     "valeur": 5,
+     "singulier": true
+    },
+    {
+     "k": 8,
+     "valeur": 5,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 6,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 6,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 4,
+     "singulier": true
+    }
+   ]
+  },
+  "d_app": {
+   "seuil": 4,
+   "conformes": 1377,
+   "total": 1776,
+   "contre_exemples": 399,
+   "exemples_contre": [
+    {
+     "k": 8,
+     "valeur": 2,
+     "singulier": true
+    },
+    {
+     "k": 8,
+     "valeur": 2,
+     "singulier": true
+    },
+    {
+     "k": 9,
+     "valeur": 4,
+     "singulier": false
+    },
+    {
+     "k": 9,
+     "valeur": 4,
+     "singulier": false
+    },
+    {
+     "k": 9,
+     "valeur": 1,
+     "singulier": true
+    }
+   ]
+  }
+ },
+ "plages": {
+  "k6 lisse N_moins_L": [
+   0,
+   4
+  ],
+  "k6 lisse mult_max": [
+   1,
+   2
+  ],
+  "k6 lisse classes_m3": [
+   0,
+   0
+  ],
+  "k6 lisse c": [
+   3,
+   7
+  ],
+  "k6 lisse dim_T": [
+   4,
+   4
+  ],
+  "k6 lisse d_app": [
+   2,
+   2
+  ],
+  "k7 lisse N_moins_L": [
+   5,
+   10
+  ],
+  "k7 lisse mult_max": [
+   2,
+   3
+  ],
+  "k7 lisse classes_m3": [
+   0,
+   3
+  ],
+  "k7 lisse c": [
+   1,
+   6
+  ],
+  "k7 lisse dim_T": [
+   3,
+   4
+  ],
+  "k7 lisse d_app": [
+   1,
+   2
+  ],
+  "k8 lisse N_moins_L": [
+   7,
+   15
+  ],
+  "k8 sing N_moins_L": [
+   15,
+   16
+  ],
+  "k8 lisse mult_max": [
+   3,
+   4
+  ],
+  "k8 sing mult_max": [
+   4,
+   4
+  ],
+  "k8 lisse classes_m3": [
+   1,
+   6
+  ],
+  "k8 sing classes_m3": [
+   5,
+   5
+  ],
+  "k8 lisse c": [
+   0,
+   9
+  ],
+  "k8 sing c": [
+   1,
+   2
+  ],
+  "k8 lisse dim_T": [
+   3,
+   4
+  ],
+  "k8 sing dim_T": [
+   5,
+   5
+  ],
+  "k8 lisse d_app": [
+   1,
+   2
+  ],
+  "k8 sing d_app": [
+   2,
+   2
+  ],
+  "k9 lisse N_moins_L": [
+   14,
+   24
+  ],
+  "k9 sing N_moins_L": [
+   17,
+   25
+  ],
+  "k9 lisse mult_max": [
+   3,
+   5
+  ],
+  "k9 sing mult_max": [
+   4,
+   6
+  ],
+  "k9 lisse classes_m3": [
+   1,
+   8
+  ],
+  "k9 sing classes_m3": [
+   4,
+   8
+  ],
+  "k9 lisse c": [
+   0,
+   10
+  ],
+  "k9 sing c": [
+   0,
+   6
+  ],
+  "k9 lisse dim_T": [
+   3,
+   6
+  ],
+  "k9 sing dim_T": [
+   4,
+   8
+  ],
+  "k9 lisse d_app": [
+   1,
+   4
+  ],
+  "k9 sing d_app": [
+   1,
+   4
+  ],
+  "k10 lisse N_moins_L": [
+   25,
+   29
+  ],
+  "k10 sing N_moins_L": [
+   25,
+   31
+  ],
+  "k10 lisse mult_max": [
+   4,
+   6
+  ],
+  "k10 sing mult_max": [
+   5,
+   6
+  ],
+  "k10 lisse classes_m3": [
+   6,
+   11
+  ],
+  "k10 sing classes_m3": [
+   7,
+   11
+  ],
+  "k10 lisse c": [
+   0,
+   5
+  ],
+  "k10 sing c": [
+   0,
+   6
+  ],
+  "k10 lisse dim_T": [
+   3,
+   5
+  ],
+  "k10 sing dim_T": [
+   4,
+   9
+  ],
+  "k10 lisse d_app": [
+   1,
+   3
+  ],
+  "k10 sing d_app": [
+   1,
+   3
+  ]
+ },
+ "observation_multiplicite": {
+  "paires_mult_max_le_3": 1174,
+  "dont_lisses": 1174,
+  "singulieres": 90,
+  "singulieres_mult_max_ge_4": 90,
+  "k7_mult_max": {
+   "3": 82,
+   "2": 953
+  },
+  "lisses_mult_max_ge_4": 512
+ }
+}

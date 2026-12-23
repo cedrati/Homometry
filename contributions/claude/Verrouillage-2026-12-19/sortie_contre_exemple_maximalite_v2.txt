@@ -1,0 +1,5 @@
+contrôle : T#·G = P_B à translation/réflexion près : OK
+dimensions des noyaux réalisés : [3, 4]
+V' = <1_A,1_B,X> : True
+dim(Im Θ + <τ_A,τ_B>) = 4 ; contient V' : True
+=> égalité Im Θ + τ = V' : False   (attendu : False ; établit la NON-SUPPRESSIBILITÉ de (Max_σ) dans le théorème général, pas sa nécessité dans chaque instance)

@@ -1,0 +1,65 @@
+chambre -12 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -11 |L| 15 c 5 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -21/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -10 |L| 14 c 4 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -19/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -9 |L| 14 c 4 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -17/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -8 |L| 13 c 3 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -15/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -7 |L| 12 c 2 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -13/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -6 |L| 11 c 1 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -11/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -19/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -9/2 |L| 15 c 5 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -17/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -15/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -7/2 |L| 15 c 5 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -13/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -11/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -5/2 |L| 14 c 4 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -9/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -7/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -3/2 |L| 13 c 3 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -5/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -3/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique -1/2 |L| 13 c 3 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre -1/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 1/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 3/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 5/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 3/2 |L| 13 c 3 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 7/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 9/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 5/2 |L| 13 c 3 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 11/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 13/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 7/2 |L| 14 c 4 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 15/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 17/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 9/2 |L| 15 c 5 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 19/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 21/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 11/2 |L| 15 c 5 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 23/4 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 13/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 7 |L| 11 c 1 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 15/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 8 |L| 12 c 2 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 17/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 9 |L| 13 c 3 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 19/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 10 |L| 14 c 4 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 21/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 11 |L| 14 c 4 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 23/2 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+critique 12 |L| 15 c 5 kerΦ 4 Kmax 4 K∩ 3 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+chambre 13 |L| 16 c 6 kerΦ 4 Kmax 4 K∩ 4 D_fact 2 formule True Kmax=kerΦ True V=kerΦ True
+valeurs critiques : 35 ; points calculés : 58 ; exclus : [('-5', 'collision'), ('-4', 'collision'), ('-3', 'triviale'), ('-2', 'collision'), ('-1', 'collision'), ('0', 'collision'), ('1/2', 'triviale'), ('1', 'collision'), ('2', 'collision'), ('3', 'collision'), ('4', 'triviale'), ('5', 'collision'), ('6', 'collision')]
+  maxwell_collapse            : 58 / 58
+  formule                     : 58 / 58
+  K_max_unique_egal_ker_Phi   : 58 / 58
+  V_max_egal_ker_Phi          : 58 / 58
+  K_somme_egal_ker_Phi        : 58 / 58
+  tout_K_sigma_dans_ker_Phi   : 58 / 58

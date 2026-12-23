@@ -1,0 +1,2 @@
+k=6 D≤28 : 17 paires non triviales
+BILAN {"k": 6, "Dmax": 28, "paires": 17, "traitees": 17, "ignorees": 0, "I": 17, "R": 17, "Rprime": 17, "d_app": {"2": 17}}

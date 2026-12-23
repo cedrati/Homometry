@@ -1,0 +1,1 @@
+BILAN {"corpus": "k7", "paires": 1035, "lisses": 1035, "types": {"lisse": 1035}, "exces": {"total=0,non_reduit=0,collision=0": 1035}, "nb_branches": {"1": 1035}, "K_inter_egal_T3": 112, "duree_s": null}

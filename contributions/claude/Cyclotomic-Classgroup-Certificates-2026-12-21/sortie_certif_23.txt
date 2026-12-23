@@ -1,0 +1,1 @@
+p=23 degré=22 h=3 Cl=[3] bnfcertify=1 (certification 159 s)

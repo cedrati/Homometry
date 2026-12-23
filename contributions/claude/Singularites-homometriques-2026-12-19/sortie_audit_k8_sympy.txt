@@ -1,0 +1,4 @@
+A=[0, 1, 3, 4, 7, 8, 9, 13] B=[0, 1, 5, 6, 7, 9, 10, 13] : |L|=12 c=1 rang Φ=11 dim ker Φ=5 classes fautives=[1, 2, 4, 7]
+   rangs M_σ1, M_σ2 = [12, 12] ; dim K_σ = [4, 4] ; dim(K1∩K2) = 3 ; dim(K1+K2) = 5 ; K1+K2 = ker Φ : True ; K1∩K2 = <1_A,1_B,(A,B)> : True
+A=[0, 1, 3, 4, 7, 9, 10, 14] B=[0, 1, 5, 7, 8, 10, 11, 14] : |L|=13 c=2 rang Φ=11 dim ker Φ=5 classes fautives=[2, 3, 5, 6]
+   rangs M_σ1, M_σ2 = [12, 12] ; dim K_σ = [4, 4] ; dim(K1∩K2) = 3 ; dim(K1+K2) = 5 ; K1+K2 = ker Φ : True ; K1∩K2 = <1_A,1_B,(A,B)> : True

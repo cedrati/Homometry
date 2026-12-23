@@ -1,0 +1,2 @@
+(1a) reste = 0  ; (1b) reste = 0
+(2) couples testés (c ≡ 4u mod 7) : 5496 ; cas Φ7^2 | S_v : 0 []

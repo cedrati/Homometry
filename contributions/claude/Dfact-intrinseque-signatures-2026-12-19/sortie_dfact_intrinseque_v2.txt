@@ -1,0 +1,3 @@
+paires : 281 ; choix admissibles : 686 ; raccourci NON applicable : 0 ; écarts intrinsèque/raccourci : 0
+D_fact intrinsèque par source : {'PR34': {2: 102, 1: 7}, 'z7b_46_60': {2: 126, 1: 6}, 'sondage_61_112': {2: 38, 1: 2}}
+(un_plus, un_moins) : {(True, False): 343, (False, True): 343}

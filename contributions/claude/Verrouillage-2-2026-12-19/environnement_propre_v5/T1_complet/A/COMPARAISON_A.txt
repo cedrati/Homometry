@@ -1,0 +1,4 @@
+IDENTIQUE  sortie_murs_temoins.txt
+IDENTIQUE  sortie_capelli_certificat.txt
+IDENTIQUE  sortie_rang_jacobien_exact.txt
+EMPREINTES A IDENTIQUES

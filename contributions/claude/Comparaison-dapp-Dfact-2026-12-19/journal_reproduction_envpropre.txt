@@ -1,0 +1,9 @@
+IDENTIQUE  fibres (PR #34 régénérées)
+IDENTIQUE  resultats_109.json
+IDENTIQUE  resultats_z7b_46_60.json
+IDENTIQUE  resultats_sondage_61_112.json
+IDENTIQUE  resultats_non_ambigus.json
+IDENTIQUE  sortie_fibres_critiques.txt
+IDENTIQUE  sortie_connexite_detail.txt
+BILAN : OK
+CODE 0

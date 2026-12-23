@@ -1,0 +1,17 @@
+boite 12x3x1 : 3899610 ensembles normalises de rang 2
+  (10 s)
+o_12_3_1.txt : fibres non triviales = 24 (classes 48) ; non-F1 ou >=3 classes = 0
+boite 9x4x1 : 4439870 ensembles normalises de rang 2
+  (11 s)
+o_9_4_1.txt : fibres non triviales = 18 (classes 36) ; non-F1 ou >=3 classes = 0
+boite 7x5x1 : 3850783 ensembles normalises de rang 2
+  (11 s)
+o_7_5_1.txt : fibres non triviales = 8 (classes 16) ; non-F1 ou >=3 classes = 0
+boite 6x6x1 : 4756780 ensembles normalises de rang 2
+  (12 s)
+o_6_6_1.txt : fibres non triviales = 0 (classes 0) ; non-F1 ou >=3 classes = 0
+boite 6x3x2 : 5990502 ensembles normalises de rang 3
+  (16 s)
+
+[killed]
+[arrêté volontairement après 6x3x2 (post-traitement lent) ; remplacé par homo_Zn2 / journal_v2.txt]

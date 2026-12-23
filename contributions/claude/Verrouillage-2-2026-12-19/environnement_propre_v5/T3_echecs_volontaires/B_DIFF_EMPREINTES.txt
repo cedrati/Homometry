@@ -1,0 +1,4 @@
+1c1
+< 0094a853f28be45264d070261579c23a5760eaa932b8c2b49023a62e1e9b713e  contre_exemple_maximalite_v2.py
+---
+> 8094a853f28be45264d070261579c23a5760eaa932b8c2b49023a62e1e9b713e  contre_exemple_maximalite_v2.py

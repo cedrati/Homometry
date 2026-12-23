@@ -1,0 +1,1 @@
+diamètre <= 112 : paires = 1035 (fibres à >= 3 orbites : 0) ; F1 = 999 ; sporadiques dilatées = 36 ; AUTRES = 0

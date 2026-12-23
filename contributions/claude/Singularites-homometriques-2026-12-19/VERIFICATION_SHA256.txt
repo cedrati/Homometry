@@ -1,0 +1,48 @@
+Commande : sha256sum -c EMPREINTES_SHA256.txt (copie propre, 2026-12-19T18:53:11Z)
+RAPPORT_SINGULARITES_HOMOMETRIQUES.md: OK
+REPRODUIRE.sh: OK
+RESULTATS_REPRODUCTION.md: OK
+audit_exemples_sympy.py: OK
+audit_k8_sympy.py: OK
+branches.py: OK
+campagne_branches.py: OK
+certificats_k8.json: OK
+classification.py: OK
+comparer_json.py: OK
+copies_pr42/contre_exemples_k.py: OK
+copies_pr42/lissite_rapide.py: OK
+copies_pr42/resultats_lissite_k10_D20.json: OK
+copies_pr42/resultats_lissite_k8_D24.json: OK
+copies_pr42/resultats_lissite_k9_D22.json: OK
+copies_pr42/sortie_verif_contre_exemples.txt: OK
+copies_pr42/verif_contre_exemples.py: OK
+deps/noyau_theta.py: OK
+deps/z7b_6_112.txt: OK
+enum_appariements.c: OK
+enum_k8_a.json: OK
+enum_k8_b.json: OK
+enum_k9_collision.json: OK
+enum_k9_degenerescence.json: OK
+enum_k9_mixte.json: OK
+journal_branches_k10.txt: OK
+journal_branches_k6.txt: OK
+journal_branches_k7.txt: OK
+journal_branches_k8.txt: OK
+journal_branches_k9.txt: OK
+journal_reproduction_envpropre.txt: OK
+resultats_audit_exemples_sympy.json: OK
+resultats_audit_k8_sympy.json: OK
+resultats_branches_k10.json: OK
+resultats_branches_k6.json: OK
+resultats_branches_k7.json: OK
+resultats_branches_k8.json: OK
+resultats_branches_k9.json: OK
+resultats_classification.json: OK
+sortie_audit_exemples_sympy.txt: OK
+sortie_audit_k8_sympy.txt: OK
+sortie_classification.txt: OK
+sortie_tests.txt: OK
+test_automatiques.py: OK
+code=0
+SHA-256 du manifeste : 67046b94a7111cceecc8cda156ba59e978e672b53ff914aef7b577d1fdaa2627
+Note : ce fichier et le manifeste sont exclus du manifeste.

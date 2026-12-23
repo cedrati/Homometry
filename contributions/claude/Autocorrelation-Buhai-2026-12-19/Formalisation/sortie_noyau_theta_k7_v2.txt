@@ -1,0 +1,152 @@
+F1 générique  (u,c)=(1,13)    d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,13)    d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,13)    d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,13)    d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,20)    d_app=2 | degF= 22 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,20)    d_app=2 | degF= 22 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,20)    d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,20)    d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,31)    d_app=2 | degF= 33 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,31)    d_app=2 | degF= 33 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,31)    d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(1,31)    d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(2,29)    d_app=2 | degF= 27 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(2,29)    d_app=2 | degF= 27 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(2,29)    d_app=2 | degF= 33 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(2,29)    d_app=2 | degF= 33 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(2,29)    d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(2,29)    d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(2,29)    d_app=2 | degF= 12 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(2,29)    d_app=2 | degF= 12 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(3,40)    d_app=2 | degF= 40 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(3,40)    d_app=2 | degF= 40 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(3,40)    d_app=2 | degF= 46 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(3,40)    d_app=2 | degF= 46 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(3,40)    d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(3,40)    d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(3,40)    d_app=2 | degF= 15 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(3,40)    d_app=2 | degF= 15 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=False
+F1 générique  (u,c)=(5,77)    d_app=2 | degF= 87 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(5,77)    d_app=2 | degF= 87 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(5,77)    d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(5,77)    d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(7,100)   d_app=2 | degF=114 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(7,100)   d_app=2 | degF=114 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(7,100)   d_app=2 | degF= 21 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 générique  (u,c)=(7,100)   d_app=2 | degF= 21 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-11           d_app=2 | degF= 14 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-11           d_app=2 | degF= 14 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-11           d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-11           d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-10           d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-10           d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-10           d_app=2 | degF=  9 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=-10           d_app=2 | degF=  9 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=-10           d_app=2 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=-10           d_app=2 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=-10           d_app=2 | degF= 13 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-10           d_app=2 | degF= 13 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9            d_app=2 | degF= 12 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9            d_app=2 | degF= 12 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-8            d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-8            d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-8            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-8            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7            d_app=2 | degF= 10 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7            d_app=2 | degF= 10 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-6            d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-6            d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-6            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-6            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9/2          d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9/2          d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-9/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7/2          d_app=2 | degF= 13 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7/2          d_app=2 | degF= 13 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-7/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-5/2          d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-5/2          d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-5/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-5/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-3/2          d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-3/2          d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-3/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-3/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-1/2          d_app=2 | degF=  7 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-1/2          d_app=2 | degF=  7 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-1/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=-1/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=3/2           d_app=2 | degF=  7 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=3/2           d_app=2 | degF=  7 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=3/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=3/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=5/2           d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=5/2           d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=5/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=5/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7/2           d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7/2           d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9/2           d_app=2 | degF= 13 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9/2           d_app=2 | degF= 13 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9/2           d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11/2          d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11/2          d_app=2 | degF= 15 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11/2          d_app=2 | degF=  6 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7             d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7             d_app=2 | degF=  9 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7             d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=7             d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=8             d_app=2 | degF= 10 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=8             d_app=2 | degF= 10 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=8             d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=8             d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9             d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9             d_app=2 | degF= 11 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9             d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=9             d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=10            d_app=2 | degF= 12 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=10            d_app=2 | degF= 12 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=10            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=10            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11            d_app=2 | degF=  9 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=11            d_app=2 | degF=  9 rec_dans_F=1 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=11            d_app=2 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=11            d_app=2 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 192 σ ; égal au noyau max=False
+F1 spécial    t=11            d_app=2 | degF= 13 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=11            d_app=2 | degF= 13 rec_dans_F=1 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=12            d_app=2 | degF= 14 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=12            d_app=2 | degF= 14 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=12            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+F1 spécial    t=12            d_app=2 | degF=  3 rec_dans_F=0 dimE=4 dimKerΘ=1 dimImΘ=3 d_fact(anc)=2 d_fact=2 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 32 σ ; égal au noyau max=True
+sporadique    S1              d_app=1 | degF=  9 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 96 σ ; égal au noyau max=True
+sporadique    S1              d_app=1 | degF=  9 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 96 σ ; égal au noyau max=True
+sporadique    S1              d_app=1 | degF=  8 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 96 σ ; égal au noyau max=True
+sporadique    S1              d_app=1 | degF=  8 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 96 σ ; égal au noyau max=True
+sporadique    S2              d_app=1 | degF= 12 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 128 σ ; égal au noyau max=True
+sporadique    S2              d_app=1 | degF= 12 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 128 σ ; égal au noyau max=True
+sporadique    S2              d_app=1 | degF=  3 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 128 σ ; égal au noyau max=True
+sporadique    S2              d_app=1 | degF=  3 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 128 σ ; égal au noyau max=True
+sporadique    S3              d_app=1 | degF=  5 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 1728 σ ; égal au noyau max=True
+sporadique    S3              d_app=1 | degF=  5 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 1728 σ ; égal au noyau max=True
+sporadique    S3              d_app=1 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 1728 σ ; égal au noyau max=True
+sporadique    S3              d_app=1 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 1728 σ ; égal au noyau max=True
+sporadique    S4              d_app=1 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 384 σ ; égal au noyau max=True
+sporadique    S4              d_app=1 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 384 σ ; égal au noyau max=True
+sporadique    S4              d_app=1 | degF=  8 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 384 σ ; égal au noyau max=True
+sporadique    S4              d_app=1 | degF=  8 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 384 σ ; égal au noyau max=True
+sporadique    S5              d_app=1 | degF=  9 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 64 σ ; égal au noyau max=True
+sporadique    S5              d_app=1 | degF=  9 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=False 1A-1B∈Im=True Im⊂kerMσ pour 64 σ ; égal au noyau max=True
+sporadique    S5              d_app=1 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 64 σ ; égal au noyau max=True
+sporadique    S5              d_app=1 | degF=  7 rec_dans_F=0 dimE=3 dimKerΘ=1 dimImΘ=2 d_fact(anc)=1 d_fact=1 1A+1B∈Im=True 1A-1B∈Im=False Im⊂kerMσ pour 64 σ ; égal au noyau max=True

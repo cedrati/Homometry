@@ -1,0 +1,15 @@
+k=6 paires=15 noeuds=5364539 coupes_rang=0 coupes_collision=3121888 feuilles=684774 (paires=96, rejetées=684678) familles=32336 coupes_ordre=3839524 coupes_ordre3=112294
+profondeur: rang/collision/feuille
+   3: 0 / 8 / 0
+   4: 0 / 64 / 0
+   5: 0 / 1284 / 0
+   6: 0 / 8526 / 0
+   7: 0 / 145886 / 0
+   8: 0 / 333478 / 0
+   9: 0 / 1157358 / 357534
+  10: 0 / 900656 / 162506
+  11: 0 / 317468 / 59068
+  12: 0 / 160292 / 51362
+  13: 0 / 70072 / 32064
+  14: 0 / 25230 / 21144
+  15: 0 / 1566 / 1096

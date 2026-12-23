@@ -1,0 +1,19 @@
+Python 3.13.18
+sympy 1.14.0 ; python-flint 0.9.0
+Singular : 44105
+EMPREINTES OK
+IDENTIQUE  /tmp/tmp.PcPWr1tA5P/cas_90.json
+scripts Singular comparés
+IDENTIQUE  resultats_singular.json (champ cas ; cas long non relancé)
+IDENTIQUE  resultats_immerges_T3.json (24 cas ; cas long hors partie)
+IDENTIQUE  /tmp/tmp.PcPWr1tA5P/resultats_nilpotence.json
+IDENTIQUE  certificats_quadratiques.json.gz (contenu)
+IDENTIQUE  /tmp/tmp.PcPWr1tA5P/sortie_verifier_certificats.txt
+IDENTIQUE  /tmp/tmp.PcPWr1tA5P/resultats_mecanisme_quadratique.json
+IDENTIQUE  /tmp/tmp.PcPWr1tA5P/resultats_bijection_murs.json
+IDENTIQUE  /tmp/tmp.PcPWr1tA5P/resultats_transition_k7_k8.json
+IDENTIQUE  /tmp/tmp.PcPWr1tA5P/resultats_jouet_1_1_2.json
+échecs : 0
+Dossier temporaire conservé : /tmp/tmp.PcPWr1tA5P
+Code de sortie : 0
+EXIT 0

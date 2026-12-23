@@ -1,0 +1,9 @@
+dim E = 3 ; dim ker Θ = 1 ; dim Im Θ = 2
+dim(Im Θ + <1_A,1_B>) = 3 -> d_fact = 1
+famille F1 (1_A,1_B,U,C) : dim = 4 ; contient Im Θ : True
+Im Θ en coordonnées (1_A,1_B,U,C) :
+    ['1', '1', '0', '0']
+    ['39', '39', '-2', '-29']
+    ['-38', '-38', '2', '29']
+=> Im Θ + translations = <1_A, 1_B, u·U + c·C> (dilatation seule) ?  True ; U ∈ ?  False ; C ∈ ?  False
+direction perdue (représentant du quotient de dim 1 ) : C (variation du rapport c/u à u fixé)

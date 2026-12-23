@@ -1,0 +1,25 @@
+Python 3.13.18
+EMPREINTES OK
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_dualite_109.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_dualite_z7b_46_60.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_complements_109.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_complements_z7b_46_60.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_f1_chambres.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_sporadiques_base.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/sortie_sporadiques_base.txt
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_contre_exemples_k4_D30.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_contre_exemples_k5_D26.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_contre_exemples_k6_D28.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_contre_exemples_k8_D20.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_lissite_k5_D40.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_lissite_k6_D40.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_lissite_k8_D24.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_lissite_k9_D22.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_lissite_k10_D20.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/sortie_controle_rapide_vs_lent.txt
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/resultats_verif_contre_exemples.json
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/sortie_verif_contre_exemples.txt
+IDENTIQUE  /tmp/tmp.HEoO2tOwTh/sortie_bilan_dualite.txt
+Dossier temporaire conservé : /tmp/tmp.HEoO2tOwTh
+Code de sortie : 0
+EXIT 0

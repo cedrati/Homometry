@@ -1,0 +1,38 @@
+// généré par singular_export.py — k9_0_2_5_6_7_11_12_13_19
+LIB "primdec.lib";
+ring R = 0,(a(1..5)),dp;
+option(redSB);
+ideal I = (-54)*a(2)*a(2)*a(2)+(180)*a(2)*a(2)*a(3)+(108)*a(2)*a(2)*a(4)+(-126)*a(2)*a(2)*a(5)+(-150)*a(2)*a(3)*a(3)+(-360)*a(2)*a(3)*a(4)+(300)*a(2)*a(3)*a(5)+(144)*a(2)*a(4)*a(5)+(-96)*a(2)*a(5)*a(5)+(300)*a(3)*a(3)*a(4)+(-150)*a(3)*a(3)*a(5)+(-240)*a(3)*a(4)*a(5)+(120)*a(3)*a(5)*a(5)+(48)*a(4)*a(5)*a(5)+(-24)*a(5)*a(5)*a(5),(-108)*a(2)*a(2)*a(2)*a(2)+(576)*a(2)*a(2)*a(2)*a(3)+(216)*a(2)*a(2)*a(2)*a(4)+(-360)*a(2)*a(2)*a(2)*a(5)+(-1020)*a(2)*a(2)*a(3)*a(3)+(-1152)*a(2)*a(2)*a(3)*a(4)+(1464)*a(2)*a(2)*a(3)*a(5)+(504)*a(2)*a(2)*a(4)*a(5)+(-444)*a(2)*a(2)*a(5)*a(5)+(600)*a(2)*a(3)*a(3)*a(3)+(2040)*a(2)*a(3)*a(3)*a(4)+(-1800)*a(2)*a(3)*a(3)*a(5)+(-1776)*a(2)*a(3)*a(4)*a(5)+(1224)*a(2)*a(3)*a(5)*a(5)+(384)*a(2)*a(4)*a(5)*a(5)+(-240)*a(2)*a(5)*a(5)*a(5)+(-1200)*a(3)*a(3)*a(3)*a(4)+(600)*a(3)*a(3)*a(3)*a(5)+(1560)*a(3)*a(3)*a(4)*a(5)+(-780)*a(3)*a(3)*a(5)*a(5)+(-672)*a(3)*a(4)*a(5)*a(5)+(336)*a(3)*a(5)*a(5)*a(5)+(96)*a(4)*a(5)*a(5)*a(5)+(-48)*a(5)*a(5)*a(5)*a(5),(18)*a(2)*a(2)+(-60)*a(2)*a(3)+(24)*a(2)*a(5)+(50)*a(3)*a(3)+(-40)*a(3)*a(5)+(8)*a(5)*a(5),(-18)*a(2)*a(2)+(60)*a(2)*a(3)+(-24)*a(2)*a(5)+(-50)*a(3)*a(3)+(40)*a(3)*a(5)+(-8)*a(5)*a(5);
+ideal I2 = (18)*a(2)*a(2)+(-60)*a(2)*a(3)+(24)*a(2)*a(5)+(50)*a(3)*a(3)+(-40)*a(3)*a(5)+(8)*a(5)*a(5),(-18)*a(2)*a(2)+(60)*a(2)*a(3)+(-24)*a(2)*a(5)+(-50)*a(3)*a(3)+(40)*a(3)*a(5)+(-8)*a(5)*a(5);
+ideal Jn = (3/2)*a(2)+(-5/2)*a(3)+(1)*a(5);
+list P; P[1] = ideal((1)*a(2)+(-5/3)*a(3)+(2/3)*a(5));
+ideal sI = std(I); ideal sI2 = std(I2);
+int egal_I_I2 = (size(reduce(I, sI2)) == 0) && (size(reduce(I2, sI)) == 0);
+ideal Rad = radical(I); ideal sRad = std(Rad); ideal sJn = std(Jn);
+int egal_rad_Jn = (size(reduce(Rad, sJn)) == 0) && (size(reduce(Jn, sRad)) == 0);
+int I_radical = (size(reduce(Rad, sI)) == 0);
+list mins = minAssGTZ(I);
+int nmin = size(mins); int nb = size(P); int corresp = 0; int i; int j;
+for (i = 1; i <= nmin; i++) { for (j = 1; j <= nb; j++) { if ((size(reduce(mins[i], std(P[j]))) == 0) && (size(reduce(P[j], std(mins[i]))) == 0)) { corresp++; } } }
+list pd = primdecGTZ(I);
+int nass = size(pd); int nemb = 0; int estmin;
+for (i = 1; i <= nass; i++) { estmin = 0; for (j = 1; j <= nmin; j++) { if ((size(reduce(pd[i][2], std(mins[j]))) == 0) && (size(reduce(mins[j], std(pd[i][2]))) == 0)) { estmin = 1; } } if (estmin == 0) { nemb++; } }
+int s = 0; int trouve = 0; ideal Rs = Rad;
+for (i = 1; (i <= 6) && (trouve == 0); i++) { if (i > 1) { Rs = std(Rs * Rad); } if (size(reduce(Rs, sI)) == 0) { s = i; trouve = 1; } }
+print("RESULTAT nom=k9_0_2_5_6_7_11_12_13_19");
+print("dim_krull=" + string(dim(sI)));
+print("egal_I_I2=" + string(egal_I_I2));
+print("egal_rad_Jn=" + string(egal_rad_Jn));
+print("I_radical=" + string(I_radical));
+print("nb_premiers_minimaux=" + string(nmin));
+print("nb_branches_nous=" + string(nb));
+print("correspondances_premiers_branches=" + string(corresp));
+print("nb_composantes_primaires=" + string(nass));
+print("nb_premiers_immerges=" + string(nemb));
+print("indice_nilradical=" + string(s));
+list pd2 = primdecSY(I); int nemb2 = 0;
+for (i = 1; i <= size(pd2); i++) { estmin = 0; for (j = 1; j <= nmin; j++) { if ((size(reduce(pd2[i][2], std(mins[j]))) == 0) && (size(reduce(mins[j], std(pd2[i][2]))) == 0)) { estmin = 1; } } if (estmin == 0) { nemb2++; } }
+print("nb_composantes_primaires_SY=" + string(size(pd2)));
+print("nb_premiers_immerges_SY=" + string(nemb2));
+string ass = ""; for (i = 1; i <= nass; i++) { ass = ass + "[dim " + string(dim(std(pd[i][2]))) + "]"; } print("dims_premiers_associes=" + ass);
+quit;

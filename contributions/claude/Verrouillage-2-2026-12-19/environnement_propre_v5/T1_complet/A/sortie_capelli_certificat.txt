@@ -1,0 +1,4 @@
+T : bnfcertify = 1 (1 = certifié sans GRH) ; nombre de classes = 1 ; unité fondamentale ε = [Mod(y, y^3 - y^2 + 1)] ; θ = ε^a·(torsion) avec exposants bnfisunit = [1, 0]~
+T# : bnfcertify = 1 (1 = certifié sans GRH) ; nombre de classes = 1 ; unité fondamentale ε = [Mod(y^2 - 1, y^3 - y + 1)] ; θ = ε^a·(torsion) avec exposants bnfisunit = [-1, 1]~
+contrôle fini : T(x^u) et T#(x^u) irréductibles pour u = 1..200 : True
+valeurs de u aux 22 rapports spéciaux : u ∈ {1, 2} (dénominateurs de t) — couvertes par le contrôle fini et par l'argument général

@@ -1,0 +1,4 @@
+(L-a) True
+(L-b) pgcd(a,b) = 1 ; a réciproque : True ; b réciproque : True
+(L-c) True
+contrôle gcd(S, S#) sur 11022 couples admissibles : écarts = 0 []

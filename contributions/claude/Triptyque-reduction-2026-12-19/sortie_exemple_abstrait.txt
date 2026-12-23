@@ -1,0 +1,4 @@
+base de Gröbner : [x**2*y, x*y**2]
+xy mod I = x*y (≠ 0 : xy ∉ I)
+(xy)^2 mod I = 0 (= 0 : xy ∈ rad I)
+partie linéaire de I : aucune ; formes linéaires nulles sur les deux axes : aucune ⇒ défaut tangent nul

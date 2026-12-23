@@ -1,0 +1,2 @@
+'Trois.au_moins_quatre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trois.parite_h' depends on axioms: [propext, Classical.choice, Quot.sound]

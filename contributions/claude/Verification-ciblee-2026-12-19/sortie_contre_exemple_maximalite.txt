@@ -1,0 +1,4 @@
+dimensions des noyaux réalisés : [3, 4]
+V' = <1_A,1_B,X> : True
+dim(Im Θ + <τ_A,τ_B>) = 4 ; contient V' : True
+=> égalité Im Θ + τ = V' : False   (attendu : False, d'où la nécessité de la maximalité)

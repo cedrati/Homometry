@@ -1,0 +1,218 @@
+[
+ {
+  "t": "-5",
+  "u": 1,
+  "c": -5,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 2,
+  "motifs": [
+   "H2 FG (0, 0)[1]~(5, 1)[1]",
+   "H2 F#G (0, 0)[1]~(5, 1)[1]"
+  ]
+ },
+ {
+  "t": "-4",
+  "u": 1,
+  "c": -4,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 4,
+  "motifs": [
+   "H2 FG (0, 0)[1]~(4, 1)[0]",
+   "H2 FG (1, 0)[1]~(5, 1)[1]",
+   "H2 F#G (0, 0)[1]~(4, 1)[1]",
+   "H2 F#G (1, 0)[0]~(5, 1)[1]"
+  ]
+ },
+ {
+  "t": "-3",
+  "u": 1,
+  "c": -3,
+  "statut": "paire triviale",
+  "special_distances": true,
+  "nb_violations": 6,
+  "motifs": [
+   "H2 FG (0, 0)[1]~(3, 1)[0]",
+   "H2 FG (1, 0)[1]~(4, 1)[0]",
+   "H2 FG (2, 0)[0]~(5, 1)[1]",
+   "H2 F#G (0, 0)[1]~(3, 1)[0]",
+   "H2 F#G (1, 0)[0]~(4, 1)[1]",
+   "H2 F#G (2, 0)[0]~(5, 1)[1]"
+  ]
+ },
+ {
+  "t": "-2",
+  "u": 1,
+  "c": -2,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 9,
+  "motifs": [
+   "H1 supp G_U (0, 0)~(2, 1)",
+   "H2 FG (0, 0)[1]~(2, 1)[0]",
+   "H2 FG (1, 0)[1]~(3, 1)[0]",
+   "H2 FG (2, 0)[0]~(4, 1)[0]",
+   "H2 FG (3, 0)[1]~(5, 1)[1]",
+   "H2 F#G (0, 0)[1]~(2, 1)[0]",
+   "H2 F#G (1, 0)[0]~(3, 1)[0]",
+   "H2 F#G (2, 0)[0]~(4, 1)[1]",
+   "H2 F#G (3, 0)[1]~(5, 1)[1]"
+  ]
+ },
+ {
+  "t": "-1",
+  "u": 1,
+  "c": -1,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 12,
+  "motifs": [
+   "H1 supp G_U (0, 0)~(1, 1)",
+   "H1 supp G_U (1, 0)~(2, 1)",
+   "H2 FG (0, 0)[1]~(1, 1)[1]",
+   "H2 FG (1, 0)[1]~(2, 1)[0]",
+   "H2 FG (2, 0)[0]~(3, 1)[0]",
+   "H2 FG (3, 0)[1]~(4, 1)[0]",
+   "H2 FG (4, 0)[0]~(5, 1)[1]",
+   "H2 F#G (0, 0)[1]~(1, 1)[0]",
+   "H2 F#G (1, 0)[0]~(2, 1)[0]",
+   "H2 F#G (2, 0)[0]~(3, 1)[0]",
+   "H2 F#G (3, 0)[1]~(4, 1)[1]",
+   "H2 F#G (4, 0)[0]~(5, 1)[1]"
+  ]
+ },
+ {
+  "t": "0",
+  "u": 1,
+  "c": 0,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 15,
+  "motifs": [
+   "H1 supp G_U (0, 0)~(0, 1)",
+   "H1 supp G_U (1, 0)~(1, 1)",
+   "H1 supp G_U (2, 0)~(2, 1)",
+   "H2 FG (0, 0)[1]~(0, 1)[1]",
+   "H2 FG (1, 0)[1]~(1, 1)[1]",
+   "H2 FG (2, 0)[0]~(2, 1)[0]",
+   "H2 FG (3, 0)[1]~(3, 1)[0]",
+   "H2 FG (4, 0)[0]~(4, 1)[0]",
+   "H2 FG (5, 0)[0]~(5, 1)[1]",
+   "H2 F#G (0, 0)[1]~(0, 1)[1]",
+   "H2 F#G (1, 0)[0]~(1, 1)[0]",
+   "H2 F#G (2, 0)[0]~(2, 1)[0]",
+   "H2 F#G (3, 0)[1]~(3, 1)[0]",
+   "H2 F#G (4, 0)[0]~(4, 1)[1]",
+   "H2 F#G (5, 0)[1]~(5, 1)[1]"
+  ]
+ },
+ {
+  "t": "1",
+  "u": 1,
+  "c": 1,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 15,
+  "motifs": [
+   "H1 supp G_U (1, 0)~(0, 1)",
+   "H1 supp G_U (2, 0)~(1, 1)",
+   "H1 supp G_U (3, 0)~(2, 1)",
+   "H2 FG (0, 1)[1]~(1, 0)[1]",
+   "H2 FG (1, 1)[1]~(2, 0)[0]",
+   "H2 FG (2, 1)[0]~(3, 0)[1]",
+   "H2 FG (3, 1)[0]~(4, 0)[0]",
+   "H2 FG (4, 1)[0]~(5, 0)[0]",
+   "H2 FG (5, 1)[1]~(6, 0)[1]",
+   "H2 F#G (0, 1)[1]~(1, 0)[0]",
+   "H2 F#G (1, 1)[0]~(2, 0)[0]",
+   "H2 F#G (2, 1)[0]~(3, 0)[1]",
+   "H2 F#G (3, 1)[0]~(4, 0)[0]",
+   "H2 F#G (4, 1)[1]~(5, 0)[1]",
+   "H2 F#G (5, 1)[1]~(6, 0)[1]"
+  ]
+ },
+ {
+  "t": "2",
+  "u": 1,
+  "c": 2,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 12,
+  "motifs": [
+   "H1 supp G_U (2, 0)~(0, 1)",
+   "H1 supp G_U (3, 0)~(1, 1)",
+   "H2 FG (0, 1)[1]~(2, 0)[0]",
+   "H2 FG (1, 1)[1]~(3, 0)[1]",
+   "H2 FG (2, 1)[0]~(4, 0)[0]",
+   "H2 FG (3, 1)[0]~(5, 0)[0]",
+   "H2 FG (4, 1)[0]~(6, 0)[1]",
+   "H2 F#G (0, 1)[1]~(2, 0)[0]",
+   "H2 F#G (1, 1)[0]~(3, 0)[1]",
+   "H2 F#G (2, 1)[0]~(4, 0)[0]",
+   "H2 F#G (3, 1)[0]~(5, 0)[1]",
+   "H2 F#G (4, 1)[1]~(6, 0)[1]"
+  ]
+ },
+ {
+  "t": "3",
+  "u": 1,
+  "c": 3,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 9,
+  "motifs": [
+   "H1 supp G_U (3, 0)~(0, 1)",
+   "H2 FG (0, 1)[1]~(3, 0)[1]",
+   "H2 FG (1, 1)[1]~(4, 0)[0]",
+   "H2 FG (2, 1)[0]~(5, 0)[0]",
+   "H2 FG (3, 1)[0]~(6, 0)[1]",
+   "H2 F#G (0, 1)[1]~(3, 0)[1]",
+   "H2 F#G (1, 1)[0]~(4, 0)[0]",
+   "H2 F#G (2, 1)[0]~(5, 0)[1]",
+   "H2 F#G (3, 1)[0]~(6, 0)[1]"
+  ]
+ },
+ {
+  "t": "4",
+  "u": 1,
+  "c": 4,
+  "statut": "paire triviale",
+  "special_distances": true,
+  "nb_violations": 6,
+  "motifs": [
+   "H2 FG (0, 1)[1]~(4, 0)[0]",
+   "H2 FG (1, 1)[1]~(5, 0)[0]",
+   "H2 FG (2, 1)[0]~(6, 0)[1]",
+   "H2 F#G (0, 1)[1]~(4, 0)[0]",
+   "H2 F#G (1, 1)[0]~(5, 0)[1]",
+   "H2 F#G (2, 1)[0]~(6, 0)[1]"
+  ]
+ },
+ {
+  "t": "5",
+  "u": 1,
+  "c": 5,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 4,
+  "motifs": [
+   "H2 FG (0, 1)[1]~(5, 0)[0]",
+   "H2 FG (1, 1)[1]~(6, 0)[1]",
+   "H2 F#G (0, 1)[1]~(5, 0)[1]",
+   "H2 F#G (1, 1)[0]~(6, 0)[1]"
+  ]
+ },
+ {
+  "t": "6",
+  "u": 1,
+  "c": 6,
+  "statut": "collision de points (hors famille)",
+  "special_distances": true,
+  "nb_violations": 2,
+  "motifs": [
+   "H2 FG (0, 1)[1]~(6, 0)[1]",
+   "H2 F#G (0, 1)[1]~(6, 0)[1]"
+  ]
+ }
+]

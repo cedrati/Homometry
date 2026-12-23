@@ -1,0 +1,15 @@
+rapports violant (H) : 12
+  t=-5     collision de points (hors famille)   spécial_distances=True  violations=2
+  t=-4     collision de points (hors famille)   spécial_distances=True  violations=4
+  t=-3     paire triviale                       spécial_distances=True  violations=6
+  t=-2     collision de points (hors famille)   spécial_distances=True  violations=9
+  t=-1     collision de points (hors famille)   spécial_distances=True  violations=12
+  t=0      collision de points (hors famille)   spécial_distances=True  violations=15
+  t=1      collision de points (hors famille)   spécial_distances=True  violations=15
+  t=2      collision de points (hors famille)   spécial_distances=True  violations=12
+  t=3      collision de points (hors famille)   spécial_distances=True  violations=9
+  t=4      paire triviale                       spécial_distances=True  violations=6
+  t=5      collision de points (hors famille)   spécial_distances=True  violations=4
+  t=6      collision de points (hors famille)   spécial_distances=True  violations=2
+admissibles : []
+dont NON spéciaux pour les distances : []

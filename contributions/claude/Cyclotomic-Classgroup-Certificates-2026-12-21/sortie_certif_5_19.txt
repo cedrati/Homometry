@@ -1,0 +1,6 @@
+p=5 degré=4 h=1 Cl=[] bnfcertify=1 (bnfinit 0 s, certification 0 s)
+p=7 degré=6 h=1 Cl=[] bnfcertify=1 (bnfinit 0 s, certification 0 s)
+p=11 degré=10 h=1 Cl=[] bnfcertify=1 (bnfinit 0 s, certification 0 s)
+p=13 degré=12 h=1 Cl=[] bnfcertify=1 (bnfinit 0 s, certification 0 s)
+p=17 degré=16 h=1 Cl=[] bnfcertify=1 (bnfinit 0 s, certification 1 s)
+p=19 degré=18 h=1 Cl=[] bnfcertify=1 (bnfinit 0 s, certification 1 s)

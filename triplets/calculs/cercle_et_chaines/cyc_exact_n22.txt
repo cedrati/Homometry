@@ -1,0 +1,18 @@
+n=6 collisions 0 paires 0 parite violee 0 | histogramme m: 0 0 0 0 0 0 0 0 0 0 0 0 | min par taille:
+n=7 collisions 0 paires 0 parite violee 0 | histogramme m: 0 0 0 0 0 0 0 0 0 0 0 0 | min par taille:
+n=8 collisions 0 paires 1 parite violee 0 | histogramme m: 0 0 1 0 0 0 0 0 0 0 0 0 | min par taille: 4:2
+n=9 collisions 0 paires 0 parite violee 0 | histogramme m: 0 0 0 0 0 0 0 0 0 0 0 0 | min par taille:
+n=10 collisions 0 paires 3 parite violee 0 | histogramme m: 0 0 0 2 0 0 1 0 0 0 0 0 | min par taille: 5:3
+n=11 collisions 0 paires 0 parite violee 0 | histogramme m: 0 0 0 0 0 0 0 0 0 0 0 0 | min par taille:
+n=12 collisions 0 paires 23 parite violee 0 | histogramme m: 0 0 2 6 9 0 4 2 0 0 0 0 | min par taille: 4:2 5:3 6:3 7:3 8:2
+  4 notes : 0 1 4 6 / 0 1 3 7 / 
+n=13 collisions 0 paires 6 parite violee 0 | histogramme m: 0 0 0 0 2 0 4 0 0 0 0 0 | min par taille: 4:4 6:6 7:6 9:4
+n=14 collisions 0 paires 72 parite violee 0 | histogramme m: 0 0 0 9 6 9 24 12 0 9 3 0 | min par taille: 5:3 6:6 7:3 8:6 9:3
+n=15 collisions 0 paires 80 parite violee 0 | histogramme m: 0 0 0 0 4 40 36 0 0 0 0 0 | min par taille: 5:6 6:4 7:5 8:5 9:4 10:6
+n=16 collisions 0 paires 397 parite violee 0 | histogramme m: 0 0 8 12 62 14 70 62 62 32 38 37 | min par taille: 4:2 5:3 6:4 7:3 8:2 9:3 10:4 11:3 12:2
+n=17 collisions 0 paires 184 parite violee 0 | histogramme m: 0 0 0 0 16 0 24 16 16 64 16 32 | min par taille: 6:9 7:7 8:4 9:4 10:7 11:9
+n=18 collisions 0 paires 1710 parite violee 0 | histogramme m: 4 0 0 35 51 66 249 174 234 219 144 534 | min par taille: 5:3 6:3 7:3 8:5 9:0 10:5 11:3 12:3 13:3
+n=19 collisions 0 paires 648 parite violee 0 | histogramme m: 0 0 0 0 24 0 72 36 36 90 72 318 | min par taille: 6:8 7:7 8:7 9:4 10:4 11:7 12:7 13:8
+n=20 collisions 0 paires 6248 parite violee 0 | histogramme m: 6 0 24 48 188 126 247 372 442 354 612 3829 | min par taille: 4:2 5:3 6:4 7:3 8:2 9:3 10:0 11:3 12:2 13:3 14:4 15:3 16:2
+n=21 collisions 0 paires 4912 parite violee 0 | histogramme m: 2 0 0 0 22 180 508 24 48 432 378 3318 | min par taille: 6:5 7:5 8:5 9:4 10:0 11:0 12:4 13:5 14:5 15:5
+n=22 collisions 0 paires 18660 parite violee 0 | histogramme m: 0 0 0 75 190 90 385 715 370 600 725 15510 | min par taille: 5:3 6:6 7:3 8:6 9:3 10:6 11:3 12:6 13:3 14:6 15:3 16:6 17:3

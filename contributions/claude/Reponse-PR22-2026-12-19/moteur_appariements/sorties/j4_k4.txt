@@ -1,0 +1,11 @@
+  [niveau 1] q=1 noeuds=17 paires=0 familles=0
+  [niveau 1] q=2 noeuds=33 paires=0 familles=0
+  [niveau 1] q=3 noeuds=52 paires=0 familles=0
+  [niveau 1] q=4 noeuds=69 paires=0 familles=0
+  [niveau 1] q=5 noeuds=88 paires=0 familles=0
+k=4 paires=6 noeuds=88 coupes_rang=0 coupes_collision=30 feuilles=6 (paires=0, rejetées=6) familles=0 coupes_ordre=18 coupes_triviales=10
+profondeur: rang/collision/feuille
+   3: 0 / 4 / 0
+   4: 0 / 16 / 0
+   5: 0 / 6 / 6
+   6: 0 / 4 / 0

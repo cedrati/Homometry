@@ -1,0 +1,6 @@
+IDENTIQUE  sortie_murs_temoins.txt
+DIFFÉRENT  sortie_capelli_certificat.txt (voir diff_sortie_capelli_certificat.txt)
+IDENTIQUE  sortie_rang_jacobien_exact.txt
+EMPREINTES A IDENTIQUES
+BILAN v5 : partie A ÉCHEC ; partie B non exécutée
+CODE 1

@@ -1,0 +1,1 @@
+Q(u,c) à 7 points, pgcd = 1, diam <= 112 : 2981 couples ; présents dans une paire homométrique : 0 []

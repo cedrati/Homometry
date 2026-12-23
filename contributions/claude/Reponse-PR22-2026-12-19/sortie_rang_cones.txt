@@ -1,0 +1,8 @@
+F1 (1, 13) -> paramètres = 2 (appariements testés 32)
+F1 (2, 23) -> paramètres = 2 (appariements testés 32)
+F1 (3, 50) -> paramètres = 2 (appariements testés 32)
+sporadique [0, 4, 5, 8, 10, 15, 17] -> paramètres = 1 (appariements testés 96)
+sporadique [0, 1, 7, 9, 11, 12, 15] -> paramètres = 1 (appariements testés 128)
+sporadique [0, 3, 5, 7, 10, 11, 12] -> paramètres = 1 (appariements testés 1728)
+sporadique [0, 2, 7, 8, 9, 12, 15] -> paramètres = 1 (appariements testés 384)
+sporadique [0, 3, 4, 6, 11, 15, 16] -> paramètres = 1 (appariements testés 64)

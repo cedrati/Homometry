@@ -1,0 +1,19 @@
+  [niveau 1] q=1 noeuds=2411 paires=0 familles=2
+  [niveau 1] q=2 noeuds=4821 paires=0 familles=4
+  [niveau 1] q=3 noeuds=6483 paires=0 familles=4
+  [niveau 1] q=4 noeuds=7990 paires=0 familles=4
+  [niveau 1] q=5 noeuds=9652 paires=0 familles=4
+  [niveau 1] q=6 noeuds=10577 paires=0 familles=4
+  [niveau 1] q=7 noeuds=11023 paires=0 familles=4
+  [niveau 1] q=8 noeuds=11469 paires=0 familles=4
+  [niveau 1] q=9 noeuds=12394 paires=0 familles=4
+k=5 paires=10 noeuds=12394 coupes_rang=0 coupes_collision=6356 feuilles=952 (paires=0, rejetées=952) familles=4 coupes_ordre=6506 coupes_triviales=214
+profondeur: rang/collision/feuille
+   3: 0 / 6 / 0
+   4: 0 / 28 / 0
+   5: 0 / 216 / 0
+   6: 0 / 2182 / 0
+   7: 0 / 2688 / 476
+   8: 0 / 886 / 288
+   9: 0 / 314 / 188
+  10: 0 / 36 / 0

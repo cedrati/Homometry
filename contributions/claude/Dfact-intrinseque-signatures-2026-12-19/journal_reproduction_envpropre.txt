@@ -1,0 +1,10 @@
+Python 3.13.18
+sympy 1.14.0
+IDENTIQUE  /tmp/tmp.bltE4sZ0Xu/resultats_dfact_intrinseque_v2.json
+IDENTIQUE  /tmp/tmp.bltE4sZ0Xu/resultats_cycles_communs_109.json
+IDENTIQUE  /tmp/tmp.bltE4sZ0Xu/resultats_reflexion_partielle_109.json
+IDENTIQUE  /tmp/tmp.bltE4sZ0Xu/resultats_echange_109.json
+IDENTIQUE  /tmp/tmp.bltE4sZ0Xu/resultats_graphes_transport_109.json
+Dossier temporaire conservé : /tmp/tmp.bltE4sZ0Xu
+Code de sortie : 0
+EXIT 0

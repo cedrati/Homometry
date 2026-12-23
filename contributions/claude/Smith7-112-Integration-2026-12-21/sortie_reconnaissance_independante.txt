@@ -1,0 +1,1 @@
+z7b_6_112.txt : paires = 1035 ; reconnues F1 (factorisation de Rosenblatt–Seymour) = 999 ; sporadiques (pgcd + forme) = 36 ; non reconnues = 0

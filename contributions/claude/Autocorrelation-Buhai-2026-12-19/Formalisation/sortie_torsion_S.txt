@@ -1,0 +1,14 @@
+Résultants exacts Res_y(S, f_i) :
+f1=S(x,-y): 2*(x + 1)*(x**2 + 1)*(x**2 + x + 1)
+f2=S(-x,y): -2*x**3*(x**2 + 1)
+f3=S(-x,-y): 2*(x**2 + 1)
+f4=S(x^2,y^2): 2*(x**2 + 1)*(x**2 + x + 1)*(x**6 + x**5 + x**4 + x**3 + x**2 + x + 1)
+f5=S(x^2,-y^2): -2*x**3*(x**2 + 1)*(x**2 + x + 1)
+f6=S(-x^2,y^2): 2*(x + 1)*(x**6 + x**2 + x + 1)
+  facteur non cyclotomique x**6 + x**2 + x + 1 : irréductible modulo 3
+f7=S(-x^2,-y^2): -2*x**3*(x + 1)*(x**6 + x**5 + x**4 + 1)
+  facteur non cyclotomique x**6 + x**5 + x**4 + 1 : irréductible modulo 3
+Ordres possibles de x : [2, 3, 4, 7]
+Couples d'ordres (ordre(x), ordre(y)) possibles : [(7, 7, x**6 + x**5 + x**4 + x**3 + x**2 + x + 1)]
+Pour n=7, le PGCD est Phi_7(x), et y=x^4 est vérifié modulo Phi_7(x).
+Conclusion exacte : les points de torsion sont (zeta_7^k, zeta_7^(4k)), k=1,...,6.

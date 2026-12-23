@@ -1,0 +1,109 @@
+  1 A=[0, 1, 3, 6, 21, 22, 26] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  2 A=[0, 1, 3, 6, 22, 23, 27] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  3 A=[0, 1, 5, 22, 23, 25, 28] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  4 A=[0, 1, 3, 6, 24, 25, 29] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  5 A=[0, 1, 3, 6, 25, 26, 30] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  6 A=[0, 1, 3, 6, 26, 27, 31] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  7 A=[0, 1, 3, 6, 27, 28, 32] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  8 A=[0, 1, 3, 6, 28, 29, 33] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+  9 A=[0, 1, 3, 6, 29, 30, 34] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 10 A=[0, 1, 5, 29, 30, 32, 35] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 11 A=[0, 1, 3, 6, 31, 32, 36] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 12 A=[0, 1, 3, 6, 32, 33, 37] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 13 A=[0, 1, 5, 32, 33, 35, 38] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 14 A=[0, 1, 3, 6, 34, 35, 39] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 15 A=[0, 1, 5, 34, 35, 37, 40] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 16 A=[0, 1, 3, 6, 36, 37, 41] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 17 A=[0, 1, 3, 6, 37, 38, 42] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 18 A=[0, 1, 3, 6, 38, 39, 43] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 19 A=[0, 1, 5, 38, 39, 41, 44] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 20 A=[0, 1, 3, 6, 40, 41, 45] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 21 A=[0, 1, 15, 21, 25, 26, 30] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 22 A=[0, 1, 16, 20, 25, 26, 31] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 23 A=[0, 1, 18, 25, 30, 31, 36] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 24 A=[0, 1, 6, 7, 19, 30, 37] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 25 A=[0, 1, 7, 8, 21, 36, 42] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 26 A=[0, 1, 7, 8, 22, 35, 43] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 27 A=[0, 3, 9, 16, 18, 19, 31] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 28 A=[0, 3, 9, 17, 18, 20, 32] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 29 A=[0, 3, 4, 7, 15, 20, 27] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 30 A=[0, 3, 9, 14, 17, 18, 29] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 31 A=[0, 3, 15, 16, 19, 25, 34] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 32 A=[0, 4, 5, 9, 17, 20, 29] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 33 A=[0, 4, 11, 12, 15, 24, 31] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 34 A=[0, 4, 17, 20, 21, 29, 41] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 35 A=[0, 4, 12, 23, 24, 27, 43] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 36 A=[0, 4, 5, 9, 19, 25, 34] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 37 A=[0, 4, 9, 13, 20, 21, 33] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 38 A=[0, 4, 12, 19, 23, 24, 39] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 39 A=[0, 4, 20, 21, 25, 33, 45] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 40 A=[0, 5, 11, 15, 16, 30, 36] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 41 A=[0, 5, 9, 14, 24, 25, 39] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 42 A=[0, 5, 23, 24, 30, 35, 41] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 43 A=[0, 5, 11, 16, 25, 26, 41] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 44 A=[0, 6, 13, 18, 19, 36, 43] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 45 A=[0, 2, 14, 16, 20, 22, 26] dimW_commun direct=3 intrinsèque=3 dimW_somme=15 supports min (arêtes)={3: 1, 8: 1, 9: 1, 16: 1, 17: 3, 18: 3} invariant=True
+ 46 A=[0, 2, 5, 7, 15, 27, 30] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 47 A=[0, 2, 17, 20, 25, 27, 32] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 48 A=[0, 2, 6, 12, 16, 18, 26] dimW_commun direct=2 intrinsèque=2 dimW_somme=15 supports min (arêtes)={9: 1, 12: 1} invariant=True
+ 49 A=[0, 2, 14, 18, 22, 24, 30] dimW_commun direct=3 intrinsèque=3 dimW_somme=14 supports min (arêtes)={4: 1, 7: 1, 9: 1, 13: 1, 15: 1, 17: 2, 19: 1} invariant=True
+ 50 A=[0, 4, 6, 10, 18, 20, 30] dimW_commun direct=3 intrinsèque=3 dimW_somme=14 supports min (arêtes)={3: 1, 12: 1, 13: 2, 14: 2, 15: 1, 18: 1} invariant=True
+ 51 A=[0, 4, 6, 14, 18, 20, 30] dimW_commun direct=2 intrinsèque=2 dimW_somme=15 supports min (arêtes)={10: 1, 12: 1, 20: 1} invariant=True
+ 52 A=[0, 2, 6, 8, 18, 32, 36] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 53 A=[0, 4, 18, 20, 22, 30, 42] dimW_commun direct=5 intrinsèque=5 dimW_somme=14 supports min (arêtes)={3: 1, 6: 2, 7: 1, 8: 3, 9: 3, 10: 4, 11: 2, 12: 6, 13: 2, 14: 3, 15: 2} invariant=True
+ 54 A=[0, 2, 10, 15, 17, 21, 27] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 55 A=[0, 2, 10, 16, 18, 22, 28] dimW_commun direct=3 intrinsèque=3 dimW_somme=15 supports min (arêtes)={9: 1, 11: 2, 12: 3, 13: 2} invariant=True
+ 56 A=[0, 2, 10, 17, 19, 23, 29] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 57 A=[0, 2, 10, 18, 20, 24, 30] dimW_commun direct=4 intrinsèque=4 dimW_somme=14 supports min (arêtes)={3: 1, 8: 1, 9: 4, 10: 1, 11: 1, 12: 2, 13: 1} invariant=True
+ 58 A=[0, 2, 10, 20, 24, 26, 32] dimW_commun direct=4 intrinsèque=4 dimW_somme=13 supports min (arêtes)={4: 2, 8: 1, 9: 1, 10: 2, 11: 1, 12: 1, 14: 2, 16: 3, 18: 1} invariant=True
+ 59 A=[0, 2, 20, 24, 30, 32, 38] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 60 A=[0, 2, 10, 19, 21, 25, 31] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 61 A=[0, 2, 6, 12, 22, 24, 32] dimW_commun direct=4 intrinsèque=4 dimW_somme=14 supports min (arêtes)={7: 4, 8: 2, 9: 1, 12: 1, 13: 2, 14: 1} invariant=True
+ 62 A=[0, 2, 6, 12, 23, 25, 33] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 63 A=[0, 2, 10, 22, 24, 28, 34] dimW_commun direct=5 intrinsèque=5 dimW_somme=14 supports min (arêtes)={5: 1, 7: 2, 8: 4, 9: 6, 10: 5, 11: 4, 12: 5, 13: 6, 14: 3} invariant=True
+ 64 A=[0, 2, 10, 23, 25, 29, 35] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 65 A=[0, 2, 6, 12, 26, 28, 36] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 66 A=[0, 2, 10, 25, 27, 31, 37] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 67 A=[0, 2, 6, 12, 28, 30, 38] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 68 A=[0, 2, 10, 27, 29, 33, 39] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 69 A=[0, 2, 6, 12, 30, 32, 40] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 70 A=[0, 2, 6, 12, 31, 33, 41] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 71 A=[0, 2, 6, 12, 32, 34, 42] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 72 A=[0, 2, 10, 31, 33, 37, 43] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 73 A=[0, 2, 6, 12, 34, 36, 44] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 74 A=[0, 2, 6, 12, 35, 37, 45] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 75 A=[0, 2, 7, 9, 21, 37, 42] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 76 A=[0, 2, 23, 28, 35, 37, 44] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 77 A=[0, 3, 8, 11, 15, 17, 26] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 78 A=[0, 3, 10, 13, 15, 19, 28] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 79 A=[0, 3, 5, 8, 18, 25, 33] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 80 A=[0, 3, 15, 17, 20, 26, 35] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 81 A=[0, 5, 12, 15, 17, 30, 37] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 82 A=[0, 5, 8, 13, 23, 25, 38] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 83 A=[0, 4, 12, 14, 18, 24, 34] dimW_commun direct=4 intrinsèque=4 dimW_somme=14 supports min (arêtes)={3: 1, 8: 1, 9: 3, 11: 2, 12: 3, 13: 2, 14: 1, 15: 2, 16: 4, 17: 2} invariant=True
+ 84 A=[0, 4, 6, 10, 22, 30, 40] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 85 A=[0, 4, 14, 18, 20, 26, 38] dimW_commun direct=5 intrinsèque=5 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 2, 7: 2, 8: 2, 9: 4, 10: 4, 11: 4, 12: 4, 13: 2, 14: 1, 15: 1} invariant=True
+ 86 A=[0, 4, 8, 14, 22, 24, 34] dimW_commun direct=4 intrinsèque=4 dimW_somme=14 supports min (arêtes)={4: 1, 7: 2, 9: 2, 11: 4, 12: 2, 13: 2, 14: 2, 16: 1} invariant=True
+ 87 A=[0, 6, 14, 18, 20, 36, 44] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 88 A=[0, 5, 12, 17, 25, 27, 42] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 89 A=[0, 3, 6, 9, 21, 30, 39] dimW_commun direct=3 intrinsèque=3 dimW_somme=14 supports min (arêtes)={3: 1, 8: 1, 9: 1, 16: 1, 17: 3, 18: 3} invariant=True
+ 90 A=[0, 3, 9, 18, 21, 24, 36] dimW_commun direct=1 intrinsèque=1 dimW_somme=15 supports min (arêtes)={21: 1} invariant=True
+ 91 A=[0, 3, 7, 10, 21, 38, 42] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 92 A=[0, 3, 15, 19, 22, 28, 37] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 93 A=[0, 3, 7, 10, 24, 35, 45] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 94 A=[0, 3, 15, 20, 23, 29, 38] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+ 95 A=[0, 3, 15, 21, 24, 30, 36] dimW_commun direct=1 intrinsèque=1 dimW_somme=15 supports min (arêtes)={9: 1} invariant=True
+ 96 A=[0, 3, 9, 18, 24, 27, 39] dimW_commun direct=2 intrinsèque=2 dimW_somme=15 supports min (arêtes)={9: 1, 12: 1} invariant=True
+ 97 A=[0, 3, 21, 27, 33, 36, 45] dimW_commun direct=3 intrinsèque=3 dimW_somme=14 supports min (arêtes)={4: 1, 7: 1, 9: 1, 13: 1, 15: 1, 17: 2, 19: 1} invariant=True
+ 98 A=[0, 6, 15, 18, 21, 36, 45] dimW_commun direct=3 intrinsèque=3 dimW_somme=15 supports min (arêtes)={3: 1, 12: 1, 13: 2, 14: 2, 15: 1, 18: 1} invariant=True
+ 99 A=[0, 6, 21, 24, 27, 36, 45] dimW_commun direct=2 intrinsèque=2 dimW_somme=14 supports min (arêtes)={10: 1, 12: 1, 20: 1} invariant=True
+100 A=[0, 3, 9, 18, 25, 28, 40] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+101 A=[0, 3, 9, 18, 26, 29, 41] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+102 A=[0, 3, 15, 24, 27, 33, 42] dimW_commun direct=3 intrinsèque=3 dimW_somme=15 supports min (arêtes)={9: 1, 11: 2, 12: 3, 13: 2} invariant=True
+103 A=[0, 3, 9, 18, 28, 31, 43] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+104 A=[0, 3, 15, 26, 29, 35, 44] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+105 A=[0, 3, 9, 18, 30, 33, 45] dimW_commun direct=4 intrinsèque=4 dimW_somme=14 supports min (arêtes)={3: 1, 8: 1, 9: 4, 10: 1, 11: 1, 12: 2, 13: 1} invariant=True
+106 A=[0, 4, 11, 15, 20, 23, 35] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+107 A=[0, 4, 12, 17, 21, 24, 37] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+108 A=[0, 5, 15, 18, 23, 30, 43] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True
+109 A=[0, 5, 15, 19, 24, 30, 44] dimW_commun direct=6 intrinsèque=6 dimW_somme=14 supports min (arêtes)={3: 1, 5: 1, 6: 3, 7: 5, 8: 8, 9: 10, 10: 6, 11: 9, 12: 11, 13: 7} invariant=True

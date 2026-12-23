@@ -1,0 +1,32 @@
+== (1) Histogrammes (distance: multiplicité, seules les multiplicités >= 2 listées) ==
+F1(1,13)  profil {1: 11, 2: 5}  répétées {1: 2, 3: 2, 5: 2, 12: 2, 13: 2}  N = ∏ m! = 32
+spor1     profil {1: 10, 2: 4, 3: 1}  répétées {2: 2, 4: 2, 5: 3, 7: 2, 10: 2}  N = ∏ m! = 96
+spor2     profil {1: 7, 2: 7}  répétées {1: 2, 2: 2, 3: 2, 4: 2, 6: 2, 8: 2, 11: 2}  N = ∏ m! = 128
+spor3     profil {1: 6, 2: 3, 3: 3}  répétées {1: 2, 2: 3, 3: 2, 4: 2, 5: 3, 7: 3}  N = ∏ m! = 1728
+spor4     profil {1: 6, 2: 6, 3: 1}  répétées {1: 2, 2: 2, 3: 2, 5: 2, 6: 2, 7: 3, 8: 2}  N = ∏ m! = 384
+spor5     profil {1: 9, 2: 6}  répétées {1: 2, 3: 2, 4: 2, 5: 2, 11: 2, 12: 2}  N = ∏ m! = 64
+
+== (2) Spécialisations de F1 (rapports t = c/u de R', u = dénominateur) ==
+t = -11    profil {1: 9, 2: 6}  N =     64  {'F1 indice 1': 32}
+t = -10    profil {1: 8, 2: 5, 3: 1}  N =    192  {'F1 indice 1': 32}
+t = -9     profil {1: 8, 2: 5, 3: 1}  N =    192  {'F1 indice 1': 32}
+t = -8     profil {1: 6, 2: 6, 3: 1}  N =    384  {'F1 indice 1': 32}
+t = -7     profil {1: 5, 2: 5, 3: 2}  N =   1152  {'F1 indice 1': 32}
+t = -6     profil {1: 4, 2: 4, 3: 3}  N =   3456  {'F1 indice 1': 32}
+t = -9/2   profil {1: 9, 2: 6}  N =     64  {'F1 indice 1': 32}
+t = -7/2   profil {1: 9, 2: 6}  N =     64  {'F1 indice 1': 32}
+t = -5/2   profil {1: 8, 2: 5, 3: 1}  N =    192  {'F1 indice 1': 32}
+t = -3/2   profil {1: 6, 2: 6, 3: 1}  N =    384  {'F1 indice 1': 32}
+t = -1/2   profil {1: 7, 2: 4, 3: 2}  N =    576  {'F1 indice 1': 32}
+t = 3/2    profil {1: 7, 2: 4, 3: 2}  N =    576  {'F1 indice 1': 32}
+t = 5/2    profil {1: 6, 2: 6, 3: 1}  N =    384  {'F1 indice 1': 32}
+t = 7/2    profil {1: 8, 2: 5, 3: 1}  N =    192  {'F1 indice 1': 32}
+t = 9/2    profil {1: 9, 2: 6}  N =     64  {'F1 indice 1': 32}
+t = 11/2   profil {1: 9, 2: 6}  N =     64  {'F1 indice 1': 32}
+t = 7      profil {1: 4, 2: 4, 3: 3}  N =   3456  {'F1 indice 1': 32, 'sous r=3': 3424}
+t = 8      profil {1: 5, 2: 5, 3: 2}  N =   1152  {'F1 indice 1': 32, 'sous r=3': 1120}
+t = 9      profil {1: 6, 2: 6, 3: 1}  N =    384  {'F1 indice 1': 32, 'sous r=3': 352}
+t = 10     profil {1: 8, 2: 5, 3: 1}  N =    192  {'F1 indice 1': 32, 'sous r=3': 160}
+t = 11     profil {1: 8, 2: 5, 3: 1}  N =    192  {'F1 indice 1': 32, 'sous r=3': 160}
+t = 12     profil {1: 9, 2: 6}  N =     64  {'F1 indice 1': 32, 'sous r=3': 32}
+TOTAL appariements 'NOUVEAU' : 0

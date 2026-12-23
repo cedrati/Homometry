@@ -1,0 +1,11 @@
+RESULTAT nom=k10_0_1_2_3_5_7_8_9_11_14
+dim_krull=5
+egal_I_I2=1
+egal_rad_Jn=1
+I_radical=0
+nb_premiers_minimaux=4
+nb_branches_nous=4
+correspondances_premiers_branches=4
+nb_composantes_primaires=5
+nb_premiers_immerges=1
+indice_nilradical=3

@@ -1,0 +1,23 @@
+== 109 : 109 paires, 250 choix admissibles
+  Maxwell agrégé dim kerΦ - c = 14 - |L| : 109 / 109
+  tous les K_σ égaux (un seul sous-espace)  : 93 / 109
+  K_∩ = K_σ = Σ K_σ = ker Φ                  : 93 / 109
+  tout K_σ ⊂ ker Φ                           : 109 / 109
+  V_F ⊂ ker Φ (tous choix)                   : 250 / 250
+  V_F = ker Φ (choix maximaux)               : 218 / 250 ; codim : {0: 218, 1: 32}
+  max_F V_F = ker Φ (au moins un choix)      : 109 / 109
+  Σ_F V_F = Σ_σ K_σ                          : 109 / 109
+  D_fact = 12 - |L| + c                      : 109 / 109
+  (|L|, c, D_fact) : {(11, 1, 2): 1, (12, 1, 1): 1, (12, 2, 2): 2, (13, 2, 1): 2, (13, 3, 2): 6, (14, 3, 1): 2, (14, 4, 2): 4, (15, 4, 1): 2, (15, 5, 2): 3, (16, 6, 2): 86}
+  sporadiques : [('sporadique S1', 15, 4, 1), ('sporadique S2', 14, 3, 1), ('sporadique S3', 12, 1, 1), ('sporadique S4', 13, 2, 1), ('sporadique S5', 15, 4, 1)]
+== z7b_46_60 : 132 paires, 320 choix admissibles
+  Maxwell agrégé dim kerΦ - c = 14 - |L| : 132 / 132
+  tous les K_σ égaux (un seul sous-espace)  : 121 / 132
+  K_∩ = K_σ = Σ K_σ = ker Φ                  : 121 / 132
+  tout K_σ ⊂ ker Φ                           : 132 / 132
+  V_F ⊂ ker Φ (tous choix)                   : 320 / 320
+  V_F = ker Φ (choix maximaux)               : 264 / 320 ; codim : {0: 264, 1: 56}
+  max_F V_F = ker Φ (au moins un choix)      : 132 / 132
+  Σ_F V_F = Σ_σ K_σ                          : 132 / 132
+  D_fact = 12 - |L| + c                      : 132 / 132
+  (|L|, c, D_fact) : {(11, 1, 2): 2, (12, 1, 1): 2, (12, 2, 2): 1, (13, 2, 1): 1, (13, 3, 2): 3, (14, 3, 1): 1, (14, 4, 2): 3, (15, 4, 1): 2, (15, 5, 2): 2, (16, 6, 2): 115}

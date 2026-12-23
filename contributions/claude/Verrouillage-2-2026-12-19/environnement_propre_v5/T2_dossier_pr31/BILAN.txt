@@ -1,0 +1,2 @@
+BILAN v5 : partie A non exécutée ; partie B OK
+code de sortie : 0

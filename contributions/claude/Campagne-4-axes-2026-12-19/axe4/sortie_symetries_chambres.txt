@@ -1,0 +1,40 @@
+(a) rapports où A est centralement symétrique : []
+    rapports où B est centralement symétrique : []
+(b) murs : 35 ; chambres ouvertes : 36 ; chambres admissibles : 36 ; types d'ordre distincts : 36
+      chambre contenant t=-12 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-21/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-19/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-17/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-15/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-13/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-11/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-19/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-17/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-15/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-13/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-11/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-9/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-7/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-5/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-3/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=-1/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=1/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=3/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=5/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=7/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=9/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=11/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=13/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=15/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=17/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=19/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=21/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=23/4 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=13/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=15/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=17/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=19/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=21/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=23/2 : profil {1: 11, 2: 5}  N=32
+      chambre contenant t=13 : profil {1: 11, 2: 5}  N=32
+    points des murs admissibles (rapports spéciaux) : ['-11', '-10', '-9', '-8', '-7', '-6', '-9/2', '-7/2', '-5/2', '-3/2', '-1/2', '3/2', '5/2', '7/2', '9/2', '11/2', '7', '8', '9', '10', '11', '12']

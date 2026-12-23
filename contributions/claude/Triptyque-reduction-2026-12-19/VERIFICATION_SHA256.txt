@@ -1,0 +1,35 @@
+Commande : sha256sum -c EMPREINTES_SHA256.txt (copie propre, 2026-12-19T20:44:21Z)
+RAPPORT_TRIPTYQUE.md: OK
+REPRODUIRE.sh: OK
+RESULTATS_REPRODUCTION.md: OK
+branches.py: OK
+campagne_reduction.py: OK
+comparer_json.py: OK
+copies_pr43/campagne_branches.py: OK
+copies_pr43/resultats_branches_k10.json: OK
+copies_pr43/resultats_branches_k6.json: OK
+copies_pr43/resultats_branches_k7.json: OK
+copies_pr43/resultats_branches_k8.json: OK
+copies_pr43/resultats_branches_k9.json: OK
+deps/noyau_theta.py: OK
+deps/z7b_6_112.txt: OK
+exemple_abstrait.py: OK
+journal_obstructions.txt: OK
+journal_ordres_superieurs.txt: OK
+journal_radical.txt: OK
+journal_reduction.txt: OK
+journal_reproduction_envpropre.txt: OK
+obstructions.py: OK
+ordres_superieurs.py: OK
+radical.py: OK
+reduction.py: OK
+resultats_obstructions.json: OK
+resultats_ordres_superieurs.json: OK
+resultats_radical.json: OK
+resultats_reduction.json: OK
+sortie_exemple_abstrait.txt: OK
+sortie_tests.txt: OK
+test_automatiques.py: OK
+code=0
+SHA-256 du manifeste : 14af07c6c07ffc808f1c7782e493aa5a648aad24167ad2a493a29cbffe42db7f
+Note : ce fichier et le manifeste sont exclus du manifeste.

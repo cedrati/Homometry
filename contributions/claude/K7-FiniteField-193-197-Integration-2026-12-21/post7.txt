@@ -1,0 +1,59 @@
+p=17 : classes (mod multiplicateurs) de paires non triviales = 3 ; relevables = 3 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=19 : classes (mod multiplicateurs) de paires non triviales = 7 ; relevables = 6 ; NON relevables (tous σ) = 1 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+   non relevable : (0, 1, 2, 3, 7, 11, 14) (0, 1, 2, 5, 12, 13, 15) #σ testés = 13824
+p=23 : classes (mod multiplicateurs) de paires non triviales = 10 ; relevables = 10 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=29 : classes (mod multiplicateurs) de paires non triviales = 15 ; relevables = 13 ; NON relevables (tous σ) = 2 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+   non relevable : (0, 1, 2, 3, 8, 17, 21) (0, 1, 2, 9, 10, 13, 15) #σ testés = 192
+   non relevable : (0, 1, 2, 4, 8, 18, 24) (0, 1, 3, 7, 9, 13, 14) #σ testés = 192
+p=31 : classes (mod multiplicateurs) de paires non triviales = 16 ; relevables = 14 ; NON relevables (tous σ) = 2 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+   non relevable : (0, 1, 2, 3, 10, 15, 21) (0, 1, 2, 7, 20, 21, 23) #σ testés = 192
+   non relevable : (0, 1, 2, 5, 9, 20, 26) (0, 1, 3, 7, 8, 12, 18) #σ testés = 64
+p=37 : classes (mod multiplicateurs) de paires non triviales = 18 ; relevables = 17 ; NON relevables (tous σ) = 1 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+   non relevable : (0, 1, 2, 4, 16, 21, 28) (0, 1, 2, 12, 14, 17, 21) #σ testés = 32
+p=41 : classes (mod multiplicateurs) de paires non triviales = 20 ; relevables = 19 ; NON relevables (tous σ) = 1 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+   non relevable : (0, 1, 2, 5, 12, 18, 34) (0, 1, 3, 7, 8, 19, 32) #σ testés = 16
+p=43 : classes (mod multiplicateurs) de paires non triviales = 21 ; relevables = 20 ; NON relevables (tous σ) = 1 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+   non relevable : (0, 1, 2, 6, 12, 29, 36) (0, 1, 2, 7, 13, 17, 36) #σ testés = 8
+p=47 : classes (mod multiplicateurs) de paires non triviales = 23 ; relevables = 22 ; NON relevables (tous σ) = 1 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+   non relevable : (0, 1, 2, 5, 11, 19, 27) (0, 1, 2, 6, 28, 31, 39) #σ testés = 8
+p=53 : classes (mod multiplicateurs) de paires non triviales = 25 ; relevables = 25 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=59 : classes (mod multiplicateurs) de paires non triviales = 28 ; relevables = 28 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=61 : classes (mod multiplicateurs) de paires non triviales = 29 ; relevables = 29 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=67 : classes (mod multiplicateurs) de paires non triviales = 32 ; relevables = 32 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=71 : classes (mod multiplicateurs) de paires non triviales = 34 ; relevables = 34 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=73 : classes (mod multiplicateurs) de paires non triviales = 35 ; relevables = 35 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=79 : classes (mod multiplicateurs) de paires non triviales = 38 ; relevables = 38 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=83 : classes (mod multiplicateurs) de paires non triviales = 40 ; relevables = 40 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=89 : classes (mod multiplicateurs) de paires non triviales = 43 ; relevables = 43 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=97 : classes (mod multiplicateurs) de paires non triviales = 47 ; relevables = 47 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=101 : classes (mod multiplicateurs) de paires non triviales = 49 ; relevables = 49 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=103 : classes (mod multiplicateurs) de paires non triviales = 50 ; relevables = 50 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=107 : classes (mod multiplicateurs) de paires non triviales = 52 ; relevables = 52 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=109 : classes (mod multiplicateurs) de paires non triviales = 53 ; relevables = 53 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=113 : classes (mod multiplicateurs) de paires non triviales = 55 ; relevables = 55 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=127 : classes (mod multiplicateurs) de paires non triviales = 62 ; relevables = 62 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+FIN
+p=131 : classes (mod multiplicateurs) de paires non triviales = 64 ; relevables = 64 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=137 : classes (mod multiplicateurs) de paires non triviales = 67 ; relevables = 67 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=139 : classes (mod multiplicateurs) de paires non triviales = 68 ; relevables = 68 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=149 : classes (mod multiplicateurs) de paires non triviales = 73 ; relevables = 73 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=151 : classes (mod multiplicateurs) de paires non triviales = 74 ; relevables = 74 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=157 : classes (mod multiplicateurs) de paires non triviales = 77 ; relevables = 77 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=163 : classes (mod multiplicateurs) de paires non triviales = 80 ; relevables = 80 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=167 : classes (mod multiplicateurs) de paires non triviales = 82 ; relevables = 82 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=173 : classes (mod multiplicateurs) de paires non triviales = 85 ; relevables = 85 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=179 : classes (mod multiplicateurs) de paires non triviales = 88 ; relevables = 88 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=181 : classes (mod multiplicateurs) de paires non triviales = 89 ; relevables = 89 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+Traceback (most recent call last):
+  File "/home/claude/k7/post_k.py", line 28, in <module>
+    for rows in R.matchings(A, B):
+                ~~~~~~~~~~~^^^^^^
+  File "/home/claude/k7/releve_exact.py", line 40, in matchings
+    cA, cB = classes(A), classes(B)
+             ~~~~~~~^^^
+  File "/home/claude/k7/releve_exact.py", line 35, in classes
+    d = (S[i] - S[j]) % p
+                ~^^^
+IndexError: tuple index out of range
+p=193 : classes (mod multiplicateurs) de paires non triviales = 95 ; relevables = 95 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0
+p=197 : classes (mod multiplicateurs) de paires non triviales = 97 ; relevables = 97 ; NON relevables (tous σ) = 0 ; désaccords K/S = 0 ; relevables malgré une chute de rang pour un σ = 0

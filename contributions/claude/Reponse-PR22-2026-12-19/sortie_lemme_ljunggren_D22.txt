@@ -1,0 +1,5 @@
+$ time python3 lemme_ljunggren.py 22
+D <= 22 : ensembles = 37389 ; partie non réciproque réductible = 50 ; ensembles dans une paire homométrique = 50
+réductible sans partenaire : [] 0
+partenaire sans réductibilité : [] 0
+real 3m1.329s

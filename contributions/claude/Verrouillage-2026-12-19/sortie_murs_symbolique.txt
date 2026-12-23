@@ -1,0 +1,41 @@
+Équations (A) : 441 = 2·C(21,2) + 21 ; identiques : 5 ; impossibles : 142 ; solution unique : 294
+MURS (A) : 35 valeurs distinctes
+
+  t = -11    [admissible] équations satisfaites : 1
+  t = -10    [admissible] équations satisfaites : 3
+  t = -9     [admissible] équations satisfaites : 3
+  t = -8     [admissible] équations satisfaites : 4
+  t = -7     [admissible] équations satisfaites : 6
+  t = -6     [admissible] équations satisfaites : 8
+  t = -5     [collision ] équations satisfaites : 12
+  t = -9/2   [admissible] équations satisfaites : 1
+  t = -4     [collision ] équations satisfaites : 13
+  t = -7/2   [admissible] équations satisfaites : 1
+  t = -3     [triviale  ] équations satisfaites : 17
+  t = -5/2   [admissible] équations satisfaites : 3
+  t = -2     [collision ] équations satisfaites : 19
+  t = -3/2   [admissible] équations satisfaites : 4
+  t = -1     [collision ] équations satisfaites : 20
+  t = -1/2   [admissible] équations satisfaites : 5
+  t = 0      [collision ] équations satisfaites : 23
+  t = 1/2    [triviale  ] équations satisfaites : 8
+  t = 1      [collision ] équations satisfaites : 23
+  t = 3/2    [admissible] équations satisfaites : 5
+  t = 2      [collision ] équations satisfaites : 20
+  t = 5/2    [admissible] équations satisfaites : 4
+  t = 3      [collision ] équations satisfaites : 19
+  t = 7/2    [admissible] équations satisfaites : 3
+  t = 4      [triviale  ] équations satisfaites : 17
+  t = 9/2    [admissible] équations satisfaites : 1
+  t = 5      [collision ] équations satisfaites : 13
+  t = 11/2   [admissible] équations satisfaites : 1
+  t = 6      [collision ] équations satisfaites : 12
+  t = 7      [admissible] équations satisfaites : 8
+  t = 8      [admissible] équations satisfaites : 6
+  t = 9      [admissible] équations satisfaites : 4
+  t = 10     [admissible] équations satisfaites : 3
+  t = 11     [admissible] équations satisfaites : 3
+  t = 12     [admissible] équations satisfaites : 1
+
+Contrôle B : 35 murs ; ensemble identique à A : True
+Répartition : admissibles 22, collisions 10, triviaux 3

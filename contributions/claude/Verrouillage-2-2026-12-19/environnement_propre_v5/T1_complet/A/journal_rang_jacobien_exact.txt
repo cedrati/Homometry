@@ -1,0 +1,24 @@
+(2) J·v = 0 pour les 4 directions du plan de F1 : True
+(3) mineur lignes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] colonnes [1, 2, 3, 4, 5, 6, 8, 9, 10, 11] : degré 65
+(3) mineur lignes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] colonnes [0, 1, 2, 3, 4, 7, 8, 9, 10, 11] : identiquement nul
+(3) mineur lignes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] colonnes [1, 2, 3, 4, 5, 6, 9, 10, 11, 12] : degré 65
+(3) mineur lignes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] colonnes [0, 2, 3, 5, 6, 8, 9, 11, 12, 13] : degré 65
+(3) mineur lignes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] colonnes [1, 3, 4, 5, 6, 8, 9, 10, 12, 13] : degré 65
+(3) mineur lignes [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] colonnes [1, 2, 3, 4, 5, 6, 8, 9, 10, 11] : degré 83
+(3) mineur lignes [0, 1, 2, 3, 4, 5, 6, 7, 8, 11] colonnes [1, 2, 3, 4, 5, 6, 9, 10, 11, 12] : degré 69
+(3) mineur lignes [0, 2, 4, 6, 8, 10, 12, 14, 16, 18] colonnes [0, 2, 3, 5, 6, 8, 9, 11, 12, 13] : degré 155
+(3) pgcd des 8 mineurs = 353547348110094454751232000000*t**4*(t - 6)**2*(t - 5)**2*(t - 4)**6*(t - 3)**2*(t - 2)**3*(t - 1)**4*(t + 1)**3*(t + 2)**2*(t + 3)**6*(t + 4)**2*(t + 5)**2*(2*t - 1)**5
+    facteurs irréductibles de degré > 1 dans le pgcd : 0
+(4) t = -5 : rang exact de J = 8
+(4) t = -4 : rang exact de J = 8
+(4) t = -3 : rang exact de J = 5
+(4) t = -2 : rang exact de J = 8
+(4) t = -1 : rang exact de J = 7
+(4) t = 0 : rang exact de J = 6
+(4) t = 1/2 : rang exact de J = 5
+(4) t = 1 : rang exact de J = 6
+(4) t = 2 : rang exact de J = 7
+(4) t = 3 : rang exact de J = 8
+(4) t = 4 : rang exact de J = 5
+(4) t = 5 : rang exact de J = 8
+(4) t = 6 : rang exact de J = 8

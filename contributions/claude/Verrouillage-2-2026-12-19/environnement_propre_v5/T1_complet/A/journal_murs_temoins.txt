@@ -1,0 +1,41 @@
+équations |ℓp|=|ℓq| : 420 ; identiques 5 ; impossibles 133 ; à solution unique 282
+murs (équations par paires SEULES) : 35 ; écart minimal entre murs : 1/2 ; δ = 1/1000
+
+  t0=-11    témoin : |ℓ2| vs |ℓ5| (ℓ2=(6)+(0)t, ℓ5=(5)+(1)t), valeur commune 6 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-10    témoin : |ℓ2| vs |ℓ10| (ℓ2=(6)+(0)t, ℓ10=(4)+(1)t), valeur commune 6 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-9     témoin : |ℓ5| vs |ℓ20| (ℓ5=(5)+(1)t, ℓ20=(4)+(0)t), valeur commune -4 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=-8     témoin : |ℓ1| vs |ℓ5| (ℓ1=(3)+(0)t, ℓ5=(5)+(1)t), valeur commune 3 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-7     témoin : |ℓ1| vs |ℓ10| (ℓ1=(3)+(0)t, ℓ10=(4)+(1)t), valeur commune 3 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-6     témoin : |ℓ0| vs |ℓ5| (ℓ0=(1)+(0)t, ℓ5=(5)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-5     témoin : |ℓ0| vs |ℓ10| (ℓ0=(1)+(0)t, ℓ10=(4)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-9/2   témoin : |ℓ5| vs |ℓ10| (ℓ5=(5)+(1)t, ℓ10=(4)+(1)t), valeur commune 1/2 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-4     témoin : |ℓ0| vs |ℓ5| (ℓ0=(1)+(0)t, ℓ5=(5)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=-7/2   témoin : |ℓ5| vs |ℓ14| (ℓ5=(5)+(1)t, ℓ14=(2)+(1)t), valeur commune 3/2 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-3     témoin : |ℓ0| vs |ℓ10| (ℓ0=(1)+(0)t, ℓ10=(4)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=-5/2   témoin : |ℓ3| vs |ℓ5| (ℓ3=(0)+(1)t, ℓ5=(5)+(1)t), valeur commune -5/2 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=-2     témoin : |ℓ0| vs |ℓ4| (ℓ0=(1)+(0)t, ℓ4=(1)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-3/2   témoin : |ℓ4| vs |ℓ14| (ℓ4=(1)+(1)t, ℓ14=(2)+(1)t), valeur commune -1/2 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=-1     témoin : |ℓ0| vs |ℓ3| (ℓ0=(1)+(0)t, ℓ3=(0)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=-1/2   témoin : |ℓ3| vs |ℓ4| (ℓ3=(0)+(1)t, ℓ4=(1)+(1)t), valeur commune -1/2 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=0      témoin : |ℓ0| vs |ℓ4| (ℓ0=(1)+(0)t, ℓ4=(1)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=1/2    témoin : |ℓ3| vs |ℓ8| (ℓ3=(0)+(1)t, ℓ8=(-1)+(1)t), valeur commune 1/2 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=1      témoin : |ℓ0| vs |ℓ3| (ℓ0=(1)+(0)t, ℓ3=(0)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=3/2    témoin : |ℓ3| vs |ℓ12| (ℓ3=(0)+(1)t, ℓ12=(-3)+(1)t), valeur commune 3/2 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=2      témoin : |ℓ0| vs |ℓ8| (ℓ0=(1)+(0)t, ℓ8=(-1)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=5/2    témoin : |ℓ3| vs |ℓ16| (ℓ3=(0)+(1)t, ℓ16=(-5)+(1)t), valeur commune 5/2 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=3      témoin : |ℓ0| vs |ℓ13| (ℓ0=(1)+(0)t, ℓ13=(-2)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=7/2    témoin : |ℓ8| vs |ℓ15| (ℓ8=(-1)+(1)t, ℓ15=(-6)+(1)t), valeur commune 5/2 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=4      témoin : |ℓ0| vs |ℓ12| (ℓ0=(1)+(0)t, ℓ12=(-3)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=9/2    témoin : |ℓ12| vs |ℓ15| (ℓ12=(-3)+(1)t, ℓ15=(-6)+(1)t), valeur commune 3/2 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=5      témoin : |ℓ0| vs |ℓ15| (ℓ0=(1)+(0)t, ℓ15=(-6)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : - avant, + après
+  t0=11/2   témoin : |ℓ15| vs |ℓ16| (ℓ15=(-6)+(1)t, ℓ16=(-5)+(1)t), valeur commune -1/2 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=6      témoin : |ℓ0| vs |ℓ16| (ℓ0=(1)+(0)t, ℓ16=(-5)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=7      témoin : |ℓ0| vs |ℓ15| (ℓ0=(1)+(0)t, ℓ15=(-6)+(1)t), valeur commune 1 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=8      témoin : |ℓ1| vs |ℓ16| (ℓ1=(3)+(0)t, ℓ16=(-5)+(1)t), valeur commune 3 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=9      témoin : |ℓ1| vs |ℓ15| (ℓ1=(3)+(0)t, ℓ15=(-6)+(1)t), valeur commune 3 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=10     témoin : |ℓ7| vs |ℓ16| (ℓ7=(5)+(0)t, ℓ16=(-5)+(1)t), valeur commune 5 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=11     témoin : |ℓ2| vs |ℓ16| (ℓ2=(6)+(0)t, ℓ16=(-5)+(1)t), valeur commune 6 ; signe de |ℓp|-|ℓq| : + avant, - après
+  t0=12     témoin : |ℓ2| vs |ℓ15| (ℓ2=(6)+(0)t, ℓ15=(-6)+(1)t), valeur commune 6 ; signe de |ℓp|-|ℓq| : + avant, - après
+
+murs SANS témoin d'inversion : 0 []
+contrôle redondant : solutions des annulations ℓp = 0 : ['-5', '-4', '-2', '-1', '0', '1', '2', '3', '5', '6'] ; toutes parmi les murs : True

@@ -1,0 +1,22 @@
+(a) J·v = 0 identiquement pour v ∈ {1_A, 1_B, ∂/∂t (formes β), formes α} : True  -> rang J(t) <= 10 partout
+   mineur lignes 1..10, colonnes [1, 2, 3, 4, 5, 6, 8, 9, 10, 11] : degré 65 ; nul identiquement : False
+   mineur lignes 1..10, colonnes [0, 1, 2, 3, 4, 7, 8, 9, 10, 11] : degré -oo ; nul identiquement : True
+   mineur lignes 1..10, colonnes [1, 2, 3, 4, 5, 6, 9, 10, 11, 12] : degré 65 ; nul identiquement : False
+   mineur lignes 1..10, colonnes [0, 2, 3, 5, 6, 8, 9, 11, 12, 13] : degré 65 ; nul identiquement : False
+   mineur lignes 1..10, colonnes [1, 3, 4, 5, 6, 8, 9, 10, 12, 13] : degré 65 ; nul identiquement : False
+(b) pgcd des mineurs = 12374157183853305916293120000000*t**4*(t - 6)**2*(t - 5)**2*(t - 4)**6*(t - 3)**2*(t - 2)**3*(t - 1)**4*(t + 1)**3*(t + 2)**2*(t + 3)**6*(t + 4)**2*(t + 5)**2*(2*t - 1)**5*(24690432*t**22 - 271594752*t**21 - 7591570096*t**20 + 85421517280*t**19 + 853499872878*t**18 - 10170195251406*t**17 - 29509555196397*t**16 + 477988227721872*t**15 - 2401746910033870*t**14 + 7583574367793758*t**13 + 290318045416319100*t**12 - 1815526989154494318*t**11 - 11102661159446712672*t**10 + 72270558860625674520*t**9 + 147452635227713556785*t**8 - 1043595895273290695450*t**7 + 96073068644078140512*t**6 + 3688073037375969822480*t**5 - 1868275127244257746992*t**4 - 3782393788998346356384*t**3 + 1728093191978413537920*t**2 + 974924568465261004800*t - 458353640134849536000)
+    racines rationnelles du pgcd : [-5, -4, -3, -2, -1, 0, 1/2, 1, 2, 3, 4, 5, 6]
+    t = -5 : rang J = 8 ; points distincts A,B : False
+    t = -4 : rang J = 8 ; points distincts A,B : False
+    t = -3 : rang J = 5 ; points distincts A,B : True
+    t = -2 : rang J = 8 ; points distincts A,B : False
+    t = -1 : rang J = 7 ; points distincts A,B : False
+    t = 0 : rang J = 6 ; points distincts A,B : False
+    t = 1/2 : rang J = 5 ; points distincts A,B : True
+    t = 1 : rang J = 6 ; points distincts A,B : False
+    t = 2 : rang J = 7 ; points distincts A,B : False
+    t = 3 : rang J = 8 ; points distincts A,B : False
+    t = 4 : rang J = 5 ; points distincts A,B : True
+    t = 5 : rang J = 8 ; points distincts A,B : False
+    t = 6 : rang J = 8 ; points distincts A,B : False
+(c) homogénéité : rang J(u,c) = rang J(1, c/u) pour u ≠ 0 (lignes multipliées par u^(2k-1)).

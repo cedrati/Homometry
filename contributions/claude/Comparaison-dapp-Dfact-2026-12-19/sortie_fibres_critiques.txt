@@ -1,0 +1,7 @@
+A=[0, 2, 14, 18, 22, 24, 30] B=[0, 2, 6, 8, 18, 22, 30] : sporadique S2 × 2 ; dims noyaux réalisés {'3': 128} sur 128 appariements ; noyau témoin = <1_A,1_B,X> : True ; d_app(S2) = 1 = d_app(fibre) = 1
+A=[0, 4, 6, 14, 18, 20, 30] B=[0, 4, 14, 16, 18, 24, 30] : sporadique S4 × 2 ; dims noyaux réalisés {'3': 384} sur 384 appariements ; noyau témoin = <1_A,1_B,X> : True ; d_app(S4) = 1 = d_app(fibre) = 1
+A=[0, 2, 10, 20, 24, 26, 32] B=[0, 2, 8, 10, 22, 26, 32] : sporadique S5 × 2 ; dims noyaux réalisés {'3': 64} sur 64 appariements ; noyau témoin = <1_A,1_B,X> : True ; d_app(S5) = 1 = d_app(fibre) = 1
+A=[0, 4, 8, 14, 22, 24, 34] B=[0, 4, 14, 18, 24, 26, 34] : sporadique S1 × 2 ; dims noyaux réalisés {'3': 96} sur 96 appariements ; noyau témoin = <1_A,1_B,X> : True ; d_app(S1) = 1 = d_app(fibre) = 1
+A=[0, 3, 15, 21, 24, 30, 36] B=[0, 3, 6, 15, 21, 27, 36] : sporadique S3 × 3 ; dims noyaux réalisés {'3': 1728} sur 1728 appariements ; noyau témoin = <1_A,1_B,X> : True ; d_app(S3) = 1 = d_app(fibre) = 1
+A=[0, 3, 21, 27, 33, 36, 45] B=[0, 3, 9, 12, 27, 33, 45] : sporadique S2 × 3 ; dims noyaux réalisés {'3': 128} sur 128 appariements ; noyau témoin = <1_A,1_B,X> : True ; d_app(S2) = 1 = d_app(fibre) = 1
+A=[0, 6, 21, 24, 27, 36, 45] B=[0, 6, 9, 21, 27, 30, 45] : sporadique S4 × 3 ; dims noyaux réalisés {'3': 384} sur 384 appariements ; noyau témoin = <1_A,1_B,X> : True ; d_app(S4) = 1 = d_app(fibre) = 1

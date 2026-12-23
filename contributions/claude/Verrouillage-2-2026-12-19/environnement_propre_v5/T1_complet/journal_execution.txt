@@ -1,0 +1,7 @@
+IDENTIQUE  sortie_murs_temoins.txt
+IDENTIQUE  sortie_capelli_certificat.txt
+IDENTIQUE  sortie_rang_jacobien_exact.txt
+EMPREINTES A IDENTIQUES
+EMPREINTES IDENTIQUES au manifeste de référence
+BILAN v5 : partie A OK ; partie B OK
+CODE 0

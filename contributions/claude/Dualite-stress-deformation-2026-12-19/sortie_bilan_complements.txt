@@ -1,0 +1,2 @@
+journal_complements_109.txt:BILAN 109 {'W_inter_U_nul': 109, 'W_orth_U_pour_m': 109, 'index_coupes': 109, 'index_cycles': 109, 'X_inter_C_egal_Pi_U': 93, 'Pi_W_dans_X_inter_Z': 109, 'Gamma_plus_egal_dim_X_inter_Z': 109, 'u_egal_D_fact': 93, 'c_moins_u_egal_L_moins_12': 93} / 109
+journal_complements_z7b.txt:BILAN z7b_46_60 {'W_inter_U_nul': 132, 'W_orth_U_pour_m': 132, 'index_coupes': 132, 'index_cycles': 132, 'X_inter_C_egal_Pi_U': 121, 'Pi_W_dans_X_inter_Z': 132, 'Gamma_plus_egal_dim_X_inter_Z': 132, 'u_egal_D_fact': 121, 'c_moins_u_egal_L_moins_12': 121} / 132

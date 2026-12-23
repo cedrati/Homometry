@@ -1,0 +1,1 @@
+BILAN {"corpus": "k6", "paires": 39, "lisses": 39, "types": {"lisse": 39}, "exces": {"total=0,non_reduit=0,collision=0": 39}, "nb_branches": {"1": 39}, "K_inter_egal_T3": 8, "duree_s": null}
