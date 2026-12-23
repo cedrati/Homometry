@@ -45,7 +45,7 @@ The search of the [small cases](../computations/small_cases/README.md) was stuck
 > **Result (computer search).** If exactly 4 or 5 triples are unmatched, the sets have **9 points**.
 > So from 10 points up, at least **6** triples are unmatched.
 
-This rests on the parity rule, the scale and ends lemmas of note 16, section 1 above, and four programs:
+This rests on the parity rule, the scale and ends lemmas of note 16 (both checked in Lean), section 1 above, and four programs:
 
 | Step | Outcome |
 | --- | --- |

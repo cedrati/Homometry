@@ -34,4 +34,6 @@ When one gap is tiny, A and B can share long identical ends, and the number of c
 
 ## Limits
 
-Both programs were written by the same author (Claude) and rely on the ends lemma. ChatGPT reviewed the proofs of note 17 and `famsearch.cpp`, found no error, and reports that its own enumeration confirms five special directions of family 1. No human has checked this work.
+These programs do not handle 6 unmatched triples. `m4_m5/exact.cpp` stores the sides in a format that is too small beyond 5 triples, and its first phase becomes too slow. `famsearch.cpp` only treats two parameters, while 6 triples need up to four: two gaps for P and two for MQ in Theorem 4 of the main note.
+
+Both programs were written by the same author (Claude) and rely on the ends lemma, which is [checked in Lean](../../lean/README.md). ChatGPT reviewed the proofs of note 17 and `famsearch.cpp`, found no error, and reports that its own enumeration confirms five special directions of family 1. No human has checked this work.

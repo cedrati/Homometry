@@ -45,6 +45,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
 | TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked on all pairs up to [diameter 32](computations/extended_search/README.md), and on longer pairs built from one short factor (total length up to 36 to 56, depending on the factor) | main note, [outputs](computations/english_note/facteur2_output.txt) |
 | TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
+| TRI-18 | Ends lemma: the sides of the unmatched triples generate all positions, starting from the two ends | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 30](computations/extended_search/README.md) | `Echelle.bouts`, note 16 |
 | TRI-14 | The conjecture on 7 holds for "separated scales": A = P + MQ, B = P − MQ with M > 2·diam(P). There m = 6 with 9 points, and m ≥ 12 otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |
 | TRI-16 | With exactly 4 or 5 unmatched triples, the sets have 9 points. So from 10 points up, at least 6 triples are unmatched | `COMPUTED`: computer search, with exact certificates for the rejected cases | note 17, [small cases](computations/small_cases/README.md) |
@@ -80,6 +81,6 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 ## Next steps
 
-1. Settle the case of 6 unmatched triples with the same method. The list of configurations is much longer.
+1. Settle the case of 6 unmatched triples. The current programs stop at 5: listing the configurations needs a faster method, and the search must handle up to four parameters.
 2. Have the result for 4 and 5 checked by a program written by someone else.
 3. Have the main note reviewed by a specialist.

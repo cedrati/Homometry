@@ -2,7 +2,7 @@
 
 Olivier Cedrati, with Claude (Anthropic). 23 December 2026.
 
-**Status: the theorem is checked in Lean** (`Echelle.echelle`, standard axioms only). In Lean, "non-congruent" is replaced by "with different triples", which is the same thing for homometric sets. No human has reviewed it. The stronger form of section 3 is proved by hand; it was tested on all 87,807 pairs of diameter 5 to 30, with no violation.
+**Status: the theorem is checked in Lean** (`Echelle.echelle`, standard axioms only). In Lean, "non-congruent" is replaced by "with different triples", which is the same thing for homometric sets. No human has reviewed it. The stronger form of section 3 is checked in Lean too (`Echelle.bouts`); it was also tested on all 87,807 pairs of diameter 5 to 30, with no violation.
 
 **Theorem.** Let A and B be homometric, non-congruent finite sets of integers, both with least element 0. If every side of every unmatched triple is a multiple of g, then all elements of A and B are multiples of g.
 
