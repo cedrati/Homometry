@@ -1,0 +1,9 @@
+p=5 |U|=3 : ensembles non alignés=240 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=5 |U|=4 : ensembles non alignés=2000 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=5 |U|=5 : ensembles non alignés=10620 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=5 |U|=6 : ensembles non alignés=42504 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=5 |U|=7 : ensembles non alignés=134596 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=7 |U|=3 : ensembles non alignés=1008 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=7 |U|=4 : ensembles non alignés=17136 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=7 |U|=5 : ensembles non alignés=194460 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0
+p=7 |U|=6 : ensembles non alignés=1712256 violations de |D| ≥ |U|−m+2 : 0 ; marge min=0

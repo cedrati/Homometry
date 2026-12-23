@@ -1,0 +1,8 @@
+normalized_M=10660 X_checks=405080 free=152012 minimal_r4=24696
+free_Tsize_le9=10604 free_Tsize10=141408
+minimal_Tsize_le9=408 minimal_Tsize10=24288
+tau_hist 0:24024 1:672 2:0 3:0 4:0
+gap_hist (index d means gap=-d): 0:0 1:408 2:5616 3:18672 4:0 5:0 6:0 7:0 8:0 9:0
+tau2 gap_hist: 0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+gap ranges by tau: tau0=[-3,-1] tau1=[-2,-1] tau2=[99,-99] tau3=[99,-99] tau4=[99,-99]
+max r-(ell+1)=-1 witness 1 0 1 1 2 0 3 3 4 3 1 5

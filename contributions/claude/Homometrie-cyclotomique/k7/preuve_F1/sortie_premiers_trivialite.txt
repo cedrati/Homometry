@@ -1,0 +1,1 @@
+premiers où la trivialité modulo p peut différer de Q : [2, 3, 5, 7, 11]

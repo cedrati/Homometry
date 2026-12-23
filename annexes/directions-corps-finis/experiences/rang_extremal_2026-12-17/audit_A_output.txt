@@ -1,0 +1,8 @@
+Pi != 0 => Y_1 epingle c_k 632
+Pi != 0 => epinglages requis + X libre 632
+Pi != 0 632
+('Pi != 0 : Y_k epingle c_{k-1}', False, 'J != 0', False) 36
+('Pi != 0 : Y_k epingle c_{k-1}', True, 'J != 0', True) 596
+('Pi != 0 : tau', 0) 632
+('Pi = 0', 'echec') 246
+('lignes confondues', False) 10

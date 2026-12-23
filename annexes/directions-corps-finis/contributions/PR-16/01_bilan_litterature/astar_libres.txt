@@ -1,0 +1,469 @@
+== A* p=17 support 2
+classes : 336
+classes avec 0 actif(s) libre(s) : 336
+sans libre : nb : 336
+sans libre : somme |T| : 2647
+|T|=04 : classes : 2
+|T|=05 : classes : 11
+|T|=06 : classes : 27
+|T|=07 : classes : 77
+|T|=08 : classes : 108
+|T|=09 : classes : 91
+|T|=10 : classes : 20
+== A* p=17 support 3
+actif libre, r=2 : 136
+actif libre, tau=0 : 136
+avec libre : nb : 136
+avec libre : somme |T| : 1118
+classes : 8960
+classes avec 0 actif(s) libre(s) : 8824
+classes avec 1 actif(s) libre(s) : 136
+sans libre : nb : 8824
+sans libre : somme |T| : 89246
+|T|=04 : classes : 2
+|T|=05 : avec libre : 8
+|T|=05 : classes : 29
+|T|=06 : avec libre : 2
+|T|=06 : classes : 98
+|T|=07 : avec libre : 26
+|T|=07 : classes : 247
+|T|=08 : avec libre : 16
+|T|=08 : classes : 698
+|T|=09 : avec libre : 84
+|T|=09 : classes : 1846
+|T|=10 : classes : 2468
+|T|=11 : classes : 2164
+|T|=12 : classes : 1104
+|T|=13 : classes : 292
+|T|=14 : classes : 12
+== A* p=17 support 4
+actif libre, r=1 : 364
+actif libre, r=2 : 2868
+actif libre, r=3 : 9752
+actif libre, tau=0 : 12984
+avec libre : nb : 11900
+avec libre : somme |T| : 120780
+classes : 143360
+classes avec 0 actif(s) libre(s) : 131460
+classes avec 1 actif(s) libre(s) : 10876
+classes avec 2 actif(s) libre(s) : 964
+classes avec 3 actif(s) libre(s) : 60
+egalite r=ell'+1 : 364
+sans libre : nb : 131460
+sans libre : somme |T| : 1523819
+|T|=04 : classes : 12
+|T|=05 : avec libre : 50
+|T|=05 : classes : 66
+|T|=06 : avec libre : 18
+|T|=06 : classes : 327
+|T|=07 : avec libre : 230
+|T|=07 : classes : 913
+|T|=08 : avec libre : 678
+|T|=08 : classes : 2886
+|T|=09 : avec libre : 2248
+|T|=09 : classes : 9700
+|T|=10 : avec libre : 3496
+|T|=10 : classes : 21366
+|T|=11 : avec libre : 3964
+|T|=11 : classes : 34660
+|T|=12 : avec libre : 1216
+|T|=12 : classes : 37408
+|T|=13 : classes : 24654
+|T|=14 : classes : 9454
+|T|=15 : classes : 1818
+|T|=16 : classes : 96
+== A* p=17 support 5
+actif libre, r=1 : 6492
+actif libre, r=2 : 68567
+actif libre, r=3 : 108025
+actif libre, r=4 : 135620
+actif libre, tau=0 : 318704
+avec libre : nb : 274523
+avec libre : somme |T| : 3096384
+classes : 1376256
+classes avec 0 actif(s) libre(s) : 1101733
+classes avec 1 actif(s) libre(s) : 235790
+classes avec 2 actif(s) libre(s) : 33899
+classes avec 3 actif(s) libre(s) : 4248
+classes avec 4 actif(s) libre(s) : 558
+classes avec 5 actif(s) libre(s) : 28
+egalite r=ell'+1 : 7008
+sans libre : nb : 1101733
+sans libre : somme |T| : 13785700
+|T|=01 : avec libre : 2
+|T|=01 : classes : 2
+|T|=04 : avec libre : 24
+|T|=04 : classes : 32
+|T|=05 : avec libre : 134
+|T|=05 : classes : 294
+|T|=06 : avec libre : 559
+|T|=06 : classes : 1210
+|T|=07 : avec libre : 932
+|T|=07 : classes : 3782
+|T|=08 : avec libre : 3918
+|T|=08 : classes : 11192
+|T|=09 : avec libre : 14778
+|T|=09 : classes : 38890
+|T|=10 : avec libre : 43720
+|T|=10 : classes : 108360
+|T|=11 : avec libre : 85900
+|T|=11 : classes : 227784
+|T|=12 : avec libre : 84924
+|T|=12 : classes : 353406
+|T|=13 : avec libre : 34644
+|T|=13 : classes : 348142
+|T|=14 : avec libre : 4988
+|T|=14 : classes : 206064
+|T|=15 : classes : 67506
+|T|=16 : classes : 9288
+|T|=17 : classes : 304
+== A* p=19 support 2
+classes : 378
+classes avec 0 actif(s) libre(s) : 378
+sans libre : nb : 378
+sans libre : somme |T| : 3312
+|T|=05 : classes : 1
+|T|=06 : classes : 9
+|T|=07 : classes : 59
+|T|=08 : classes : 85
+|T|=09 : classes : 110
+|T|=10 : classes : 84
+|T|=11 : classes : 30
+== A* p=19 support 3
+actif libre, r=2 : 77
+actif libre, tau=0 : 77
+avec libre : nb : 76
+avec libre : somme |T| : 576
+classes : 11340
+classes avec 0 actif(s) libre(s) : 11264
+classes avec 1 actif(s) libre(s) : 75
+classes avec 2 actif(s) libre(s) : 1
+sans libre : nb : 11264
+sans libre : somme |T| : 124299
+|T|=06 : avec libre : 8
+|T|=06 : classes : 26
+|T|=07 : avec libre : 40
+|T|=07 : classes : 191
+|T|=08 : avec libre : 4
+|T|=08 : classes : 592
+|T|=09 : avec libre : 24
+|T|=09 : classes : 1167
+|T|=10 : classes : 2067
+|T|=11 : classes : 2721
+|T|=12 : classes : 2498
+|T|=13 : classes : 1576
+|T|=14 : classes : 452
+|T|=15 : classes : 50
+== A* p=19 support 4
+actif libre, r=2 : 2646
+actif libre, r=3 : 6091
+actif libre, tau=0 : 8733
+actif libre, tau=1 : 4
+avec libre : nb : 8403
+avec libre : somme |T| : 85356
+classes : 204120
+classes avec 0 actif(s) libre(s) : 195717
+classes avec 1 actif(s) libre(s) : 8078
+classes avec 2 actif(s) libre(s) : 316
+classes avec 3 actif(s) libre(s) : 9
+sans libre : nb : 195717
+sans libre : somme |T| : 2451489
+|T|=05 : classes : 10
+|T|=06 : avec libre : 62
+|T|=06 : classes : 72
+|T|=07 : avec libre : 420
+|T|=07 : classes : 675
+|T|=08 : avec libre : 715
+|T|=08 : classes : 2819
+|T|=09 : avec libre : 1328
+|T|=09 : classes : 7255
+|T|=10 : avec libre : 1870
+|T|=10 : classes : 15289
+|T|=11 : avec libre : 2424
+|T|=11 : classes : 28356
+|T|=12 : avec libre : 1584
+|T|=12 : classes : 44782
+|T|=13 : classes : 49699
+|T|=14 : classes : 36151
+|T|=15 : classes : 15134
+|T|=16 : classes : 3554
+|T|=17 : classes : 306
+|T|=18 : classes : 18
+== A* p=19 support 5
+actif libre, r=1 : 7775
+actif libre, r=2 : 71571
+actif libre, r=3 : 75558
+actif libre, r=4 : 75349
+actif libre, tau=0 : 230225
+actif libre, tau=1 : 28
+avec libre : nb : 215072
+avec libre : somme |T| : 2491042
+classes : 2204496
+classes avec 0 actif(s) libre(s) : 1989424
+classes avec 1 actif(s) libre(s) : 200789
+classes avec 2 actif(s) libre(s) : 13402
+classes avec 3 actif(s) libre(s) : 866
+classes avec 4 actif(s) libre(s) : 13
+classes avec 5 actif(s) libre(s) : 2
+egalite r=ell'+1 : 7775
+sans libre : nb : 1989424
+sans libre : somme |T| : 26698237
+|T|=01 : avec libre : 1
+|T|=01 : classes : 1
+|T|=05 : avec libre : 20
+|T|=05 : classes : 41
+|T|=06 : avec libre : 196
+|T|=06 : classes : 301
+|T|=07 : avec libre : 1793
+|T|=07 : classes : 2291
+|T|=08 : avec libre : 5070
+|T|=08 : classes : 10500
+|T|=09 : avec libre : 9640
+|T|=09 : classes : 30783
+|T|=10 : avec libre : 23410
+|T|=10 : classes : 77424
+|T|=11 : avec libre : 51572
+|T|=11 : classes : 177434
+|T|=12 : avec libre : 67958
+|T|=12 : classes : 355761
+|T|=13 : avec libre : 42762
+|T|=13 : classes : 533699
+|T|=14 : avec libre : 12650
+|T|=14 : classes : 537425
+|T|=15 : classes : 334150
+|T|=16 : classes : 121218
+|T|=17 : classes : 21202
+|T|=18 : classes : 2226
+|T|=19 : classes : 40
+== A* p=23 support 2
+classes : 462
+classes avec 0 actif(s) libre(s) : 462
+sans libre : nb : 462
+sans libre : somme |T| : 4156
+|T|=05 : classes : 1
+|T|=06 : classes : 13
+|T|=07 : classes : 51
+|T|=08 : classes : 93
+|T|=09 : classes : 135
+|T|=10 : classes : 102
+|T|=11 : classes : 67
+== A* p=23 support 3
+actif libre, r=2 : 74
+actif libre, tau=0 : 74
+avec libre : nb : 71
+avec libre : somme |T| : 532
+classes : 16940
+classes avec 0 actif(s) libre(s) : 16869
+classes avec 1 actif(s) libre(s) : 68
+classes avec 2 actif(s) libre(s) : 3
+sans libre : nb : 16869
+sans libre : somme |T| : 194903
+|T|=05 : avec libre : 3
+|T|=05 : classes : 4
+|T|=06 : avec libre : 3
+|T|=06 : classes : 20
+|T|=07 : avec libre : 39
+|T|=07 : classes : 178
+|T|=08 : avec libre : 8
+|T|=08 : classes : 499
+|T|=09 : avec libre : 18
+|T|=09 : classes : 1403
+|T|=10 : classes : 2389
+|T|=11 : classes : 3232
+|T|=12 : classes : 4067
+|T|=13 : classes : 3232
+|T|=14 : classes : 1572
+|T|=15 : classes : 344
+== A* p=23 support 4
+actif libre, r=2 : 2356
+actif libre, r=3 : 4527
+actif libre, tau=0 : 6883
+avec libre : nb : 6659
+avec libre : somme |T| : 67914
+classes : 372680
+classes avec 0 actif(s) libre(s) : 366021
+classes avec 1 actif(s) libre(s) : 6443
+classes avec 2 actif(s) libre(s) : 208
+classes avec 3 actif(s) libre(s) : 8
+sans libre : nb : 366021
+sans libre : somme |T| : 4855691
+|T|=05 : avec libre : 6
+|T|=05 : classes : 16
+|T|=06 : avec libre : 68
+|T|=06 : classes : 88
+|T|=07 : avec libre : 337
+|T|=07 : classes : 589
+|T|=08 : avec libre : 533
+|T|=08 : classes : 2366
+|T|=09 : avec libre : 1171
+|T|=09 : classes : 7707
+|T|=10 : avec libre : 1168
+|T|=10 : classes : 17406
+|T|=11 : avec libre : 1878
+|T|=11 : classes : 32861
+|T|=12 : avec libre : 1498
+|T|=12 : classes : 55884
+|T|=13 : classes : 81260
+|T|=14 : classes : 85765
+|T|=15 : classes : 58600
+|T|=16 : classes : 24438
+|T|=17 : classes : 5254
+|T|=18 : classes : 446
+== A* p=23 support 5
+actif libre, r=1 : 9357
+actif libre, r=2 : 65895
+actif libre, r=3 : 71561
+actif libre, r=4 : 76276
+actif libre, tau=0 : 223087
+actif libre, tau=1 : 2
+avec libre : nb : 213145
+avec libre : somme |T| : 2544662
+classes : 4919376
+classes avec 0 actif(s) libre(s) : 4706231
+classes avec 1 actif(s) libre(s) : 203654
+classes avec 2 actif(s) libre(s) : 9055
+classes avec 3 actif(s) libre(s) : 422
+classes avec 4 actif(s) libre(s) : 11
+classes avec 5 actif(s) libre(s) : 3
+egalite r=ell'+1 : 9357
+sans libre : nb : 4706231
+sans libre : somme |T| : 67359341
+|T|=01 : avec libre : 1
+|T|=01 : classes : 1
+|T|=05 : avec libre : 30
+|T|=05 : classes : 51
+|T|=06 : avec libre : 215
+|T|=06 : classes : 334
+|T|=07 : avec libre : 1680
+|T|=07 : classes : 2175
+|T|=08 : avec libre : 4293
+|T|=08 : classes : 9540
+|T|=09 : avec libre : 8467
+|T|=09 : classes : 33033
+|T|=10 : avec libre : 15947
+|T|=10 : classes : 86437
+|T|=11 : avec libre : 36970
+|T|=11 : classes : 192919
+|T|=12 : avec libre : 61822
+|T|=12 : classes : 416674
+|T|=13 : avec libre : 59170
+|T|=13 : classes : 790128
+|T|=14 : avec libre : 24550
+|T|=14 : classes : 1142058
+|T|=15 : classes : 1134400
+|T|=16 : classes : 733366
+|T|=17 : classes : 301558
+|T|=18 : classes : 68222
+|T|=19 : classes : 8080
+|T|=20 : classes : 400
+== A* p=29 support 2
+classes : 588
+classes avec 0 actif(s) libre(s) : 588
+sans libre : nb : 588
+sans libre : somme |T| : 5817
+|T|=07 : classes : 7
+|T|=08 : classes : 44
+|T|=09 : classes : 143
+|T|=10 : classes : 205
+|T|=11 : classes : 189
+== A* p=29 support 3
+actif libre, r=2 : 69
+actif libre, tau=0 : 69
+avec libre : nb : 68
+avec libre : somme |T| : 594
+classes : 27440
+classes avec 0 actif(s) libre(s) : 27372
+classes avec 1 actif(s) libre(s) : 67
+classes avec 2 actif(s) libre(s) : 1
+sans libre : nb : 27372
+sans libre : somme |T| : 340306
+|T|=06 : avec libre : 1
+|T|=06 : classes : 1
+|T|=07 : avec libre : 1
+|T|=07 : classes : 2
+|T|=08 : avec libre : 13
+|T|=08 : classes : 67
+|T|=09 : avec libre : 53
+|T|=09 : classes : 424
+|T|=10 : classes : 1672
+|T|=11 : classes : 4399
+|T|=12 : classes : 7281
+|T|=13 : classes : 7675
+|T|=14 : classes : 4513
+|T|=15 : classes : 1406
+== A* p=29 support 4
+actif libre, r=1 : 558
+actif libre, r=2 : 2559
+actif libre, r=3 : 7376
+actif libre, tau=0 : 10493
+avec libre : nb : 10277
+avec libre : somme |T| : 112429
+classes : 768320
+classes avec 0 actif(s) libre(s) : 758043
+classes avec 1 actif(s) libre(s) : 10063
+classes avec 2 actif(s) libre(s) : 212
+classes avec 3 actif(s) libre(s) : 2
+egalite r=ell'+1 : 558
+sans libre : nb : 758043
+sans libre : somme |T| : 10661796
+|T|=06 : avec libre : 2
+|T|=06 : classes : 2
+|T|=07 : avec libre : 16
+|T|=07 : classes : 18
+|T|=08 : avec libre : 134
+|T|=08 : classes : 207
+|T|=09 : avec libre : 713
+|T|=09 : classes : 1531
+|T|=10 : avec libre : 2295
+|T|=10 : classes : 7951
+|T|=11 : avec libre : 3538
+|T|=11 : classes : 30808
+|T|=12 : avec libre : 3579
+|T|=12 : classes : 81213
+|T|=13 : classes : 151982
+|T|=14 : classes : 196137
+|T|=15 : classes : 170437
+|T|=16 : classes : 93534
+|T|=17 : classes : 30085
+|T|=18 : classes : 4415
+== A* p=29 support 5
+actif libre, r=2 : 152542
+actif libre, r=3 : 134553
+actif libre, r=4 : 151098
+actif libre, tau=0 : 438187
+actif libre, tau=1 : 6
+avec libre : nb : 420599
+avec libre : somme |T| : 5151569
+classes : 12907776
+classes avec 0 actif(s) libre(s) : 12487177
+classes avec 1 actif(s) libre(s) : 403888
+classes avec 2 actif(s) libre(s) : 15876
+classes avec 3 actif(s) libre(s) : 787
+classes avec 4 actif(s) libre(s) : 48
+egalite r=ell'+1 : 1494
+sans libre : nb : 12487177
+sans libre : somme |T| : 187716085
+|T|=06 : avec libre : 9
+|T|=06 : classes : 51
+|T|=07 : avec libre : 95
+|T|=07 : classes : 95
+|T|=08 : avec libre : 1041
+|T|=08 : classes : 1141
+|T|=09 : avec libre : 6317
+|T|=09 : classes : 8254
+|T|=10 : avec libre : 24680
+|T|=10 : classes : 46154
+|T|=11 : avec libre : 72755
+|T|=11 : classes : 201096
+|T|=12 : avec libre : 129817
+|T|=12 : classes : 636801
+|T|=13 : avec libre : 121630
+|T|=13 : classes : 1500060
+|T|=14 : avec libre : 64255
+|T|=14 : classes : 2557107
+|T|=15 : classes : 3124761
+|T|=16 : classes : 2652111
+|T|=17 : classes : 1513935
+|T|=18 : classes : 541827
+|T|=19 : classes : 114849
+|T|=20 : classes : 9534

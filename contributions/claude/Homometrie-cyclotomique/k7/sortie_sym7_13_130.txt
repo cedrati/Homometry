@@ -1,0 +1,5 @@
+k=7, 13<=p<=130 : paires symétriques trouvées (avant test de relèvement) = 17
+  p=13 (p mod 3 = 1) ordre m=3 centre=1 : (0, 1, 2, 3, 5, 6, 9) / (0, 1, 2, 4, 5, 10, 11) -> relevable
+  p=19 (p mod 3 = 1) ordre m=3 centre=1 : (0, 1, 2, 3, 7, 11, 14) / (0, 1, 2, 5, 12, 13, 15) -> NON RELEVABLE
+  p=31 (p mod 3 = 1) ordre m=3 centre=1 : (0, 1, 2, 5, 10, 19, 25) / (0, 1, 3, 9, 10, 14, 26) -> NON RELEVABLE
+  p=43 (p mod 3 = 1) ordre m=3 centre=1 : (0, 1, 2, 6, 12, 29, 36) / (0, 1, 2, 7, 13, 17, 36) -> NON RELEVABLE

@@ -1,0 +1,234 @@
+J'ai poursuivi indépendamment l'approche polynomiale de Rédei et obtenu un argument qui semble démontrer la conjecture \(U_p\), puis le problème D de PR-16.
+
+Je voudrais que tu effectues un **contre-audit mathématique complet et indépendant**, sans chercher à confirmer le résultat. L'objectif est de trouver la première faille éventuelle, même subtile.
+
+## 1. Énoncé
+
+Soit \(S\subset AG(2,p)\) un ensemble de \(n=2\tau\) points, appariés en \(\tau\) paires.
+
+On suppose que :
+- les \(\tau\) paires déterminent des directions distinctes ;
+- chacune de ces directions est privée : aucune autre paire de points de \(S\) ne détermine cette direction.
+
+Conjecture \(U_p\) :
+
+\[
+|D(S)|\geq 2\tau.
+\]
+
+Le cas \(\tau=1\) est exclu, car l'énoncé est faux dans ce cas.
+
+## 2. Normalisation
+
+Choisissons une direction privée et envoyons-la sur la direction verticale par une transformation linéaire inversible.
+
+Cette direction est déterminée. Les \(\tau-1\) autres directions privées sont alors des pentes finies distinctes.
+
+Une direction privée implique \(2\tau\leq p+1\) : dans cette direction, une classe contient exactement deux points et les \(p-1\) autres classes en contiennent au plus un.
+
+Si \(2\tau=p+1\), toute direction est déterminée par le principe des tiroirs. Il reste donc à étudier \(2\tau\leq p\).
+
+## 3. Polynôme de Rédei
+
+Écrivons les points :
+
+\[
+S=\{(a_i,b_i):1\leq i\leq n\}.
+\]
+
+Posons :
+
+\[
+H(X,Y)=\prod_{i=1}^{n}(X-b_i+Ya_i)
+\]
+
+et développons :
+
+\[
+H(X,Y)=X^n+h_1(Y)X^{n-1}+\cdots+h_n(Y).
+\]
+
+Chaque coefficient vérifie :
+
+\[
+\deg h_k\leq k.
+\]
+
+Soit \(R(X,Y)\) le reste de la division euclidienne de \(X^p-X\) par \(H(X,Y)\), considéré comme polynôme unitaire en \(X\) :
+
+\[
+X^p-X=Q(X,Y)H(X,Y)+R(X,Y),
+\qquad \deg_X R<n.
+\]
+
+L'argument utilise la propriété :
+
+\[
+\deg_Y [X^j]R\leq p-j.
+\]
+
+Elle est censée découler de la conservation d'une borne de degré total lors de la réduction modulo \(H\).
+
+## 4. Première borne sur le degré de R
+
+Soit \(d\) le nombre de directions finies déterminées par \(S\).
+
+Pour chaque pente \(m\) non déterminée, les \(n\) projections \(b_i-ma_i\) sont distinctes dans \(\mathbb F_p\). Donc :
+
+\[
+H(X,m)\mid X^p-X,
+\]
+
+et par conséquent :
+
+\[
+R(X,m)=0.
+\]
+
+Il y a \(p-d\) pentes non déterminées.
+
+Écrivons :
+
+\[
+R(X,Y)=\sum_{j=0}^{n-1}r_j(Y)X^j.
+\]
+
+Pour tout \(j>d\), on a :
+
+\[
+\deg r_j\leq p-j<p-d.
+\]
+
+Comme \(r_j\) s'annule aux \(p-d\) pentes non déterminées, il est identiquement nul.
+
+Donc :
+
+\[
+\boxed{\deg_X R\leq d.}
+\]
+
+## 5. Deuxième borne : direction privée
+
+Prenons une des directions privées finies \(q\).
+
+Par définition de la privauté, une seule paire partage une projection, et toutes les autres projections sont distinctes.
+
+Si la valeur commune est \(c\), alors :
+
+\[
+H(X,q)=(X-c)^2G(X),
+\qquad G(c)\neq0.
+\]
+
+Comme les projections appartiennent toutes à \(\mathbb F_p\), on a :
+
+\[
+H(X,q)\mid (X^p-X)(X-c).
+\]
+
+En spécialisant l'identité de division :
+
+\[
+X^p-X=Q(X,q)H(X,q)+R(X,q),
+\]
+
+puis en multipliant par \(X-c\), on obtient :
+
+\[
+H(X,q)\mid (X-c)R(X,q).
+\]
+
+D'où :
+
+\[
+\frac{H(X,q)}{X-c}\mid R(X,q).
+\]
+
+Le premier membre est de degré \(n-1\).
+
+De plus, \(R(X,q)\neq0\), puisque \(X^p-X\) est sans racine multiple alors que \(H(X,q)\) possède une racine double.
+
+Ainsi :
+
+\[
+\deg_X R(X,q)=n-1.
+\]
+
+Par conséquent :
+
+\[
+\boxed{\deg_X R\geq n-1=2\tau-1.}
+\]
+
+En combinant les deux bornes :
+
+\[
+d\geq2\tau-1.
+\]
+
+En ajoutant la direction verticale, déjà déterminée :
+
+\[
+\boxed{|D(S)|\geq2\tau.}
+\]
+
+Cela démontrerait \(U_p\).
+
+## 6. Conséquence pour le problème D
+
+Si \(U_p\) est correct, il implique le problème D :
+
+- si la verticale est déterminée, on retire cette direction et les \(\tau\) directions privées ; il reste au moins \(\tau-1\) directions ;
+- si la verticale n'est pas déterminée, on retire les \(\tau\) directions privées ; il reste au moins \(\tau\) directions.
+
+Le cas \(\tau=1\) de D est trivial.
+
+Cela pourrait donc fermer le problème D et, sous réserve de la validité des étapes précédentes de la PR, permettre de conclure \(C_0\).
+
+## 7. Travail demandé
+
+Je voudrais un audit structuré en cinq parties :
+
+**A. Audit algébrique**
+- Démontrer ou réfuter rigoureusement \(\deg_Y [X^j]R\leq p-j\).
+- Vérifier que la division par \(H\) conserve bien la borne de degré total annoncée.
+- Vérifier que la spécialisation \(Y=q\) commute avec l'identité de division.
+
+**B. Audit de la direction privée**
+- Vérifier que la définition de privauté garantit exactement une racine double et toutes les autres simples.
+- Vérifier la divisibilité \(H(X,q)\mid(X^p-X)(X-c)\).
+- Vérifier rigoureusement que \(R(X,q)\neq0\).
+- Vérifier la déduction \(\deg_XR(X,q)=n-1\).
+
+**C. Audit combinatoire et géométrique**
+- Vérifier la normalisation projective/linéaire.
+- Vérifier la borne \(2\tau\leq p+1\).
+- Examiner séparément le cas \(2\tau=p+1\).
+- Vérifier le comptage des directions finies et de la direction verticale.
+
+**D. Audit de la réduction**
+- Vérifier précisément que \(U_p\Rightarrow D\) avec les conventions du dossier.
+- Vérifier que \(D\Rightarrow C_{0,U}\Rightarrow C_0\) utilise correctement les hypothèses des lemmes antérieurs.
+
+**E. Contre-exemples et calculs**
+- Chercher un contre-exemple à chaque implication intermédiaire.
+- Implémenter une vérification exhaustive indépendante pour les petits corps premiers.
+- Comparer les résultats aux scripts déjà présents dans la PR, sans réutiliser leur logique comme seule validation.
+
+## 8. Conclusion attendue
+
+Ne valide pas la preuve par défaut.
+
+Classe chaque étape comme :
+- démontrée ;
+- démontrable sous hypothèse supplémentaire ;
+- fausse ;
+- non résolue.
+
+Si tu trouves une faille, donne le plus petit contre-exemple ou le contre-argument exact.
+
+Si tout résiste, rédige une preuve formelle autonome, avec toutes les hypothèses et les cas limites explicités.
+
+Ne fusionne pas la PR et ne modifie pas directement main. Toute correction éventuelle doit rester sur ta branche de travail et être soumise à arbitrage humain.
+
+L'objectif est de savoir si nous avons réellement démontré \(U_p\), et non simplement construit un argument plausible.

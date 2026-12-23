@@ -1,0 +1,10 @@
+q=4 essais=1500 ensembles testés (verticale déterminée, non alignés)=1245 directions finies déterminées testées=4409
+échecs par étape : {'E1': 0, 'E2': 0, 'E3': 0, 'E4': 0, 'E5': 0, 'E6': 0, 'E7': 0}
+q=5 essais=1500 ensembles testés (verticale déterminée, non alignés)=1241 directions finies déterminées testées=5413
+échecs par étape : {'E1': 0, 'E2': 0, 'E3': 0, 'E4': 0, 'E5': 0, 'E6': 0, 'E7': 0}
+q=7 essais=1500 ensembles testés (verticale déterminée, non alignés)=1214 directions finies déterminées testées=7356
+échecs par étape : {'E1': 0, 'E2': 0, 'E3': 0, 'E4': 0, 'E5': 0, 'E6': 0, 'E7': 0}
+q=8 essais=1500 ensembles testés (verticale déterminée, non alignés)=1199 directions finies déterminées testées=8430
+échecs par étape : {'E1': 0, 'E2': 0, 'E3': 0, 'E4': 0, 'E5': 0, 'E6': 0, 'E7': 0}
+q=9 essais=1500 ensembles testés (verticale déterminée, non alignés)=1218 directions finies déterminées testées=9644
+échecs par étape : {'E1': 0, 'E2': 0, 'E3': 0, 'E4': 0, 'E5': 0, 'E6': 0, 'E7': 0}

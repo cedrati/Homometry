@@ -1,0 +1,14 @@
+p=23 : Cl(K) = [3]
+   ℓ=   47 : échange 𝔓̄/𝔓 → non principal ; carré (𝔓̄/𝔓)² → non principal
+   ℓ=  139 : échange 𝔓̄/𝔓 → non principal ; carré (𝔓̄/𝔓)² → non principal
+   ℓ=  277 : échange 𝔓̄/𝔓 → non principal ; carré (𝔓̄/𝔓)² → non principal
+   ℓ=  461 : échange 𝔓̄/𝔓 → non principal ; carré (𝔓̄/𝔓)² → non principal
+   ℓ=  599 : échange 𝔓̄/𝔓 → T-trivial ; carré (𝔓̄/𝔓)² → T-trivial
+   ℓ=  691 : échange 𝔓̄/𝔓 → T-trivial ; carré (𝔓̄/𝔓)² → T-trivial
+  premiers ℓ ≡ 1 (mod 23) divisant N(a), parties de taille 6 contenant 0 : 47:9834 (non principal), 139:3828 (non principal), 277:1980 (non principal), 461:1452 (non principal), 599:264 (T-trivial), 691:1320 (T-trivial), 829:1320 (?), 967:528 (?), 1013:528 (?), 1151:132 (?), 1289:264 (?), 1381:528 (?)
+p=29 : Cl(K) = [2, 2, 2]
+   ℓ=   59 : échange 𝔓̄/𝔓 → principal, unité bloquante ; carré (𝔓̄/𝔓)² → T-trivial
+   ℓ=  233 : échange 𝔓̄/𝔓 → principal, unité bloquante ; carré (𝔓̄/𝔓)² → T-trivial
+   ℓ=  349 : échange 𝔓̄/𝔓 → principal, unité bloquante ; carré (𝔓̄/𝔓)² → T-trivial
+   ℓ=  523 : échange 𝔓̄/𝔓 → principal, unité bloquante ; carré (𝔓̄/𝔓)² → T-trivial
+  premiers ℓ ≡ 1 (mod 29) divisant N(a), parties de taille 6 contenant 0 : 59:36456 (principal, unité bloquante), 233:11004 (principal, unité bloquante), 349:7224 (principal, unité bloquante), 523:4872 (principal, unité bloquante), 929:3024 (?), 1103:2688 (?), 1277:2604 (?), 1451:1680 (?), 1567:1680 (?), 1741:1848 (?), 1973:1596 (?), 2089:840 (?)

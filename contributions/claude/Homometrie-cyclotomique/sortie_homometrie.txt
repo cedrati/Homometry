@@ -1,0 +1,20 @@
+p=13 k=3 : fibres=14 ; G-orbites par fibre → {1: 14} ; fibres non triviales=0
+p=13 k=4 : fibres=34 ; G-orbites par fibre → {1: 33, 2: 1} ; fibres non triviales=1 ; ex. [(0, 1, 3, 9), (0, 1, 4, 6)]
+p=13 k=5 : fibres=57 ; G-orbites par fibre → {1: 57} ; fibres non triviales=0
+p=13 k=6 : fibres=74 ; G-orbites par fibre → {1: 72, 2: 2} ; fibres non triviales=2 ; ex. [(0, 1, 2, 3, 6, 10), (0, 1, 2, 4, 5, 8)]
+p=13 k=7 : fibres=74 ; G-orbites par fibre → {1: 72, 2: 2} ; fibres non triviales=2 ; ex. [(0, 1, 2, 3, 5, 6, 9), (0, 1, 2, 4, 5, 10, 11)]
+p=17 k=3 : fibres=24 ; G-orbites par fibre → {1: 24} ; fibres non triviales=0
+p=17 k=4 : fibres=84 ; G-orbites par fibre → {1: 84} ; fibres non triviales=0
+p=17 k=5 : fibres=196 ; G-orbites par fibre → {1: 196} ; fibres non triviales=0
+p=17 k=6 : fibres=376 ; G-orbites par fibre → {1: 360, 2: 16} ; fibres non triviales=16 ; ex. [(0, 1, 2, 3, 8, 12), (0, 1, 2, 6, 7, 9)]
+p=17 k=7 : fibres=576 ; G-orbites par fibre → {1: 552, 2: 24} ; fibres non triviales=24 ; ex. [(0, 1, 2, 3, 4, 6, 11), (0, 1, 2, 3, 4, 7, 9)]
+p=19 k=3 : fibres=30 ; G-orbites par fibre → {1: 30} ; fibres non triviales=0
+p=19 k=4 : fibres=120 ; G-orbites par fibre → {1: 120} ; fibres non triviales=0
+p=19 k=5 : fibres=324 ; G-orbites par fibre → {1: 324} ; fibres non triviales=0
+p=19 k=6 : fibres=735 ; G-orbites par fibre → {1: 714, 2: 21} ; fibres non triviales=21 ; ex. [(0, 1, 2, 3, 6, 10), (0, 1, 2, 4, 5, 11)]
+p=19 k=7 : fibres=1311 ; G-orbites par fibre → {1: 1254, 2: 57} ; fibres non triviales=57 ; ex. [(0, 1, 2, 3, 5, 6, 13), (0, 1, 2, 3, 5, 8, 9)]
+p=23 k=3 : fibres=44 ; G-orbites par fibre → {1: 44} ; fibres non triviales=0
+p=23 k=4 : fibres=220 ; G-orbites par fibre → {1: 220} ; fibres non triviales=0
+p=23 k=5 : fibres=759 ; G-orbites par fibre → {1: 759} ; fibres non triviales=0
+p=23 k=6 : fibres=2244 ; G-orbites par fibre → {1: 2211, 2: 33} ; fibres non triviales=33 ; ex. [(0, 1, 2, 3, 7, 17), (0, 1, 2, 4, 17, 18)]
+p=23 k=7 : fibres=5302 ; G-orbites par fibre → {1: 5192, 2: 110} ; fibres non triviales=110 ; ex. [(0, 1, 2, 3, 5, 9, 16), (0, 1, 2, 4, 8, 9, 11)]

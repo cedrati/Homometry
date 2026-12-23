@@ -1,0 +1,16 @@
+p=13 k=4 : fibres non triviales expliquées par un multiplicateur=1 ; accidentelles=0
+p=13 k=5 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=0
+p=13 k=6 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=2 ; ex. accidentel [(0, 1, 2, 4, 5, 8), (0, 1, 2, 3, 6, 10)]
+p=13 k=7 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=2 ; ex. accidentel [(0, 1, 2, 4, 5, 10, 11), (0, 1, 2, 3, 5, 6, 9)]
+p=17 k=4 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=0
+p=17 k=5 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=0
+p=17 k=6 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=16 ; ex. accidentel [(0, 1, 2, 6, 7, 9), (0, 1, 2, 3, 8, 12)]
+p=17 k=7 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=24 ; ex. accidentel [(0, 1, 2, 3, 4, 7, 9), (0, 1, 2, 3, 4, 6, 11)]
+p=19 k=4 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=0
+p=19 k=5 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=0
+p=19 k=6 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=21 ; ex. accidentel [(0, 1, 2, 3, 6, 10), (0, 1, 2, 4, 5, 11)]
+p=19 k=7 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=57 ; ex. accidentel [(0, 1, 2, 3, 5, 6, 13), (0, 1, 2, 3, 5, 8, 9)]
+p=23 k=4 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=0
+p=23 k=5 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=0
+p=23 k=6 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=33 ; ex. accidentel [(0, 1, 2, 3, 7, 17), (0, 1, 2, 4, 17, 18)]
+p=23 k=7 : fibres non triviales expliquées par un multiplicateur=0 ; accidentelles=110 ; ex. accidentel [(0, 1, 2, 4, 8, 9, 11), (0, 1, 2, 3, 5, 9, 16)]

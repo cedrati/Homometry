@@ -1,0 +1,22 @@
+r=2 : cubes primitifs définis positifs testés = 8916 ; loi Q1·Q2·Q3 = 1 : vérifiée 8916, échecs 0 ; discriminants inégaux : 0
+  D : paires de classes (Q1,Q2) atteintes / h(D)² attendu
+   D=   -3 h=1 : 1 / 1
+   D=   -4 h=1 : 1 / 1
+   D=   -7 h=1 : 1 / 1
+   D=   -8 h=1 : 1 / 1
+   D=  -11 h=1 : 1 / 1
+   D=  -12 h=1 : 1 / 1
+   D=  -15 h=2 : 4 / 4
+   D=  -16 h=1 : 1 / 1
+   D=  -20 h=2 : 4 / 4
+   D=  -23 h=3 : 8 / 9
+   D=  -24 h=2 : 3 / 4
+   D=  -31 h=3 : 2 / 9
+   D=  -39 h=4 : 6 / 16
+   D=  -44 h=3 : 2 / 9
+   D=  -47 h=5 : 12 / 25
+   D=  -59 h=3 : 2 / 9
+   D=  -71 h=7 : 6 / 49
+   D=  -76 h=3 : 2 / 9
+   D=  -95 h=8 : 6 / 64
+   D= -116 h=6 : 2 / 36

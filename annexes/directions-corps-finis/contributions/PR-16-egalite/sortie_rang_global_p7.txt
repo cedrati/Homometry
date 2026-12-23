@@ -1,0 +1,15 @@
+p=7, X=(1,0), tous les V ⊆ F_p ; rang global (cap=3 ; cap+1 signifie > cap)
+  n=0 rang=0 : 1 ensembles V
+  n=1 rang=1 : 7 ensembles V
+  n=2 rang=2 : 21 ensembles V
+  n=3 rang=1 : 21 ensembles V
+  n=3 rang=2 : 14 ensembles V
+  n=4 rang=1 : 14 ensembles V
+  n=4 rang=2 : 21 ensembles V
+  n=5 rang=1 : 21 ensembles V
+  n=6 rang=2 : 7 ensembles V
+  n=7 rang=1 : 1 ensembles V
+
+real	0m0.004s
+user	0m0.004s
+sys	0m0.000s

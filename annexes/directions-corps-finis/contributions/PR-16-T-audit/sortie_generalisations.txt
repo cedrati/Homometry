@@ -1,0 +1,14 @@
+AG(3,5) n=4: ensembles à direction ordinaire=19991, violations |D|<n : 0, min |D|-n = 0
+AG(3,5) n=6: ensembles à direction ordinaire=19967, violations |D|<n : 0, min |D|-n = 0
+AG(3,7) n=5: ensembles à direction ordinaire=19997, violations |D|<n : 0, min |D|-n = 0
+AG(3,7) n=8: ensembles à direction ordinaire=19999, violations |D|<n : 0, min |D|-n = 6
+famille quadratique p=7 n=4: ensembles avec un paramètre « ordinaire »=19847, min (|D|-n) = -3 ; borne polynomiale prédite |D| ≥ 2n−2−p = -1
+famille quadratique p=7 n=6: ensembles avec un paramètre « ordinaire »=18886, min (|D|-n) = -2 ; borne polynomiale prédite |D| ≥ 2n−2−p = 3
+famille quadratique p=11 n=6: ensembles avec un paramètre « ordinaire »=19987, min (|D|-n) = -5 ; borne polynomiale prédite |D| ≥ 2n−2−p = -1
+famille quadratique p=11 n=9: ensembles avec un paramètre « ordinaire »=14100, min (|D|-n) = -1 ; borne polynomiale prédite |D| ≥ 2n−2−p = 5
+famille quadratique p=13 n=8: ensembles avec un paramètre « ordinaire »=19815, min (|D|-n) = -1 ; borne polynomiale prédite |D| ≥ 2n−2−p = 1
+Q (grille 4x4) n=4: ensembles à direction ordinaire=29839, violations |D|<n : 0 
+Q (grille 4x4) n=5: ensembles à direction ordinaire=29828, violations |D|<n : 0 
+Q (grille 5x5) n=6: ensembles à direction ordinaire=29991, violations |D|<n : 0 
+Q (grille 5x5) n=7: ensembles à direction ordinaire=29969, violations |D|<n : 0 
+Q (grille 6x6) n=8: ensembles à direction ordinaire=29997, violations |D|<n : 0 

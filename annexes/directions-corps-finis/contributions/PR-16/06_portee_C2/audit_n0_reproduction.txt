@@ -1,0 +1,35 @@
+/home/claude/pr16/np_n0/audit_n0_C2.py:6: SyntaxWarning: invalid escape sequence '\{'
+  iff X is free on A and is not free on A\{Y} for every Y in A.
+p=3, V=empty, support sizes 1..3
+RET cases: 0
+RET cases with tau<=2: 0
+violations of r<=ell'+1: 0
+by support size k: (RET, tau<=2, violations)
+  k=1: (0, 0, 0)
+  k=2: (0, 0, 0)
+  k=3: (0, 0, 0)
+real	0m0.049s
+/home/claude/pr16/np_n0/audit_n0_C2.py:6: SyntaxWarning: invalid escape sequence '\{'
+  iff X is free on A and is not free on A\{Y} for every Y in A.
+p=5, V=empty, support sizes 1..4
+RET cases: 11700
+RET cases with tau<=2: 11700
+violations of r<=ell'+1: 0
+by support size k: (RET, tau<=2, violations)
+  k=1: (0, 0, 0)
+  k=2: (300, 300, 0)
+  k=3: (400, 400, 0)
+  k=4: (11000, 11000, 0)
+real	0m0.404s
+/home/claude/pr16/np_n0/audit_n0_C2.py:6: SyntaxWarning: invalid escape sequence '\{'
+  iff X is free on A and is not free on A\{Y} for every Y in A.
+p=7, V=empty, support sizes 1..4
+RET cases: 300174
+RET cases with tau<=2: 300174
+violations of r<=ell'+1: 0
+by support size k: (RET, tau<=2, violations)
+  k=1: (0, 0, 0)
+  k=2: (2940, 2940, 0)
+  k=3: (3528, 3528, 0)
+  k=4: (293706, 293706, 0)
+real	0m12.900s

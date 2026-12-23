@@ -1,0 +1,25 @@
+p=13, X=(1,0), tous les V ⊆ F_p ; rang global (cap=2 ; cap+1 signifie > cap)
+  n=0 rang=0 : 1 ensembles V
+  n=1 rang=1 : 13 ensembles V
+  n=2 rang=2 : 78 ensembles V
+  n=3 rang=1 : 78 ensembles V
+  n=3 rang=2 : 208 ensembles V
+  n=4 rang=1 : 52 ensembles V
+  n=4 rang=2 : 663 ensembles V
+  n=5 rang=1 : 195 ensembles V
+  n=5 rang=2 : 1092 ensembles V
+  n=6 rang=2 : 1716 ensembles V
+  n=7 rang=1 : 312 ensembles V
+  n=7 rang=2 : 1404 ensembles V
+  n=8 rang=2 : 1287 ensembles V
+  n=9 rang=1 : 195 ensembles V
+  n=9 rang=2 : 520 ensembles V
+  n=10 rang=1 : 52 ensembles V
+  n=10 rang=2 : 234 ensembles V
+  n=11 rang=1 : 78 ensembles V
+  n=12 rang=2 : 13 ensembles V
+  n=13 rang=1 : 1 ensembles V
+
+real	0m0.183s
+user	0m0.171s
+sys	0m0.000s

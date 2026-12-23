@@ -1,0 +1,5 @@
+# Test de mutation : borne deg R ≤ d_f − 1 (attendue fausse) et lemme Loc étendu à k = q + 1 (attendu faux)
+q=5 essais=400 ensembles testés (verticale déterminée, non alignés)=329 directions finies déterminées testées=1423
+échecs par étape : {'E1': 0, 'E2': 0, 'E3': 0, 'E4': 0, 'E5': 5, 'E6': 0, 'E7': 1068}
+q=8 essais=400 ensembles testés (verticale déterminée, non alignés)=317 directions finies déterminées testées=2286
+échecs par étape : {'E1': 0, 'E2': 0, 'E3': 0, 'E4': 0, 'E5': 8, 'E6': 0, 'E7': 888}

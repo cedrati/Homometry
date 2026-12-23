@@ -1,0 +1,15 @@
+p=3, V vide
+  k=1 : RET=0, tau<=2=0, violations=0 ; distribution tau : ; cas tau=2 avec U vide : 0
+  k=2 : RET=0, tau<=2=0, violations=0 ; distribution tau : ; cas tau=2 avec U vide : 0
+  k=3 : RET=0, tau<=2=0, violations=0 ; distribution tau : ; cas tau=2 avec U vide : 0
+  k=4 : RET=30, tau<=2=30, violations=0 ; distribution tau : 1->12 2->18 ; cas tau=2 avec U vide : 0
+p=5, V vide
+  k=1 : RET=0, tau<=2=0, violations=0 ; distribution tau : ; cas tau=2 avec U vide : 0
+  k=2 : RET=300, tau<=2=300, violations=0 ; distribution tau : 1->300 ; cas tau=2 avec U vide : 0
+  k=3 : RET=400, tau<=2=400, violations=0 ; distribution tau : 0->400 ; cas tau=2 avec U vide : 0
+  k=4 : RET=11000, tau<=2=11000, violations=0 ; distribution tau : 0->8800 1->2000 2->200 ; cas tau=2 avec U vide : 0
+p=7, V vide
+  k=1 : RET=0, tau<=2=0, violations=0 ; distribution tau : ; cas tau=2 avec U vide : 0
+  k=2 : RET=2940, tau<=2=2940, violations=0 ; distribution tau : 1->2940 ; cas tau=2 avec U vide : 0
+  k=3 : RET=3528, tau<=2=3528, violations=0 ; distribution tau : 0->3528 ; cas tau=2 avec U vide : 0
+  k=4 : RET=293706, tau<=2=293706, violations=0 ; distribution tau : 0->247842 1->42336 2->3528 ; cas tau=2 avec U vide : 0

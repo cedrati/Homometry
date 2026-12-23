@@ -1,0 +1,2 @@
+p=3 |U|≤9 (0,0)∈U : 256 ensembles ; violations {'T*': 0, 'T': 0, 'K (tout |U|)': 93, "K' (|U| ≤ p+1)": 0}
+p=5 |U|≤7 (0,0)∈U : 190051 ensembles ; violations {'T*': 0, 'T': 0, 'K (tout |U|)': 0, "K' (|U| ≤ p+1)": 0}

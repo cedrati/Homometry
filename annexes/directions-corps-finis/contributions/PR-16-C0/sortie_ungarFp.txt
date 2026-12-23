@@ -1,0 +1,4 @@
+p=5 tau=2 : ensembles normalisés=2024, configurations (S, appariement privé)=1440, violations=0 ; histogramme de |D(S)| (verticale comprise) : 4->160 5->640 6->640
+p=7 tau=2 : ensembles normalisés=17296, configurations (S, appariement privé)=18900, violations=0 ; histogramme de |D(S)| (verticale comprise) : 4->756 5->6048 6->12096
+p=5 tau=3 : ensembles normalisés=42504, configurations (S, appariement privé)=240, violations=0 ; histogramme de |D(S)| (verticale comprise) : 6->240
+p=7 tau=3 : ensembles normalisés=1712304, configurations (S, appariement privé)=86940, violations=0 ; histogramme de |D(S)| (verticale comprise) : 6->1260 7->3780 8->81900

@@ -1,0 +1,25 @@
+p=11 |U|=6..12 essais=3000000
+  m=2 : 67601 ensembles, violations 0, marge min 0
+  m=3 : 1523201 ensembles, violations 0, marge min 0
+  m=4 : 1238971 ensembles, violations 0, marge min 1
+  m=5 : 160703 ensembles, violations 0, marge min 2
+  m=6 : 9182 ensembles, violations 0, marge min 4
+  m=7 : 329 ensembles, violations 0, marge min 5
+  m=8 : 7 ensembles, violations 0, marge min 6
+p=13 |U|=6..14 essais=3000000
+  m=2 : 79810 ensembles, violations 0, marge min 0
+  m=3 : 1344763 ensembles, violations 0, marge min 0
+  m=4 : 1325173 ensembles, violations 0, marge min 1
+  m=5 : 232770 ensembles, violations 0, marge min 2
+  m=6 : 16687 ensembles, violations 0, marge min 4
+  m=7 : 766 ensembles, violations 0, marge min 5
+  m=8 : 27 ensembles, violations 0, marge min 6
+p=17 |U|=8..18 essais=2000000
+  m=2 : 4142 ensembles, violations 0, marge min 5
+  m=3 : 608981 ensembles, violations 0, marge min 1
+  m=4 : 1047202 ensembles, violations 0, marge min 2
+  m=5 : 308184 ensembles, violations 0, marge min 3
+  m=6 : 29501 ensembles, violations 0, marge min 4
+  m=7 : 1893 ensembles, violations 0, marge min 5
+  m=8 : 88 ensembles, violations 0, marge min 6
+  m=9 : 9 ensembles, violations 0, marge min 7

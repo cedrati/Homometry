@@ -1,0 +1,1 @@
+k=7, 131<=p<=1000 : paires symétriques trouvées (avant test de relèvement) = 0

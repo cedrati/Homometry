@@ -1,0 +1,2 @@
+rapports spéciaux (R ∪ R') : 35
+rapports spéciaux admissibles et non triviaux : 22 ; fibres = orbites (taille 4) : 22 ; fibres plus grosses : 0

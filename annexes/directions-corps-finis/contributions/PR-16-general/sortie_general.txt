@@ -1,0 +1,3 @@
+p=5 n<=4 |A|<=4 : {'G1 configs': 91200, 'RET': 143100}
+p=7 n<=2 |A|<=3 : {'G1 configs': 354564, 'RET': 1885716}
+(aucune ligne « VIOLATION » : 0 violation de G1, G2, ni de |A| <= l'+1 ; python3 general.py, 58 s, 17/12/2026)

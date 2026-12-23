@@ -1,0 +1,11 @@
+p=3 n=3: ensembles avec direction ordinaire=24, violations |D|<n : 0 
+p=5 n=3: ensembles avec direction ordinaire=240, violations |D|<n : 0 
+p=5 n=4: ensembles avec direction ordinaire=2000, violations |D|<n : 0 
+p=5 n=5: ensembles avec direction ordinaire=10200, violations |D|<n : 0 
+p=7 n=3: ensembles avec direction ordinaire=1008, violations |D|<n : 0 
+p=7 n=4: ensembles avec direction ordinaire=17136, violations |D|<n : 0 
+p=7 n=5: ensembles avec direction ordinaire=193200, violations |D|<n : 0 
+p=7 n=6: ensembles avec direction ordinaire=1704528, violations |D|<n : 0 
+p=7 n=7: ensembles avec direction ordinaire=10167696, violations |D|<n : 0 
+
+[exited with code 0]

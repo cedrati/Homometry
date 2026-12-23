@@ -1,0 +1,34 @@
+  k=2 : RET=0
+  k=3 : RET=0
+  k=4 : RET=30
+  k=5 : RET=0
+p=3, n=0, 2<=|A|<=5 : RET=30 ; violations C0=0 ; violations C0_U=0 ; tau : 1->12 2->18
+  k=2 : RET=300
+  k=3 : RET=400
+  k=4 : RET=11000
+  k=5 : RET=9600
+  k=6 : RET=6440
+  k=7 : RET=0
+  k=8 : RET=0
+  k=9 : RET=0
+  k=10 : RET=0
+  k=11 : RET=0
+  k=12 : RET=0
+  k=13 : RET=0
+  k=14 : RET=0
+  k=15 : RET=0
+  k=16 : RET=0
+  k=17 : RET=0
+  k=18 : RET=0
+  k=19 : RET=0
+p=5, n=0, 2<=|A|<=19 : RET=27740 ; violations C0=0 ; violations C0_U=0 ; tau : 0->9200 1->10340 2->2600 3->5600
+  k=2 : RET=2940
+  k=3 : RET=3528
+  k=4 : RET=293706
+  k=5 : RET=1945986
+  k=6 : RET=3702930
+p=7, n=0, 2<=|A|<=6 : RET=5949090 ; violations C0=0 ; violations C0_U=0 ; tau : 0->1962450 1->1983324 2->1341522 3->661794
+
+real	0m16.422s
+user	0m16.277s
+sys	0m0.000s

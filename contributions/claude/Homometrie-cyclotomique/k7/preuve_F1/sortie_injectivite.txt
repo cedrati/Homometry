@@ -1,0 +1,6 @@
+solutions formelles (u',c') = (a u + b c, d u + e c) compatibles avec les classes doublées :
+   u' = -u, c' = c - u  -> Δ complet identique : True
+   u' = -u, c' = -c  -> Δ complet identique : True
+   u' = u, c' = c  -> Δ complet identique : True
+   u' = u, c' = -c + u  -> Δ complet identique : True
+nombre de transformations formelles préservant Δ : 4

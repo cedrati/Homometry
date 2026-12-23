@@ -1,0 +1,45 @@
+p=31 k=6 : 12039 fibres ; nombre de classes h(Q(ζ_31)) = 9
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 5795
+    (2, 1, 1, 1, 1) → 5250
+    (2, 2, 2, 2, 2) → 30
+    (3, 1, 1, 1, 1) → 75
+    (4, 1, 1, 1, 1) → 840
+    (4, 2, 2, 2, 2) → 30
+    (6, 1, 1, 1, 1) → 18
+    (16, 5, 5, 5, 5) → 1
+  répartitions non triviales : 8145 candidates, 64 principales (fraction 0.0079) ; 1/h = 0.1111
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=37 k=5 : 5967 fibres ; nombre de classes h(Q(ζ_37)) = 37
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 2745
+    (2, 1, 1, 1, 1) → 2754
+    (4, 1, 1, 1, 1) → 468
+  répartitions non triviales : 4158 candidates, 0 principales (fraction 0.0000) ; 1/h = 0.0270
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=29 k=7 : 26882 fibres ; nombre de classes h(Q(ζ_29)) = 8
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 10082
+    (2, 2, 1, 1, 1) → 13006
+    (2, 2, 2, 2, 2) → 14
+    (3, 3, 1, 1, 1) → 28
+    (4, 4, 1, 1, 1) → 3304
+    (4, 4, 2, 2, 2) → 112
+    (6, 6, 1, 1, 1) → 14
+    (8, 8, 1, 1, 1) → 238
+    (8, 8, 2, 2, 2) → 84
+  répartitions non triviales : 25648 candidates, 25648 principales (fraction 1.0000) ; 1/h = 0.1250
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=37 k=6 : 31746 fibres ; nombre de classes h(Q(ζ_37)) = 37
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 13038
+    (2, 1, 1, 1, 1) → 14814
+    (2, 2, 2, 2, 2) → 42
+    (3, 1, 1, 1, 1) → 72
+    (4, 1, 1, 1, 1) → 3636
+    (4, 2, 2, 2, 2) → 18
+    (6, 1, 1, 1, 1) → 54
+    (8, 1, 1, 1, 1) → 54
+    (8, 2, 2, 2, 2) → 18
+  répartitions non triviales : 26736 candidates, 78 principales (fraction 0.0029) ; 1/h = 0.0270
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0

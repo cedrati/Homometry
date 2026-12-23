@@ -1,0 +1,12 @@
+Domaine : H={0,h2,...,h7}, 0<h2<...<h7<=200, tous pairs.
+Score : R(H)=prod_{p=3,5,7}(p-nu_p(H))/p * prod_{11<=p<=97 premier}(p-nu_p(H))/(p-7).
+Arithmetique : comparaisons exactes par vecteurs d'exposants premiers et boost::multiprecision::cpp_int.
+Resultat de l'exploration exacte :
+- score maximal : 221/600
+- maximisateurs : {0,2,30,72,132,140,182} et {0,42,50,110,152,180,182}
+- noeuds recursifs : 984992
+- feuilles terminales non eliminees : 2
+- branches eliminees pour inadmissibilite : 5865023
+- branches eliminees par borne stricte : 11145184
+- meilleurs candidats strictement superieurs rencontres : 0
+Le programme explore toutes les extensions possibles en ordre croissant. Les branches inadmissibles sont impossibles a completer en configuration admissible. Le score partiel est une borne superieure exacte du score de toute extension. Les comparaisons sont entierement exactes, sans flottants.

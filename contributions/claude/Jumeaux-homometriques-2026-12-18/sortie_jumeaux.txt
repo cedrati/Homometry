@@ -1,0 +1,11 @@
+nuages : 300 points dans R^64 ; contrôle Δ : distributions des distances X/Y identiques à 1.4e-14 près
+métrique non appariée                          nul (X~X iso)    JUMEAUX X/Y    positif X/Z  verdict
+O2 distances (W1)                                  4.834e-15      8.849e-16      3.215e-02  aveugle
+O2 covariance (écart spectral)                     8.527e-14      1.137e-13      7.787e-01  aveugle
+noyau RBF (écart spectral)                         8.527e-14      1.959e-04      9.336e-02  aveugle
+matrice des distances (écart spectral)             9.095e-12      4.864e-01      8.867e+00  DÉTECTE
+H0 persistance / arbre couvrant (W1)               1.279e-15      2.007e-01      1.184e-04  DÉTECTE
+distances aux 10-PPV (W1)                          1.460e-15      2.138e-03      1.429e-01  aveugle
+degrés entrants du graphe 10-PPV (W1)              0.000e+00      1.933e-01      1.733e-01  DÉTECTE
+O3 triangles : cos du plus grand angle (W1)        6.105e-04      5.298e-04      5.101e-04  aveugle
+Gromov-Wasserstein (approx., ×1e3)                 1.394e-13      1.875e-01      2.462e-01  DÉTECTE

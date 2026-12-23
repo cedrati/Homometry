@@ -1,0 +1,9 @@
+
+p=37 k=6 : paires d'orbites distinctes dans une même fibre = 78 ; max #σ admissibles = 16
+    ('relevable', 'hist=oui', 'K=S') 78
+
+p=41 k=6 : paires d'orbites distinctes dans une même fibre = 100 ; max #σ admissibles = 16
+    ('relevable', 'hist=oui', 'K=S') 100
+
+p=43 k=6 : paires d'orbites distinctes dans une même fibre = 112 ; max #σ admissibles = 16
+    ('relevable', 'hist=oui', 'K=S') 112

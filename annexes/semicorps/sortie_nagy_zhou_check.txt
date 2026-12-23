@@ -1,0 +1,13 @@
+p=q=7 n=5 s=1 w=3 (racines de w²−w+1 : [3, 5]) ; polynôme f=[2, 0, 6, 6, 0, 1]
+  non-singularité : 16806 éléments y ≠ 0 testés, L_y singulier pour 0
+  symétrie cyclique du tenseur de trace : 200/200 triplets aléatoires
+p=q=7 n=5 s=2 w=3 (racines de w²−w+1 : [3, 5]) ; polynôme f=[2, 0, 6, 6, 0, 1]
+  non-singularité : 16806 éléments y ≠ 0 testés, L_y singulier pour 0
+  symétrie cyclique du tenseur de trace : 200/200 triplets aléatoires
+p=q=13 n=5 s=1 w=4 (racines de w²−w+1 : [4, 10]) ; polynôme f=[8, 0, 6, 6, 7, 1]
+  non-singularité : 371292 éléments y ≠ 0 testés, L_y singulier pour 0
+  symétrie cyclique du tenseur de trace : 200/200 triplets aléatoires
+# MUTATION (w = 2, non racine) :
+p=q=7 n=5 s=1 w=2 (racines de w²−w+1 : [3, 5]) ; polynôme f=[2, 0, 6, 6, 0, 1]
+  non-singularité : 16806 éléments y ≠ 0 testés, L_y singulier pour 2700
+  symétrie cyclique du tenseur de trace : 200/200 triplets aléatoires

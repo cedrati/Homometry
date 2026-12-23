@@ -1,0 +1,5 @@
+p=17 k=6 : (rang_Q, rang_p, facteurs invariants non nuls) -> nb de fibres : {(10, 9, (1, 17)): 15, (9, 9, (1,)): 1}
+p=19 k=6 : (rang_Q, rang_p, facteurs invariants non nuls) -> nb de fibres : {(10, 9, (1, 19)): 16, (9, 9, (1,)): 5}
+p=23 k=6 : (rang_Q, rang_p, facteurs invariants non nuls) -> nb de fibres : {(10, 9, (1, 23)): 18, (9, 9, (1,)): 13, (8, 8, (1,)): 2}
+p=29 k=6 : (rang_Q, rang_p, facteurs invariants non nuls) -> nb de fibres : {(8, 8, (1,)): 10, (9, 9, (1,)): 32}
+p=31 k=6 : (rang_Q, rang_p, facteurs invariants non nuls) -> nb de fibres : {(10, 9, (1, 31)): 15, (8, 8, (1,)): 13, (9, 9, (1,)): 33}

@@ -9,6 +9,6 @@ Modules liés au « Lemme N » de la [consolidation](../consolidation/README.md)
 | `SignatureBridge` | Lien avec les signatures des classes de longueurs |
 | `LaurentFoundation` | Opérations sur les exposants ; première étape seulement |
 
-`claims.json` donne l'énoncé exact et la portée de huit résultats des trois premiers modules. Leur compilation, leur type et leurs axiomes ont été contrôlés le 21 décembre 2026 dans l'ancien dépôt de travail. **Le Lemme N complet n'est pas formalisé.**
+`claims.json` donne l'énoncé exact et la portée de huit résultats des trois premiers modules. La bibliothèque entière a été compilée le 21 décembre 2026 dans l'ancien dépôt de travail, et le type et les axiomes de ces huit résultats y ont été contrôlés. **Le Lemme N complet n'est pas formalisé.**
 
 Compilation : `lake exe cache get`, puis `lake build`, à la racine (Lean 4.37.0). Ces modules n'ont pas été recompilés depuis leur copie ici.

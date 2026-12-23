@@ -1,0 +1,1 @@
+paires de Z (diam <= 64) : 315 ; famille F1 : 295 ; dilatées des 5 formes rigides : 20 ; autres : 0

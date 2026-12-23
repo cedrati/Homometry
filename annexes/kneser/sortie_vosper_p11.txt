@@ -1,0 +1,1 @@
+p=11 n≤4 |A|≤4 : {'ret': 52135, 'cd_viol': 0, 'eq': 29, 'eq_vosper_dom': 2, 'eq_ap': 2, 'eq_nonap': 0}

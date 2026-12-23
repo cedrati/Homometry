@@ -1,0 +1,9 @@
+p=41 k=5 : 9234 fibres ; nombre de classes h(Q(ζ_41)) = 121
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 3394
+    (2, 1, 1, 1, 1) → 4300
+    (4, 1, 1, 1, 1) → 1360
+    (6, 1, 1, 1, 1) → 40
+    (8, 1, 1, 1, 1) → 140
+  répartitions non triviales : 9560 candidates, 0 principales (fraction 0.0000) ; 1/h = 0.0083
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0

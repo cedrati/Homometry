@@ -1,0 +1,4 @@
+q=25, n=5, s=1 : identité γ(x⋆_w y) = γ(x)⋆_(w⁻¹)γ(y) vraie 300/300 ; MUTATION (w au lieu de w⁻¹) vraie 0/300
+  non-singularité par échantillonnage : 300 y aléatoires, L_y singulier pour 0
+q=25, n=5, s=2 : identité γ(x⋆_w y) = γ(x)⋆_(w⁻¹)γ(y) vraie 300/300 ; MUTATION (w au lieu de w⁻¹) vraie 0/300
+  non-singularité par échantillonnage : 300 y aléatoires, L_y singulier pour 0

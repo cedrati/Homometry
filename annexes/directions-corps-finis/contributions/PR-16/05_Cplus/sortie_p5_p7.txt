@@ -1,0 +1,28 @@
+p=7 n=1 |A|=4 :
+   VIOLATION C+ (|T'|<=p-2) RET : 24
+   supports MIN : 24696
+   supports RET : 9832
+   tau>=2 RET : 96
+   exemple : RET V=0 A=(1,0)(1,1)(2,0)(2,2) X=(4,0) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(2,0)(2,2) X=(4,4) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(4,0)(4,4) X=(2,0) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(4,0)(4,4) X=(2,2) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,2)(2,0)(2,4) X=(4,0) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,2)(2,0)(2,4) X=(4,1) |T'|=4 r(X,A)=1
+p=7 n=2 |A|=4 :
+   supports MIN : 22280
+   supports RET : 4820
+   tau>=2 MIN : 1152
+   tau>=2 RET : 348
+p=7 n=3 |A|=4 :
+   supports MIN : 18840
+   supports RET : 3648
+   tau>=2 MIN : 6144
+   tau>=2 RET : 1872
+p=5 n=2 |A|=4 :
+   egalite avec T'=F_p ou |T'|=p-1 MIN : 68
+   egalite avec T'=F_p ou |T'|=p-1 RET : 28
+   supports MIN : 140
+   supports RET : 52
+   tau>=2 MIN : 68
+   tau>=2 RET : 28

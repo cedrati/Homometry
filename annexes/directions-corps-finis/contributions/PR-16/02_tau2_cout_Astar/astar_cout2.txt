@@ -1,0 +1,48 @@
+p=17 s=2 classes=336 (avec libre 0) | controle formule/evaluate : 0 ecarts sur 336 representants
+  directions : cout moyen avec libre 0.0 / sans 52.1 ; meilleur cout de classe moyen avec 0.0 / sans 68.8
+  cout max 286 : 2 directions dont 0 avec libre ; top3 : 286(2 dir, 0 libres) 231(2 dir, 0 libres) 225(2 dir, 0 libres)
+p=17 s=3 classes=8960 (avec libre 136) | controle formule/evaluate : 0 ecarts sur 8960 representants
+  directions : cout moyen avec libre 46.9 / sans 25.6 ; meilleur cout de classe moyen avec 60.5 / sans 32.2
+  cout max 286 : 2 directions dont 0 avec libre ; top3 : 286(2 dir, 0 libres) 243(4 dir, 0 libres) 231(2 dir, 0 libres)
+p=17 s=4 classes=143360 (avec libre 11900) | controle formule/evaluate : 0 ecarts sur 143360 representants
+  directions : cout moyen avec libre 24.6 / sans 14.7 ; meilleur cout de classe moyen avec 30.9 / sans 17.9
+  cout max 364 : 2 directions dont 0 avec libre ; top3 : 364(2 dir, 0 libres) 298(6 dir, 0 libres) 286(18 dir, 12 libres)
+p=17 s=5 classes=1376256 (avec libre 274523) | controle formule/evaluate : 0 ecarts sur 1376256 representants
+  directions : cout moyen avec libre 16.0 / sans 9.8 ; meilleur cout de classe moyen avec 19.6 / sans 11.6
+  cout max 680 : 32 directions dont 32 avec libre ; top3 : 680(32 dir, 32 libres) 364(8 dir, 6 libres) 298(6 dir, 6 libres)
+p=19 s=2 classes=378 (avec libre 0) | controle formule/evaluate : 0 ecarts sur 378 representants
+  directions : cout moyen avec libre 0.0 / sans 66.9 ; meilleur cout de classe moyen avec 0.0 / sans 88.4
+  cout max 298 : 2 directions dont 0 avec libre ; top3 : 298(2 dir, 0 libres) 223(2 dir, 0 libres) 220(2 dir, 0 libres)
+p=19 s=3 classes=11340 (avec libre 76) | controle formule/evaluate : 0 ecarts sur 11340 representants
+  directions : cout moyen avec libre 91.7 / sans 35.5 ; meilleur cout de classe moyen avec 125.9 / sans 45.3
+  cout max 364 : 2 directions dont 0 avec libre ; top3 : 364(2 dir, 0 libres) 298(2 dir, 0 libres) 286(2 dir, 0 libres)
+p=19 s=4 classes=204120 (avec libre 8403) | controle formule/evaluate : 0 ecarts sur 204120 representants
+  directions : cout moyen avec libre 45.8 / sans 21.8 ; meilleur cout de classe moyen avec 59.9 / sans 27.0
+  cout max 377 : 4 directions dont 0 avec libre ; top3 : 377(4 dir, 0 libres) 364(2 dir, 2 libres) 311(2 dir, 0 libres)
+p=19 s=5 classes=2204496 (avec libre 215072) | controle formule/evaluate : 0 ecarts sur 2204496 representants
+  directions : cout moyen avec libre 29.3 / sans 15.5 ; meilleur cout de classe moyen avec 36.9 / sans 18.7
+  cout max 969 : 18 directions dont 18 avec libre ; top3 : 969(18 dir, 18 libres) 311(12 dir, 6 libres) 298(24 dir, 16 libres)
+p=23 s=2 classes=462 (avec libre 0) | controle formule/evaluate : 0 ecarts sur 462 representants
+  directions : cout moyen avec libre 0.0 / sans 144.7 ; meilleur cout de classe moyen avec 0.0 / sans 198.4
+  cout max 696 : 2 directions dont 0 avec libre ; top3 : 696(2 dir, 0 libres) 500(2 dir, 0 libres) 494(2 dir, 0 libres)
+p=23 s=3 classes=16940 (avec libre 71) | controle formule/evaluate : 0 ecarts sur 16940 representants
+  directions : cout moyen avec libre 201.3 / sans 81.8 ; meilleur cout de classe moyen avec 281.7 / sans 107.5
+  cout max 575 : 4 directions dont 0 avec libre ; top3 : 575(4 dir, 0 libres) 538(4 dir, 2 libres) 500(2 dir, 0 libres)
+p=23 s=4 classes=372680 (avec libre 6659) | controle formule/evaluate : 0 ecarts sur 372680 representants
+  directions : cout moyen avec libre 111.4 / sans 54.1 ; meilleur cout de classe moyen avec 149.8 / sans 68.9
+  cout max 969 : 2 directions dont 0 avec libre ; top3 : 969(2 dir, 0 libres) 713(2 dir, 2 libres) 696(4 dir, 2 libres)
+p=23 s=5 classes=4919376 (avec libre 213145) | controle formule/evaluate : 0 ecarts sur 4919376 representants
+  directions : cout moyen avec libre 73.8 / sans 40.8 ; meilleur cout de classe moyen avec 96.1 / sans 51.1
+  cout max 1771 : 22 directions dont 22 avec libre ; top3 : 1771(22 dir, 22 libres) 969(4 dir, 2 libres) 816(4 dir, 4 libres)
+p=29 s=2 classes=588 (avec libre 0) | controle formule/evaluate : 0 ecarts sur 588 representants
+  directions : cout moyen avec libre 0.0 / sans 299.3 ; meilleur cout de classe moyen avec 0.0 / sans 420.4
+  cout max 1371 : 2 directions dont 0 avec libre ; top3 : 1371(2 dir, 0 libres) 1350(4 dir, 0 libres) 1197(2 dir, 0 libres)
+p=29 s=3 classes=27440 (avec libre 68) | controle formule/evaluate : 0 ecarts sur 27440 representants
+  directions : cout moyen avec libre 366.1 / sans 190.3 ; meilleur cout de classe moyen avec 517.6 / sans 254.6
+  cout max 2024 : 2 directions dont 2 avec libre ; top3 : 2024(2 dir, 2 libres) 1159(2 dir, 0 libres) 1078(2 dir, 2 libres)
+p=29 s=4 classes=768320 (avec libre 10277) | controle formule/evaluate : 0 ecarts sur 768320 representants
+  directions : cout moyen avec libre 246.7 / sans 142.0 ; meilleur cout de classe moyen avec 338.3 / sans 186.0
+  cout max 1371 : 2 directions dont 2 avec libre ; top3 : 1371(2 dir, 2 libres) 1350(4 dir, 4 libres) 1218(2 dir, 2 libres)
+p=29 s=5 classes=12907776 (avec libre 420599) | controle formule/evaluate : 0 ecarts sur 12907776 representants
+  directions : cout moyen avec libre 195.8 / sans 118.8 ; meilleur cout de classe moyen avec 262.6 / sans 153.4
+  cout max 2024 : 2 directions dont 2 avec libre ; top3 : 2024(2 dir, 2 libres) 1793(2 dir, 0 libres) 1603(2 dir, 0 libres)

@@ -1,0 +1,13 @@
+cas 18595
+('egalite', 2, 2, 'Q vide') 88
+('egalite', 2, 3, 'Q vide') 12
+('egalite', 3, 2, 'Q non vide') 4
+('egalite', 3, 2, 'Q vide') 12
+('egalite', 3, 3, 'Q non vide') 18
+('egalite', 3, 3, 'Q vide') 9
+('egalite: etoile+petales epingles+croisements au coeur', False) 22
+('egalite: etoile+petales epingles+croisements au coeur', True) 121
+('n=2, r>=3 egalite : faisceau concurrent sur V', True) 12
+('tau', 0) 18402
+('tau', 1) 193
+exemple ('n2', 3) (7, [0, 1], [(1, 0), (2, 0), (5, 0)], (1, 4))

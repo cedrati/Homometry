@@ -1,0 +1,1 @@
+p=7 n≤5 |A|≤5 : {'ret': 4185, 'cd_viol': 0, 'eq': 80, 'eq_vosper_dom': 14, 'eq_ap': 14, 'eq_nonap': 0}

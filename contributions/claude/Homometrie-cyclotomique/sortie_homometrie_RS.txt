@@ -1,0 +1,4 @@
+p=13 k=6 : fibres à 2 orbites=2 (fibres à >2 orbites=0) ; expliquées par A=U⊕V, B=U⊕(−V) : 0
+p=17 k=6 : fibres à 2 orbites=16 (fibres à >2 orbites=0) ; expliquées par A=U⊕V, B=U⊕(−V) : 0
+p=19 k=6 : fibres à 2 orbites=21 (fibres à >2 orbites=0) ; expliquées par A=U⊕V, B=U⊕(−V) : 0
+p=23 k=6 : fibres à 2 orbites=33 (fibres à >2 orbites=0) ; expliquées par A=U⊕V, B=U⊕(−V) : 0

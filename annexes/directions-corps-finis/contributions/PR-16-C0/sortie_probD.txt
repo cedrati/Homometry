@@ -1,0 +1,6 @@
+p=5 tau=2 : ensembles normalisés=969, configurations (S, appariement privé)=720, violations=0 ; histogramme du nombre de directions hors {q_i} : 1->60 2->300 3->360
+p=7 tau=2 : ensembles normalisés=10660, configurations (S, appariement privé)=11550, violations=0 ; histogramme du nombre de directions hors {q_i} : 1->210 2->2436 3->6888 4->2016
+p=5 tau=3 : ensembles normalisés=11628, configurations (S, appariement privé)=120, violations=0 ; histogramme du nombre de directions hors {q_i} : 2->120
+p=7 tau=3 : ensembles normalisés=749398, configurations (S, appariement privé)=43428, violations=0 ; histogramme du nombre de directions hors {q_i} : 2->504 3->1680 4->41244
+p=7 tau=4 : ensembles normalisés=22481940, configurations (S, appariement privé)=168, violations=0 ; histogramme du nombre de directions hors {q_i} : 3->168
+p=11 tau=3 : ensembles normalisés=116828271, configurations (S, appariement privé)=70688970, violations=0 ; histogramme du nombre de directions hors {q_i} : 2->2640 3->107580 4->1214730 5->8006460 6->24891240 7->26363040 8->10103280

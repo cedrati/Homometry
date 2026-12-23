@@ -1,0 +1,27 @@
+r=3 : cubes primitifs définis positifs testés = 181812 ; loi Q1·Q2·Q3 = 1 : vérifiée 181812, échecs 0 ; discriminants inégaux : 0
+  D : paires de classes (Q1,Q2) atteintes / h(D)² attendu
+   D=   -3 h=1 : 1 / 1
+   D=   -4 h=1 : 1 / 1
+   D=   -7 h=1 : 1 / 1
+   D=   -8 h=1 : 1 / 1
+   D=  -11 h=1 : 1 / 1
+   D=  -12 h=1 : 1 / 1
+   D=  -15 h=2 : 4 / 4
+   D=  -16 h=1 : 1 / 1
+   D=  -19 h=1 : 1 / 1
+   D=  -20 h=2 : 4 / 4
+   D=  -23 h=3 : 9 / 9
+   D=  -24 h=2 : 4 / 4
+   D=  -27 h=1 : 1 / 1
+   D=  -28 h=1 : 1 / 1
+   D=  -31 h=3 : 9 / 9
+   D=  -32 h=2 : 4 / 4
+   D=  -35 h=2 : 4 / 4
+   D=  -36 h=2 : 3 / 4
+   D=  -39 h=4 : 16 / 16
+   D=  -40 h=2 : 3 / 4
+   D=  -44 h=3 : 8 / 9
+   D=  -47 h=5 : 24 / 25
+   D=  -48 h=2 : 3 / 4
+   D=  -51 h=2 : 3 / 4
+   D=  -52 h=2 : 3 / 4

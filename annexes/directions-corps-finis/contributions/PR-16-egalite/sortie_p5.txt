@@ -1,0 +1,109 @@
+p=5 n=0..5 |A|=1..5
+  EGALITE n=0 |A|=2 [Q!=0] tau=1 RET-seul T<F_p : 30
+  EGALITE n=0 |A|=4 [Q!=0] tau=1 RET-seul T<F_p : 80
+  EGALITE n=0 |A|=4 [Q!=0] tau=2 RET-seul T<F_p : 40
+  EGALITE n=1 |A|=1 [|A|=1] tau=0 MINglob T<F_p : 3
+  EGALITE n=1 |A|=3 [Q=0,PU] tau=0 RET-seul T<F_p : 6
+  EGALITE n=1 |A|=5 [Q!=0] tau=2 INC-nonMINglob T=F_p : 40
+  EGALITE n=1 |A|=5 [Q!=0] tau=2 RET-seul T=F_p : 110
+  EGALITE n=1 |A|=5 [Q=0,PU] tau=0 RET-seul T=F_p : 15
+  EGALITE n=2 |A|=2 [Q=0,PU] tau=0 MINglob T<F_p : 6
+  EGALITE n=2 |A|=4 [Q!=0] tau=1 INC-nonMINglob T=F_p : 48
+  EGALITE n=2 |A|=4 [Q!=0] tau=1 RET-seul T=F_p : 16
+  EGALITE n=2 |A|=4 [Q!=0] tau=2 INC-nonMINglob T=F_p : 68
+  EGALITE n=2 |A|=4 [Q!=0] tau=2 RET-seul T=F_p : 28
+  EGALITE n=2 |A|=4 [Q=0,PU] tau=0 INC-nonMINglob T=F_p : 24
+  EGALITE n=2 |A|=4 [Q=0,PU] tau=0 RET-seul T=F_p : 8
+  EGALITE n=3 |A|=1 [|A|=1] tau=0 MINglob T<F_p : 3
+  EGALITE n=3 |A|=3 [Q=0,PU] tau=0 INC-nonMINglob T=F_p : 126
+  EGALITE n=3 |A|=3 [Q=0,PU] tau=0 RET-seul T=F_p : 27
+  EGALITE n=4 |A|=2 [Q!=0] tau=1 MINglob T=F_p : 162
+  EGALITE n=4 |A|=2 [Q=0,PU] tau=0 MINglob T=F_p : 864
+  EGALITE n=5 |A|=1 [|A|=1] tau=0 MINglob T=F_p : 19
+  supports INC (tous, egalite ou non) : 3449
+  supports RET-seul (tous, egalite ou non) : 5504
+  echecs structure branche B (S1-S5, |U|=n-1) : 0 ; echecs |T| = |D(P)|-[vert] : 0
+  -- EGALITE n=0 |A|=2 [Q!=0] tau=1 RET-seul T<F_p
+     V={} A=(1,0)(2,0) X=(3,0) |T|=1 |U|=0 |Q|=1 |D(P)|=1 rg_glob=0
+     V={} A=(1,0)(2,0) X=(4,0) |T|=1 |U|=0 |Q|=1 |D(P)|=1 rg_glob=0
+     V={} A=(1,0)(2,1) X=(3,2) |T|=1 |U|=0 |Q|=1 |D(P)|=1 rg_glob=0
+  -- EGALITE n=0 |A|=4 [Q!=0] tau=1 RET-seul T<F_p
+     V={} A=(1,0)(1,1)(1,2)(3,0) X=(4,2) |T|=3 |U|=0 |Q|=3 |D(P)|=4 vert rg_glob=0
+     V={} A=(1,0)(1,1)(1,2)(3,1) X=(4,1) |T|=3 |U|=0 |Q|=3 |D(P)|=4 vert rg_glob=0
+     V={} A=(1,0)(1,1)(1,2)(3,2) X=(4,0) |T|=3 |U|=0 |Q|=3 |D(P)|=4 vert rg_glob=0
+  -- EGALITE n=0 |A|=4 [Q!=0] tau=2 RET-seul T<F_p
+     V={} A=(1,0)(1,1)(2,0)(2,1) X=(4,3) |T|=3 |U|=1 |Q|=2 |D(P)|=4 vert rg_glob=0
+     V={} A=(1,0)(1,1)(2,0)(2,4) X=(4,0) |T|=3 |U|=1 |Q|=2 |D(P)|=4 vert rg_glob=0
+     V={} A=(1,0)(1,1)(2,1)(2,2) X=(4,1) |T|=3 |U|=1 |Q|=2 |D(P)|=4 vert rg_glob=0
+  -- EGALITE n=1 |A|=1 [|A|=1] tau=0 MINglob T<F_p
+     V={0 } A=(1,0) X=(2,0) |T|=1 |U|=0 |Q|=0 |D(P)|=1 rg_glob>=1
+     V={0 } A=(1,0) X=(3,0) |T|=1 |U|=0 |Q|=0 |D(P)|=1 rg_glob>=1
+     V={0 } A=(1,0) X=(4,0) |T|=1 |U|=0 |Q|=0 |D(P)|=1 rg_glob>=1
+  -- EGALITE n=1 |A|=3 [Q=0,PU] tau=0 RET-seul T<F_p
+     V={0 } A=(1,0)(1,1)(1,2) X=(2,2) |T|=3 |U|=0 |Q|=0 |D(P)|=4 vert rg_glob=0
+     V={0 } A=(1,0)(1,1)(1,3) X=(2,1) |T|=3 |U|=0 |Q|=0 |D(P)|=4 vert rg_glob=0
+     V={0 } A=(1,0)(1,1)(1,4) X=(2,0) |T|=3 |U|=0 |Q|=0 |D(P)|=4 vert rg_glob=0
+  -- EGALITE n=1 |A|=5 [Q!=0] tau=2 INC-nonMINglob T=F_p
+     V={0 } A=(1,0)(1,1)(1,2)(3,0)(3,1) X=(1,3) |T|=5 |U|=2 |Q|=2 |D(P)|=6 vert rg_glob=1
+     V={0 } A=(1,0)(1,1)(1,2)(3,0)(3,1) X=(1,4) |T|=5 |U|=2 |Q|=2 |D(P)|=6 vert rg_glob=1
+     V={0 } A=(1,0)(1,1)(1,2)(3,0)(3,1) X=(4,1) |T|=5 |U|=2 |Q|=2 |D(P)|=6 vert rg_glob=1
+  -- EGALITE n=1 |A|=5 [Q!=0] tau=2 RET-seul T=F_p
+     V={0 } A=(1,0)(1,1)(1,2)(3,0)(3,1) X=(2,0) |T|=5 |U|=2 |Q|=2 |D(P)|=6 vert rg_glob=0
+     V={0 } A=(1,0)(1,1)(1,2)(3,0)(3,1) X=(2,1) |T|=5 |U|=2 |Q|=2 |D(P)|=6 vert rg_glob=0
+     V={0 } A=(1,0)(1,1)(1,2)(3,0)(3,1) X=(2,2) |T|=5 |U|=2 |Q|=2 |D(P)|=6 vert rg_glob=0
+  -- EGALITE n=1 |A|=5 [Q=0,PU] tau=0 RET-seul T=F_p
+     V={0 } A=(1,0)(1,1)(1,2)(1,3)(1,4) X=(2,0) |T|=5 |U|=0 |Q|=0 |D(P)|=6 vert rg_glob=0
+     V={0 } A=(1,0)(1,1)(1,2)(1,3)(1,4) X=(2,1) |T|=5 |U|=0 |Q|=0 |D(P)|=6 vert rg_glob=0
+     V={0 } A=(1,0)(1,1)(1,2)(1,3)(1,4) X=(2,2) |T|=5 |U|=0 |Q|=0 |D(P)|=6 vert rg_glob=0
+  -- EGALITE n=2 |A|=2 [Q=0,PU] tau=0 MINglob T<F_p
+     V={0 1 } A=(1,0)(1,1) X=(3,3) |T|=3 |U|=1 |Q|=0 |D(P)|=4 vert rg_glob>=2
+     V={0 1 } A=(1,0)(1,4) X=(3,0) |T|=3 |U|=1 |Q|=0 |D(P)|=4 vert rg_glob>=2
+     V={0 1 } A=(1,0)(2,0) X=(2,4) |T|=3 |U|=1 |Q|=0 |D(P)|=4 vert rg_glob>=2
+  -- EGALITE n=2 |A|=4 [Q!=0] tau=1 INC-nonMINglob T=F_p
+     V={0 1 } A=(1,0)(1,1)(1,2)(4,0) X=(1,3) |T|=5 |U|=2 |Q|=1 |D(P)|=6 vert rg_glob=2
+     V={0 1 } A=(1,0)(1,1)(1,2)(4,0) X=(1,4) |T|=5 |U|=2 |Q|=1 |D(P)|=6 vert rg_glob=2
+     V={0 1 } A=(1,0)(1,1)(1,2)(4,0) X=(2,0) |T|=5 |U|=2 |Q|=1 |D(P)|=6 vert rg_glob=2
+  -- EGALITE n=2 |A|=4 [Q!=0] tau=1 RET-seul T=F_p
+     V={0 1 } A=(1,0)(1,1)(1,2)(4,0) X=(2,4) |T|=5 |U|=2 |Q|=1 |D(P)|=6 vert rg_glob=0
+     V={0 1 } A=(1,0)(1,1)(1,2)(4,0) X=(3,1) |T|=5 |U|=2 |Q|=1 |D(P)|=6 vert rg_glob=0
+     V={0 1 } A=(1,0)(1,1)(1,2)(4,0) X=(3,2) |T|=5 |U|=2 |Q|=1 |D(P)|=6 vert rg_glob=0
+  -- EGALITE n=2 |A|=4 [Q!=0] tau=2 INC-nonMINglob T=F_p
+     V={0 1 } A=(1,0)(1,1)(4,0)(4,1) X=(1,2) |T|=5 |U|=3 |Q|=2 |D(P)|=6 vert rg_glob=2
+     V={0 1 } A=(1,0)(1,1)(4,0)(4,1) X=(1,3) |T|=5 |U|=3 |Q|=2 |D(P)|=6 vert rg_glob=2
+     V={0 1 } A=(1,0)(1,1)(4,0)(4,1) X=(1,4) |T|=5 |U|=3 |Q|=2 |D(P)|=6 vert rg_glob=2
+  -- EGALITE n=2 |A|=4 [Q!=0] tau=2 RET-seul T=F_p
+     V={0 1 } A=(1,0)(1,1)(4,0)(4,1) X=(2,3) |T|=5 |U|=3 |Q|=2 |D(P)|=6 vert rg_glob=0
+     V={0 1 } A=(1,0)(1,1)(4,0)(4,1) X=(3,3) |T|=5 |U|=3 |Q|=2 |D(P)|=6 vert rg_glob=0
+     V={0 1 } A=(1,0)(1,4)(4,1)(4,2) X=(2,1) |T|=5 |U|=3 |Q|=2 |D(P)|=6 vert rg_glob=0
+  -- EGALITE n=2 |A|=4 [Q=0,PU] tau=0 INC-nonMINglob T=F_p
+     V={0 1 } A=(1,0)(2,0)(3,0)(4,0) X=(1,1) |T|=5 |U|=1 |Q|=0 |D(P)|=6 vert rg_glob=2
+     V={0 1 } A=(1,0)(2,0)(3,0)(4,0) X=(1,2) |T|=5 |U|=1 |Q|=0 |D(P)|=6 vert rg_glob=2
+     V={0 1 } A=(1,0)(2,0)(3,0)(4,0) X=(1,3) |T|=5 |U|=1 |Q|=0 |D(P)|=6 vert rg_glob=2
+  -- EGALITE n=2 |A|=4 [Q=0,PU] tau=0 RET-seul T=F_p
+     V={0 1 } A=(1,0)(2,0)(3,0)(4,0) X=(1,4) |T|=5 |U|=1 |Q|=0 |D(P)|=6 vert rg_glob=0
+     V={0 1 } A=(1,0)(2,0)(3,0)(4,0) X=(2,4) |T|=5 |U|=1 |Q|=0 |D(P)|=6 vert rg_glob=0
+     V={0 1 } A=(1,0)(2,0)(3,0)(4,0) X=(3,4) |T|=5 |U|=1 |Q|=0 |D(P)|=6 vert rg_glob=0
+  -- EGALITE n=3 |A|=1 [|A|=1] tau=0 MINglob T<F_p
+     V={0 1 2 } A=(1,0) X=(4,2) |T|=3 |U|=0 |Q|=0 |D(P)|=4 vert rg_glob>=1
+     V={0 1 3 } A=(1,0) X=(4,1) |T|=3 |U|=0 |Q|=0 |D(P)|=4 vert rg_glob>=1
+     V={0 1 4 } A=(1,0) X=(4,0) |T|=3 |U|=0 |Q|=0 |D(P)|=4 vert rg_glob>=1
+  -- EGALITE n=3 |A|=3 [Q=0,PU] tau=0 INC-nonMINglob T=F_p
+     V={0 1 2 } A=(1,0)(1,1)(2,0) X=(1,2) |T|=5 |U|=2 |Q|=0 |D(P)|=6 vert rg_glob=1
+     V={0 1 2 } A=(1,0)(1,1)(2,0) X=(1,3) |T|=5 |U|=2 |Q|=0 |D(P)|=6 vert rg_glob=1
+     V={0 1 2 } A=(1,0)(1,1)(2,0) X=(1,4) |T|=5 |U|=2 |Q|=0 |D(P)|=6 vert rg_glob=1
+  -- EGALITE n=3 |A|=3 [Q=0,PU] tau=0 RET-seul T=F_p
+     V={0 1 2 } A=(1,0)(1,1)(2,0) X=(3,2) |T|=5 |U|=2 |Q|=0 |D(P)|=6 vert rg_glob=0
+     V={0 1 2 } A=(1,0)(1,1)(2,0) X=(4,1) |T|=5 |U|=2 |Q|=0 |D(P)|=6 vert rg_glob=0
+     V={0 1 2 } A=(1,0)(1,1)(2,0) X=(4,2) |T|=5 |U|=2 |Q|=0 |D(P)|=6 vert rg_glob=0
+  -- EGALITE n=4 |A|=2 [Q!=0] tau=1 MINglob T=F_p
+     V={0 1 2 3 } A=(1,0)(2,1) X=(1,1) |T|=5 |U|=4 |Q|=1 |D(P)|=6 vert rg_glob>=2
+     V={0 1 2 3 } A=(1,0)(2,1) X=(1,2) |T|=5 |U|=4 |Q|=1 |D(P)|=6 vert rg_glob>=2
+     V={0 1 2 3 } A=(1,0)(2,1) X=(1,3) |T|=5 |U|=4 |Q|=1 |D(P)|=6 vert rg_glob>=2
+  -- EGALITE n=4 |A|=2 [Q=0,PU] tau=0 MINglob T=F_p
+     V={0 1 2 3 } A=(1,0)(1,1) X=(1,2) |T|=5 |U|=3 |Q|=0 |D(P)|=6 vert rg_glob>=2
+     V={0 1 2 3 } A=(1,0)(1,1) X=(1,3) |T|=5 |U|=3 |Q|=0 |D(P)|=6 vert rg_glob>=2
+     V={0 1 2 3 } A=(1,0)(1,1) X=(1,4) |T|=5 |U|=3 |Q|=0 |D(P)|=6 vert rg_glob>=2
+  -- EGALITE n=5 |A|=1 [|A|=1] tau=0 MINglob T=F_p
+     V={0 1 2 3 4 } A=(1,0) X=(1,1) |T|=5 |U|=0 |Q|=0 |D(P)|=6 vert rg_glob>=1
+     V={0 1 2 3 4 } A=(1,0) X=(1,2) |T|=5 |U|=0 |Q|=0 |D(P)|=6 vert rg_glob>=1
+     V={0 1 2 3 4 } A=(1,0) X=(1,3) |T|=5 |U|=0 |Q|=0 |D(P)|=6 vert rg_glob>=1

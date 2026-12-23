@@ -1,0 +1,3 @@
+nul (X vs X isométrique)     triangles non communs :        0 / 4455100 ; W1 exact (cos plus grand angle) = 2.639e-16
+JUMEAUX (X vs Y)             triangles non communs :  1977800 / 4455100 ; W1 exact (cos plus grand angle) = 1.350e-04
+positif (X vs Z)             triangles non communs :  2740000 / 4455100 ; W1 exact (cos plus grand angle) = 4.041e-04

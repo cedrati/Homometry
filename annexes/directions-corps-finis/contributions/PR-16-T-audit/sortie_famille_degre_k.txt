@@ -1,0 +1,8 @@
+k=1 p=7 n=5: ensembles avec un y ordinaire=19817 ; min |D|=4 ; borne p−k(p−n+1)=4 ; violations=0
+k=2 p=7 n=6: ensembles avec un y ordinaire=18856 ; min |D|=3 ; borne p−k(p−n+1)=3 ; violations=0
+k=2 p=11 n=9: ensembles avec un y ordinaire=14115 ; min |D|=9 ; borne p−k(p−n+1)=5 ; violations=0
+k=3 p=11 n=10: ensembles avec un y ordinaire=6394 ; min |D|=9 ; borne p−k(p−n+1)=5 ; violations=0
+k=3 p=13 n=12: ensembles avec un y ordinaire=2167 ; min |D|=12 ; borne p−k(p−n+1)=7 ; violations=0
+k=3 p=13 n=11: ensembles avec un y ordinaire=6812 ; min |D|=11 ; borne p−k(p−n+1)=4 ; violations=0
+k=3 p=17 n=15: ensembles avec un y ordinaire=714 ; min |D|=16 ; borne p−k(p−n+1)=8 ; violations=0
+k=2 p=17 n=12: ensembles avec un y ordinaire=12561 ; min |D|=14 ; borne p−k(p−n+1)=5 ; violations=0

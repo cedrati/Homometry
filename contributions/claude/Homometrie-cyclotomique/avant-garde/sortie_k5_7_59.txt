@@ -1,0 +1,14 @@
+p=7 : orbites = 3 ; collisions de Delta entre orbites distinctes = 0
+p=11 : orbites = 26 ; collisions de Delta entre orbites distinctes = 0
+p=13 : orbites = 57 ; collisions de Delta entre orbites distinctes = 0
+p=17 : orbites = 196 ; collisions de Delta entre orbites distinctes = 0
+p=19 : orbites = 324 ; collisions de Delta entre orbites distinctes = 0
+p=23 : orbites = 759 ; collisions de Delta entre orbites distinctes = 0
+p=29 : orbites = 2093 ; collisions de Delta entre orbites distinctes = 0
+p=31 : orbites = 2793 ; collisions de Delta entre orbites distinctes = 0
+p=37 : orbites = 5967 ; collisions de Delta entre orbites distinctes = 0
+p=41 : orbites = 9234 ; collisions de Delta entre orbites distinctes = 0
+p=43 : orbites = 11298 ; collisions de Delta entre orbites distinctes = 0
+p=47 : orbites = 16445 ; collisions de Delta entre orbites distinctes = 0
+p=53 : orbites = 27235 ; collisions de Delta entre orbites distinctes = 0
+p=59 : orbites = 42630 ; collisions de Delta entre orbites distinctes = 0

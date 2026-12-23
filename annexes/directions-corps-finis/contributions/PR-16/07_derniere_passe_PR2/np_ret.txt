@@ -1,0 +1,3 @@
+p=3 : exceptions à T(S)=H_X(S)=F_p : 0 ; supports RET de cardinal ≥2 : 0 ; supports RET de cardinal 1 : 30
+p=5 : exceptions à T(S)=H_X(S)=F_p : 0 ; supports RET de cardinal ≥2 : 0 ; supports RET de cardinal 1 : 380
+p=7 : exceptions à T(S)=H_X(S)=F_p : 0 ; supports RET de cardinal ≥2 : 0 ; supports RET de cardinal 1 : 1722

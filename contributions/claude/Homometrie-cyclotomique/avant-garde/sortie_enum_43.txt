@@ -1,0 +1,2 @@
+p=43 (p mod 4 = 3, p mod 3 = 1) k=6 : fibres non triviales = 112 ; ombres de Z = 112 ; stab. affine = 0 ; purement cycliques = 0
+  type a : premiers de N(a) (signature -> nb) : {(178021, 7709213): 21, (533459, 665039): 21, (947, 20297, 897067): 21, (586951, 20885101): 21, (410393, 49542967): 21, (79, 431): 7}

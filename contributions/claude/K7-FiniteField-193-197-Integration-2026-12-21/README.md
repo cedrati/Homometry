@@ -1,5 +1,7 @@
 # Balayage fini k=7 sur F_p — intégration des résultats p=193 et p=197
 
+> **Note du 23 décembre 2026.** Les scripts `post_k.py` et `releve_exact.py`, dits absents dans ces documents, se trouvent dans [`Homometrie-cyclotomique/k7/`](../Homometrie-cyclotomique/k7/).
+
 Cette intégration extrait uniquement le volet du balayage en corps finis de la PR #21. Elle ne prétend pas compléter la plage manquante p=191 ou p=199.
 
 ## Résultats archivés

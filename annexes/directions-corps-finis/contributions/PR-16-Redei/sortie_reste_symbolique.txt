@@ -1,0 +1,7 @@
+p=5 n=4 : {'ens': 300, 'A1': 0, 'A2': 0, 'A3': 0, 'B1': 0, 'A4': 0, 'ordinaires': 879}  (A1..A4, B1 = nombre d'échecs)
+p=7 n=4 : {'ens': 300, 'A1': 0, 'A2': 0, 'A3': 0, 'B1': 0, 'A4': 0, 'ordinaires': 1095}  (A1..A4, B1 = nombre d'échecs)
+p=7 n=6 : {'ens': 300, 'A1': 0, 'A2': 0, 'A3': 0, 'B1': 0, 'A4': 0, 'ordinaires': 810}  (A1..A4, B1 = nombre d'échecs)
+p=11 n=6 : {'ens': 200, 'A1': 0, 'A2': 0, 'A3': 0, 'B1': 0, 'A4': 0, 'ordinaires': 1069}  (A1..A4, B1 = nombre d'échecs)
+p=11 n=8 : {'ens': 200, 'A1': 0, 'A2': 0, 'A3': 0, 'B1': 0, 'A4': 0, 'ordinaires': 564}  (A1..A4, B1 = nombre d'échecs)
+p=13 n=8 : {'ens': 150, 'A1': 0, 'A2': 0, 'A3': 0, 'B1': 0, 'A4': 0, 'ordinaires': 637}  (A1..A4, B1 = nombre d'échecs)
+p=13 n=10 : {'ens': 100, 'A1': 0, 'A2': 0, 'A3': 0, 'B1': 0, 'A4': 0, 'ordinaires': 131}  (A1..A4, B1 = nombre d'échecs)

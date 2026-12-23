@@ -1,0 +1,4 @@
+q=8 rand n=7..10 : T [ensembles=8585 violations=0 ; |D|-n : 0->862 1->3997 2->3726] ; T* [couples (U,y)=178643 violations=0]
+q=9 rand n=8..11 : T [ensembles=6483 violations=0 ; |D|-n : 0->381 1->2369 2->3733] ; T* [couples (U,y)=199356 violations=0]
+q=4 exh n=3..7 : T [ensembles=1785 violations=0 ; |D|-n : 0->1605 1->180] ; T* [couples (U,y)=49085 violations=0]
+q=5 exh n=2..7 : T [ensembles=43664 violations=0 ; |D|-n : 0->35664 1->7680 2->320] ; T* [couples (U,y)=1132440 violations=0]

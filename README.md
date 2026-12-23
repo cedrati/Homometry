@@ -28,6 +28,16 @@ flowchart TD
 
 Les statuts sont définis dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Aussi : les ensembles à 7 points
+
+Une [prépublication de travail](contributions/claude/Homometrie-cyclotomique/prepublication/homometrie7.pdf) étudie les ensembles à 7 points sur un cercle à p positions, p premier.
+
+| Énoncé | Statut |
+| --- | --- |
+| Pour p de 17 à 179, des paires qui ne viennent pas des entiers n'existent que pour p = 19, 29, 31, 37, 41, 43 et 47 | `EXPERIMENTAL`, énumération complète |
+| Même liste pour tous les p | `CONJECTURE` |
+| Sur les entiers, 1 035 paires à 7 points jusqu'au diamètre 112 : une famille et cinq cas isolés | `EXPERIMENTAL` ; concorde avec une liste publiée sans preuve par W. D. Smith en 2011 |
+
 ## Contenu
 
 | Dossier | Ce qu'on y trouve |
@@ -36,18 +46,20 @@ Les statuts sont définis dans [CONTRIBUTING.md](CONTRIBUTING.md).
 | [`consolidation/`](consolidation/README.md) | Corpus de paires, branches, rigidité, singularités |
 | [`contributions/`](contributions/README.md) | Rapports, scripts et sorties d'origine |
 | [`Lean/`](Lean/README.md) | Autres formalisations |
+| [`annexes/`](annexes/README.md) | Sujets voisins : corps finis, semicorps |
 | [`BIBLIOGRAPHIE.md`](BIBLIOGRAPHIE.md) | Sources |
 
 ## Vérifier soi-même
 
 - **Certificats** (Python, quelques secondes) : [mode d'emploi](triplets/calculs/README.md)
 - **Preuves Lean** (Lean 4.37.0, Mathlib) : [mode d'emploi](triplets/lean/README.md)
+- **Intégrité des fichiers** : `sha256sum -c SHA256SUMS`
 
 ## Ce qu'il faut savoir
 
 - **Aucune relecture par un mathématicien n'a encore eu lieu.** Remarques et contre-exemples sont bienvenus : ouvrez une *issue*.
 - **La nouveauté n'est pas confirmée.** Nos recherches n'ont pas retrouvé les énoncés principaux ailleurs, ce qui ne suffit pas à conclure.
-- **`consolidation/` et `contributions/` sont des documents de travail.** « Démontré » peut y désigner une preuve écrite, non vérifiée en Lean.
+- **`consolidation/`, `contributions/` et `annexes/` sont des documents de travail.** « Démontré » peut y désigner une preuve écrite, non vérifiée en Lean.
 - **Numéros de PR.** Ceux cités dans les notes renvoient à un ancien dépôt de travail privé.
 
 ## Citer et réutiliser

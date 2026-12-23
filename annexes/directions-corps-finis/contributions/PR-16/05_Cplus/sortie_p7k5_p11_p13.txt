@@ -1,0 +1,49 @@
+p=7 n=1 |A|=5 :
+   VIOLATION C+ (|T'|<=p-2) RET : 15
+   supports MIN : 54150
+   supports RET : 40755
+   tau>=2 MIN : 13050
+   tau>=2 RET : 12810
+   exemple : RET V=0 A=(1,0)(1,1)(1,2)(4,0)(4,1) X=(3,3) |T'|=5 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(1,4)(4,0)(4,4) X=(3,5) |T'|=5 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(1,6)(4,3)(4,4) X=(3,0) |T'|=5 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(2,0)(2,1)(2,2) X=(6,3) |T'|=5 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,2)(1,4)(4,0)(4,2) X=(3,6) |T'|=5 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,2)(1,5)(4,1)(4,6) X=(3,0) |T'|=5 r(X,A)=1
+p=7 n=2 |A|=5 :
+   supports MIN : 3055
+   supports RET : 1355
+   tau>=2 MIN : 2430
+   tau>=2 RET : 1200
+p=11 n=1 |A|=4 :
+   supports MIN : 513800
+   supports RET : 181960
+   tau>=2 MIN : 80
+   tau>=2 RET : 80
+p=11 n=2 |A|=4 :
+   supports MIN : 1297200
+   supports RET : 191520
+   tau>=2 MIN : 344
+   tau>=2 RET : 128
+p=11 n=3 |A|=4 :
+   supports MIN : 15768072
+   supports RET : 1237776
+   tau>=2 MIN : 5892
+   tau>=2 RET : 1440
+p=13 n=1 |A|=4 :
+   VIOLATION C+ (|T'|<=p-2) RET : 48
+   supports MIN : 1350912
+   supports RET : 474704
+   tau>=2 MIN : 96
+   tau>=2 RET : 528
+   exemple : RET V=0 A=(1,0)(1,1)(3,0)(3,3) X=(9,0) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(3,0)(3,3) X=(9,9) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(9,0)(9,9) X=(3,0) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,1)(9,0)(9,9) X=(3,3) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,2)(3,0)(3,6) X=(9,0) |T'|=4 r(X,A)=1
+   exemple : RET V=0 A=(1,0)(1,2)(3,0)(3,6) X=(9,5) |T'|=4 r(X,A)=1
+p=13 n=2 |A|=4 :
+   supports MIN : 3494128
+   supports RET : 521608
+   tau>=2 MIN : 192
+   tau>=2 RET : 56

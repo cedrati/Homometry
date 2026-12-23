@@ -1,0 +1,7 @@
+p=13 k=6 : fibres non triviales = 2 ; relevables dans Z (critère court) = 0 ; non relevables par ce critère = 2 ; ex. ((0, 1, 2, 3, 6, 10), (0, 1, 2, 4, 5, 8))
+p=17 k=6 : fibres non triviales = 16 ; relevables dans Z (critère court) = 0 ; non relevables par ce critère = 16 ; ex. ((0, 1, 2, 3, 8, 12), (0, 1, 2, 6, 7, 9))
+p=19 k=6 : fibres non triviales = 21 ; relevables dans Z (critère court) = 0 ; non relevables par ce critère = 21 ; ex. ((0, 1, 2, 3, 6, 10), (0, 1, 2, 4, 5, 11))
+p=23 k=6 : fibres non triviales = 33 ; relevables dans Z (critère court) = 11 ; non relevables par ce critère = 22 ; ex. ((0, 1, 2, 3, 7, 17), (0, 1, 2, 4, 17, 18)) ; diamètre min/max des relevés = 11/11
+p=29 k=6 : fibres non triviales = 42 ; relevables dans Z (critère court) = 42 ; non relevables par ce critère = 0 ; diamètre min/max des relevés = 11/14
+p=31 k=6 : fibres non triviales = 61 ; relevables dans Z (critère court) = 45 ; non relevables par ce critère = 16 ; ex. ((0, 1, 2, 5, 11, 19), (0, 1, 2, 6, 20, 23)) ; diamètre min/max des relevés = 11/14
+p=37 k=6 : fibres non triviales = 78 ; relevables dans Z (critère court) = 78 ; non relevables par ce critère = 0 ; diamètre min/max des relevés = 11/18

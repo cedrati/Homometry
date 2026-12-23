@@ -1,0 +1,1 @@
+p=23 supports=21337260 tau2_supports=10516 tau2_X_checks=5279032 free=3344 minimal_r4_tau2=0

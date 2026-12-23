@@ -1,0 +1,96 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage[provide=*,french]{babel}
+\usepackage{amsmath,amssymb,amsthm,booktabs,geometry,hyperref}
+\geometry{margin=2.5cm}
+\newtheorem{theorem}{Théorème}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{lemma}[theorem]{Lemme}
+\newtheorem{conjecture}[theorem]{Conjecture}\theoremstyle{definition}\newtheorem{definition}[theorem]{Définition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remarque}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\F}{\mathbb{F}}\newcommand{\Q}{\mathbb{Q}}
+\title{Ensembles homométriques de sept points dans $\Z/p\Z$ :\\ comptage, premiers exceptionnels et reformulation circulaire\\[2mm]\large Prépublication de travail --- statuts épistémiques explicites}
+\author{Projet \texttt{cedrati/maths}\\ Rédaction et calculs : Claude (Anthropic), sous la direction d'Olivier}
+\date{19 décembre 2026 (version 0.2, non revue par les pairs)}
+\begin{document}\maketitle
+\begin{abstract}
+Deux parties de $\Z/n\Z$ sont homométriques si elles ont le même multiensemble de différences. Pour $n=p$ premier, nous étudions les paires homométriques non triviales de cardinal $k\le 7$ en distinguant celles qui sont réductions modulo $p$ de paires homométriques de $\Z$ (\emph{relevables}) des autres (\emph{exceptionnelles}). Pour $k=6$, nous reproduisons indépendamment le résultat de Bown (2026) : les premiers exceptionnels sont $17,19,23,31$. Pour $k=7$, nous obtenons par recensement exhaustif ($17\le p\le 179$) la liste $\{19,29,31,37,41,43,47\}$, une classification complète de la sous-famille stable par un multiplicateur d'ordre~$3$ (exceptions $19,31,43$), et la formule $P_7(p)=\tfrac{(p-1)(p-3)}{4}+E_7(p)$ pour le nombre de paires, où le terme principal se décompose en $\tfrac{(p-1)(p-13)}{4}$ (une famille à deux paramètres, d'origine Rosenblatt--Seymour) et $\tfrac{5(p-1)}{2}$ (cinq configurations sporadiques de $\Z$, déjà listées sans preuve par W.~D.~Smith en 2011). Nous reformulons les premiers exceptionnels comme dénominateurs de points rationnels isolés de la variété d'homométrie du cercle. Les énoncés sont étiquetés : \textbf{[Th]} démontré dans la littérature, \textbf{[D]} démontré ici (élémentaire), \textbf{[D-cand]} preuve candidate non auditée, \textbf{[Calc]} calcul exhaustif reproductible, \textbf{[Conj]} conjecture. \emph{Aucune nouveauté n'est revendiquée au-delà de ce que la comparaison bibliographique du \S1 permet.}
+\end{abstract}
+
+\section{Contexte et antériorités}
+Le problème de l'homométrie (récupération de phase discrète, problème du «~beltway~», relation Z en théorie musicale) remonte à Patterson. Pour $\Z/n\Z$ : $k\le 3$ trivial ; $k=4$ : paires non triviales seulement pour $4\mid n$ ou $13\mid n$ (Rosenblatt 1984, paire de mod 13 attribuée à Edgar) ; $k=5$ : classification complète (Erickson--Jones, arXiv:2412.08997), sans paire non triviale pour $n$ premier ; $k=6$ : problème ouvert 5.2 d'Erickson--Jones.
+
+\textbf{Antériorités décisives.} (i) H.~Bown, dépôt public \emph{six-point-homometry} (septembre--octobre 2026, travail assisté par IA, non revu) : pour $p\ge 13$ premier, le nombre de paires non triviales de 6 points est $\frac{(p-1)(p-11)}{12}+8[p{=}17]+9[p{=}19]+11[p{=}23]+20[p{=}31]$ ; critère exact de relèvement par matrice d'appariement et forme de Smith ; bornes $252$ (unimodularité totale) puis $131$ (torsion) ; borne de torsion $T_7=432$ ; pas de recensement à 7 points. (ii) W.~D.~Smith (liste \emph{tuning-math}, 7/10/2011, sans preuve) : les paires homométriques de 7 réels forment six familles à deux paramètres et cinq cas sporadiques de longueurs $12,15,15,16,17$. (iii) Postpischil--Gilbert (\emph{Exp. Math.} 1994) : aucune paire homométrique de règles de Golomb de 7 à 12 marques. (iv) Bilu--Lev--Ruzsa (1998) : rectification, qui implique le relèvement pour $p\ge 4^k$.
+
+Nous n'avons trouvé, dans les sources consultées, ni le comptage modulo $p$ à 7 points ni la liste des premiers exceptionnels à 7 points.
+
+\section{Définitions}
+$G$ désigne le groupe engendré par les translations et la réflexion $x\mapsto -x$. Une paire $\{A,B\}$ de $k$-parties de $\Z/p\Z$ est \emph{homométrique non triviale} si $\Delta(A)=\Delta(B)$ et $B\notin G\cdot A$. Elle est \emph{relevable} s'il existe $\tilde A,\tilde B\subset\Z$ de cardinal $k$, se réduisant bijectivement sur $A,B$, avec $\Delta_\Z(\tilde A)=\Delta_\Z(\tilde B)$ ; sinon \emph{exceptionnelle}. On note $P_k(p)$ le nombre de paires non ordonnées de $G$-orbites non triviales, $E_k(p)$ celui des exceptionnelles.
+
+\section{Relèvement : critère exact et bornes}
+Un \emph{appariement admissible} est une bijection $\sigma$ entre paires de points de $A$ et de $B$, avec signes $\varepsilon$, telle que $a_i-a_j=\varepsilon(b_{i'}-b_{j'})$ dans $\F_p$ ; il existe dès que $\Delta(A)=\Delta(B)$, et leur nombre est $\prod_c N_c!$. On lui associe $M_\sigma\in\Z^{\binom k2\times 2k}$ (lignes $e_i-e_j-\varepsilon(f_{i'}-f_{j'})$).
+\begin{proposition}[critère exact ; {[Th]} Bown, théorème S ; redécouvert ici]
+$\{A,B\}$ est relevable si et seulement s'il existe $\sigma$ admissible avec $x=(A,B)\in \ker_\Z(M_\sigma)\bmod p$. Si $UM_\sigma V=\mathrm{diag}(d_1,\dots,d_r,0,\dots)$ (Smith), cela équivaut à $(V^{-1}x)_i\equiv 0$ pour $i\le r$. De plus $\ker_\Z M/p\ker_\Z M\simeq\ker_{\F_p}\overline M$ si et seulement si $\mathrm{rg}_{\F_p}=\mathrm{rg}_\Q$.
+\end{proposition}
+\begin{proposition}[bornes]
+Si $\mathrm{rg}_{\F_p}M_\sigma<\mathrm{rg}_\Q M_\sigma$ alors $p$ divise un mineur non nul ; par Hadamard après suppression de deux colonnes bien choisies \textbf{[D-cand]}, $p\le 324$ ($k=6$), $p\le 81$ ($k=5$) ; par unimodularité totale des blocs d'incidence \textbf{[Th, Bown]}, $p\le 251$ ($k=6$) ; par la torsion \textbf{[Th, Bown]}, $p\le 131$ ($k=6$), $p\le 431$ ($k=7$).
+\end{proposition}
+
+\section{Reformulation sur le cercle}
+\begin{proposition}[{[D-cand]}]
+Soit $\{A,B\}$ exceptionnelle dont un appariement est \emph{rigide} ($\mathrm{rg}_\Q=2k-2$). Avec des représentants $\tilde x\in[0,p)^{2k}$, on a $M_\sigma\tilde x=p\,r$ avec $r\in\{-1,0,1\}^{\binom k2}$, et $y=\tilde x/p$ est une paire homométrique de parties du cercle $\mathbb{T}=\mathbb{R}/\Z$, isolée dans sa composante, de dénominateur exactement $p$. Réciproquement, un tel point isolé rationnel, non image de $\Z$, fournit une paire exceptionnelle. Les types $(\sigma,r)$ étant en nombre fini, l'ensemble des premiers exceptionnels est fini.
+\end{proposition}
+\begin{remark} C'est le cadre circulaire d'Erickson--Jones. Il suggère une clôture du cas $k=7$ par énumération des types rigides $(\sigma,r)$, indépendante de $p$.\end{remark}
+
+\section{Sept points dans $\Z$}
+\textbf{[Calc]} Toutes les paires homométriques non triviales de 7 entiers de diamètre $\le 64$ (315 paires) se répartissent en :
+\begin{itemize}
+\item 295 dans la famille $F_1(u,c)$ : $A=u\{0,1,3,6\}\cup(c+u\{0,1,5\})$, $B=u\{0,3,5,6\}\cup(c+u\{0,4,5\})$ ;
+\item 20 dilatées des cinq formes sporadiques (longueurs 12, 15, 15, 16, 17), par exemple $\{0,2,4,5,7,11,12\}$ / $\{0,3,5,7,10,11,12\}$ et $\{0,4,5,8,10,15,17\}$ / $\{0,2,4,7,11,12,17\}$.
+\end{itemize}
+Cela concorde avec la liste de Smith (2011) ; ses six familles sont des chambres d'ordre de $F_1$ (sa famille I est $b\{0,3,5,6\}\cup(6b+a+b\{0,4,5\})$).
+\begin{lemma}[{[D]}, Rosenblatt--Seymour]
+Avec $T(x)=1-x^2+x^3$, $T^*(x)=x^3T(1/x)=1-x+x^3$ et $S(x)=1+x+x^2+x^3+x^c(1+x+x^2)$, on a $A(x)=T(x)S(x)$ et $B(x)=T^*(x)S(x)$ (pour $u=1$), d'où $\Delta(A)=\Delta(B)$.
+\end{lemma}
+\begin{proof} $T\cdot(1+x+x^2+x^3)=1+x+x^3+x^6$, $T\cdot(1+x+x^2)=1+x+x^5$, $T^*(1+x+x^2+x^3)=1+x^3+x^5+x^6$, $T^*(1+x+x^2)=1+x^4+x^5$ ; et $A(x)A(x^{-1})=T(x)T(x^{-1})S(x)S(x^{-1})=B(x)B(x^{-1})$ car $T^*(x)T^*(x^{-1})=x^3T(x^{-1})\,x^{-3}T(x)$. L'identité vit dans $\Z[x^{\pm1}]$ et se réduit dans $\Z[\Z/p\Z]$ dès que les supports restent de cardinal 7.\end{proof}
+
+\section{Comptage modulo $p$}
+\begin{proposition}[structure de $F_1$ modulo $p$]
+Soit $p\ge 13$. \textbf{[D]} Pour $u\ne 0$, $A(u,c)$ et $B(u,c)$ ont 7 éléments si et seulement si $c/u\notin\{-5,-4,-2,-1,0,1,2,3,5,6\}$ (ensembles des différences $\{0,1,3,6\}-\{0,1,5\}=\{0,3,5,6\}-\{0,4,5\}$). La paire est triviale exactement pour $c/u\in\{-3,\tfrac12,4\}$ : \textbf{[D]} sur $\Q$, par vérification symbolique finie de toutes les bijections $A\to\varepsilon B+t$ (\texttt{trivialite\_F1.py}) ; \textbf{[Calc]} modulo $p$ pour les premiers testés. \textbf{[D]} Les involutions $\sigma_1:(u,c)\mapsto(u,u-c)$ et $\sigma_2:(u,c)\mapsto(-u,c-u)$ engendrent un groupe d'ordre 4 agissant librement sur les paramètres admissibles et préservant la paire : la réflexion $x\mapsto 6u-x$ envoie $A(u,c)$ sur $B(u,u-c)$ et $B(u,c)$ sur $A(u,u-c)$, et $A(-u,c-u)=-A(u,u-c)$ ; $\sigma_1$ ne fixe que $c=u/2$ (exclu), $\sigma_2$ et $\sigma_1\sigma_2$ changent $u$ en $-u$. \textbf{[D-cand, assistée par ordinateur]} Pour tout $p\ge 13$, les fibres de $(u,c)\mapsto\{[A],[B]\}$ sont exactement les orbites de ce groupe, et $F_1$ produit exactement $\frac{(p-1)(p-13)}{4}$ paires. (Injectivité formelle par énumération des 3840 bijections signées des classes doubles ; 22 rapports spéciaux traités sur $\Q$ ; transport à $\F_p$ hors $p\le 31$ par facteurs invariants et sommes de puissances ; $13\le p\le 31$ par calcul direct. Détails : \texttt{k7/preuve\_F1/}.) Pour $p\ge 37$, les cinq sporadiques ajoutent exactement $\frac{5(p-1)}{2}$ paires distinctes.
+\end{proposition}
+\begin{conjecture}[{[Conj]} ; partie principale démontrée \emph{conditionnellement} à la complétude de la classification de Smith ; vérifiée pour les 33 premiers $23\le p\le 179$]
+$P_7(p)=\frac{(p-1)(p-13)}{4}+\frac{5(p-1)}{2}+E_7(p)=\frac{(p-1)(p-3)}{4}+E_7(p)$.
+\end{conjecture}
+
+\section{Premiers exceptionnels}
+\begin{theorem}[{[Calc]}, recensement exhaustif $17\le p\le 179$]
+Les premiers $p\le 179$ admettant une paire exceptionnelle de 7 points sont $19,29,31,37,41,43,47$, avec $E_7=3,28,20,18,20,7,23$ respectivement.
+\end{theorem}
+\begin{theorem}[{[Calc]} + borne de Bown]
+Parmi les paires dont $A$ et $B$ sont stables par un multiplicateur d'ordre 3, les seules exceptionnelles sont à $p\in\{19,31,43\}$ pour $k=7$ (pour tout $p$), et à $p=31$ pour $k=6$.
+\end{theorem}
+\begin{center}\begin{tabular}{llll}\toprule
+$k$ & premiers exceptionnels ($p$ premier) & borne prouvée & statut\\\midrule
+4 & $\{13\}$ & 27 & [Th] Rosenblatt/Edgar\\
+5 & $\varnothing$ & 79 & [Th] Erickson--Jones ; ici [D-cand]+[Calc]\\
+6 & $\{17,19,23,31\}$ & 131 & [Th]+[Calc] Bown ; reproduit ici\\
+7 & $\{19,29,31,37,41,43,47\}$ & 431 & [Calc] jusqu'à 179 ; [Conj] au-delà\\\bottomrule
+\end{tabular}\end{center}
+\textbf{Observations [Conj].} (a) \emph{Rigidité} : pour toutes les paires exceptionnelles connues ($k=4,6,7$), chaque appariement est rigide sur $\Q$ et son rang baisse d'exactement 1 modulo $p$, le dernier facteur invariant valant $p$ (une fois $2p$). (b) \emph{Intervalle} : pour $k=7$ les exceptions sont tous les premiers de 29 à 47 plus 19 ; pour $k=6$ tous les premiers de 17 à 31 sauf 29.
+
+\section{Méthodes et reproductibilité}
+Balayage en C (normalisation $\{0,1\}\subset A,B$ par multiplicateur commun et translations séparées ; hachage des multiensembles de distances ; passes multiples), validé contre l'énumération directe pour $p\le 31$ ($k=6$) et $p\le 23$ ($k=7$) ; test de relèvement exact par deux implémentations (noyau entier saturé et forme de Smith, PARI/GP), sans aucun désaccord. Les comptages $k=6$ concordent avec Jedrzejewski--Johnson (2013) et Bown (2026). Codes et sorties : dépôt \texttt{cedrati/maths}, branche \texttt{claude/homometrie-cyclotomique}, dossiers \texttt{audit-releve/} et \texttt{k7/}.
+
+\section{Questions ouvertes}
+(1) Démontrer la classification de Smith à 7 points (analogue du théorème I de Bown), d'où $P_7$. (2) Fermer $181\le p\le 431$ pour les paires non symétriques, par énumération des types rigides sur le cercle. (3) Expliquer l'ensemble $\{19,29,\dots,47\}$ et la structure «~en intervalle~». (4) $k=8$ : le recensement brut devient coûteux (nombre d'appariements à tester), une méthode circulaire semble nécessaire.
+
+\begin{thebibliography}{99}
+\bibitem{bilu} Y.~Bilu, V.~Lev, I.~Ruzsa, Rectification principles in additive number theory, \emph{Discrete Comput. Geom.} 19 (1998) 343--353.
+\bibitem{bown} H.~Bown, \emph{Six-point homometry in finite cyclic groups}, dépôt GitHub \texttt{Hmbown/six-point-homometry}, commit \texttt{ca69a12} (4 oct. 2026).
+\bibitem{ej} W.~Q.~Erickson, N.~B.~Jones, Homometric subsets of $\Z_n$ with cardinality 5, arXiv:2412.08997.
+\bibitem{goy} J.~Goyette, \emph{The Z-relation in theory and practice}, thèse, Rochester, 2012.
+\bibitem{jj} F.~Jedrzejewski, T.~Johnson, The structure of Z-related sets, \emph{MCM} 2013.
+\bibitem{mga} J.~Mandereau, D.~Ghisi, E.~Amiot, M.~Andreatta, C.~Agon, Z-relation and homometry in musical distributions, \emph{J. Math. Music} 5 (2011).
+\bibitem{pg} E.~Postpischil, P.~Gilbert, There are no new homometric Golomb ruler pairs with 12 marks or less, \emph{Exp. Math.} 3 (1994) 147--152.
+\bibitem{ros} J.~Rosenblatt, Phase retrieval, \emph{Comm. Math. Phys.} 95 (1984) 317--343.
+\bibitem{rs} J.~Rosenblatt, P.~Seymour, The structure of homometric sets, \emph{SIAM J. Alg. Disc. Meth.} 3 (1982) 343--350.
+\bibitem{smith} W.~D.~Smith, message à la liste \emph{tuning-math}, 7 oct. 2011 (archive \texttt{yahootuninggroupsultimatebackup}, sujet 19713).
+\end{thebibliography}
+\end{document}

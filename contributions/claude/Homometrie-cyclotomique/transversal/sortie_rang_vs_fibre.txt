@@ -1,0 +1,7 @@
+Δ(A) = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17]
+Δ(B) = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17]
+(1) homométriques : True
+(2) sans collision : True
+(3) non triviale (ni translation ni réflexion) : True
+(4) rang du jacobien de l'application étiquetée : 5 (maximal = 5, noyau = translations)
+    perturbations non translatives qui changent Δ : 1000/1000 (rigidité locale)

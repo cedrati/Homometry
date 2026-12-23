@@ -1,0 +1,63 @@
+p=13 k=6 : 74 fibres ; nombre de classes h(Q(ζ_13)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 72
+    (2, 2, 2, 2, 2) → 2
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=13 k=7 : 74 fibres ; nombre de classes h(Q(ζ_13)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 72
+    (2, 2, 2, 2, 2) → 2
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=17 k=5 : 196 fibres ; nombre de classes h(Q(ζ_17)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 196
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=17 k=6 : 376 fibres ; nombre de classes h(Q(ζ_17)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 360
+    (2, 2, 2, 2, 2) → 16
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=17 k=7 : 576 fibres ; nombre de classes h(Q(ζ_17)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 552
+    (2, 2, 2, 2, 2) → 24
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=19 k=5 : 324 fibres ; nombre de classes h(Q(ζ_19)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 324
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=19 k=6 : 735 fibres ; nombre de classes h(Q(ζ_19)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 714
+    (2, 2, 2, 2, 2) → 21
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=19 k=7 : 1311 fibres ; nombre de classes h(Q(ζ_19)) = 1
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 1254
+    (2, 2, 2, 2, 2) → 57
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=23 k=5 : 759 fibres ; nombre de classes h(Q(ζ_23)) = 3
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 418
+    (2, 1, 1, 1, 1) → 319
+    (3, 1, 1, 1, 1) → 11
+    (4, 1, 1, 1, 1) → 11
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=23 k=6 : 2244 fibres ; nombre de classes h(Q(ζ_23)) = 3
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 1056
+    (2, 1, 1, 1, 1) → 1089
+    (2, 2, 2, 2, 2) → 22
+    (3, 1, 1, 1, 1) → 33
+    (4, 1, 1, 1, 1) → 33
+    (4, 2, 2, 2, 2) → 11
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0
+p=23 k=7 : 5302 fibres ; nombre de classes h(Q(ζ_23)) = 3
+  (répartitions, principales, équation unitaire soluble, orbites réalisées, orbites énumérées) → nombre de fibres
+    (1, 1, 1, 1, 1) → 2431
+    (2, 1, 1, 1, 1) → 2453
+    (2, 2, 2, 2, 2) → 66
+    (3, 1, 1, 1, 1) → 77
+    (4, 1, 1, 1, 1) → 231
+    (4, 2, 2, 2, 2) → 44
+  contrôle : fibres où « orbites réalisées » ≠ « orbites énumérées » : 0

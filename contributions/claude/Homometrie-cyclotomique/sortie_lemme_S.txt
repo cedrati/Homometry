@@ -1,0 +1,7 @@
+p=11 k=3 (p > k² : True) ; vecteurs avec ≤ 6 non nuls dans [−3,3] : 330 solutions, dont 0 qui ne sont pas des ±indicatrices de cardinal k (à translation près)
+p=7 k=2 (p > k² : True) ; vecteurs avec ≤ 5 non nuls dans [−3,3] : 84 solutions, dont 0 qui ne sont pas des ±indicatrices de cardinal k (à translation près)
+p=13 k=3 (p > k² : True) ; vecteurs avec ≤ 6 non nuls dans [−3,3] : 572 solutions, dont 0 qui ne sont pas des ±indicatrices de cardinal k (à translation près)
+p=17 k=4 (p > k² : True) ; vecteurs avec ≤ 7 non nuls dans [−2,2] : 4760 solutions, dont 0 qui ne sont pas des ±indicatrices de cardinal k (à translation près)
+p=7 k=3 (p > k² : False) ; vecteurs avec ≤ 5 non nuls dans [−3,3] : 140 solutions, dont 0 qui ne sont pas des ±indicatrices de cardinal k (à translation près)
+p=5 k=3 (p > k² : False) ; vecteurs avec ≤ 4 non nuls dans [−3,3] : 40 solutions, dont 0 qui ne sont pas des ±indicatrices de cardinal k (à translation près)
+p=13 k=4 (p > k² : False) ; vecteurs avec ≤ 6 non nuls dans [−2,2] : 1430 solutions, dont 0 qui ne sont pas des ±indicatrices de cardinal k (à translation près)

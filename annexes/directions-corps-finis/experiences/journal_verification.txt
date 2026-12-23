@@ -1,0 +1,31 @@
+VERIFICATION EXACTE — SEPT DÉCALAGES PAIRS, DIAMÈTRE <= 200
+Date de calcul : 2026-12-10
+
+Domaine : H={0,h2,...,h7}, 0<h2<...<h7<=200, tous pairs.
+Nombre total de configurations : C(100,6)=1 192 052 400.
+Critère d'admissibilité : nu_p(H)<p pour tout premier p.
+Comme |H|=7 et que tous les décalages sont pairs, p=2 est automatique et tout p>=11 est automatique. Il suffit donc de tester p=3,5,7.
+
+Énumération DFS exhaustive, avec rejet immédiat des préfixes qui remplissent toutes les classes modulo 3, 5 ou 7 :
+- nœuds DFS visités : 159 056 533
+- configurations complètes admissibles : 142 418 261
+- maximum du numérateur entier commun : 1 827 140 418 245 843 771 010 758 737 920 000
+- nombre de maximisateurs : 2
+
+Maximisateurs :
+{0,2,30,72,132,140,182}
+{0,42,50,110,152,180,182}
+
+Profil nu_p, dans l'ordre p=3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97 :
+(2,2,3,4,5,5,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7).
+
+Le score réduit s'écrit N(H)/D, avec D indépendant de H :
+D=3*5*7* produit_{7<p<=97 premier}(p-7)
+ = 4 960 562 221 489 281 279 007 445 811 200 000.
+Le numérateur maximal N vaut
+1 827 140 418 245 843 771 010 758 737 920 000.
+La fraction se simplifie exactement en 221/600.
+
+Méthode d'exactitude : chaque configuration est évaluée par le produit entier N(H)=produit_{p<=97, p impair premier}(p-nu_p(H)). Tous les facteurs sont des entiers. Le produit maximal possible est inférieur au produit des 24 premiers impairs <=97, soit environ 1.16e36, donc tient dans un entier non signé de 128 bits. Aucune comparaison flottante n'est utilisée.
+
+Limite : ce journal certifie l'optimisation du score réduit par énumération exhaustive. Il ne certifie pas le calcul du quotient minimal des états mémoire. Cette compression reste à mesurer séparément.

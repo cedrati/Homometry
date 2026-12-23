@@ -1,0 +1,34 @@
+
+p=13 k=6 : paires d'orbites distinctes dans une même fibre = 2 ; max #σ admissibles = 1728
+    ('relevable', 'hist=oui', 'K=S') 2
+
+p=17 k=6 : paires d'orbites distinctes dans une même fibre = 16 ; max #σ admissibles = 192
+    ('NON relevable', 'hist=non', 'K=S') 8
+    ('relevable', 'hist=oui', 'K=S') 8
+    non relevable : (0, 1, 2, 3, 8, 12) (0, 1, 2, 6, 7, 9) #σ = 192 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 192}
+    non relevable : (0, 1, 2, 4, 12, 14) (0, 1, 3, 5, 7, 8) #σ = 192 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 192}
+    non relevable : (0, 1, 3, 4, 6, 10) (0, 1, 3, 11, 13, 14) #σ = 192 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 192}
+
+p=19 k=6 : paires d'orbites distinctes dans une même fibre = 21 ; max #σ admissibles = 96
+    ('NON relevable', 'hist=non', 'K=S') 9
+    ('relevable', 'hist=oui', 'K=S') 12
+    non relevable : (0, 1, 2, 3, 6, 10) (0, 1, 2, 4, 5, 11) #σ = 96 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 96}
+    non relevable : (0, 1, 2, 4, 6, 12) (0, 1, 2, 4, 13, 15) #σ = 96 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 96}
+    non relevable : (0, 1, 2, 5, 8, 14) (0, 1, 3, 6, 7, 12) #σ = 96 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 96}
+
+p=23 k=6 : paires d'orbites distinctes dans une même fibre = 33 ; max #σ admissibles = 48
+    ('NON relevable', 'hist=non', 'K=S') 11
+    ('relevable', 'hist=oui', 'K=S') 22
+    non relevable : (0, 1, 2, 3, 7, 17) (0, 1, 2, 4, 17, 18) #σ = 48 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 48}
+    non relevable : (0, 1, 2, 5, 13, 16) (0, 1, 3, 8, 11, 12) #σ = 48 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 48}
+    non relevable : (0, 1, 3, 6, 8, 20) (0, 1, 3, 6, 17, 21) #σ = 48 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 48}
+
+p=29 k=6 : paires d'orbites distinctes dans une même fibre = 42 ; max #σ admissibles = 16
+    ('relevable', 'hist=oui', 'K=S') 42
+
+p=31 k=6 : paires d'orbites distinctes dans une même fibre = 70 ; max #σ admissibles = 16
+    ('NON relevable', 'hist=non', 'K=S') 20
+    ('relevable', 'hist=oui', 'K=S') 50
+    non relevable : (0, 1, 2, 5, 11, 19) (0, 1, 2, 6, 20, 23) #σ = 4 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 4}
+    non relevable : (0, 1, 2, 5, 14, 25) (0, 1, 2, 6, 9, 20) #σ = 4 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 4}
+    non relevable : (0, 1, 3, 8, 12, 18) (0, 1, 4, 6, 13, 21) #σ = 1 profils (rang_Q, rang_p, x∈réd.ker_Z) : {(10, 9, False): 1}

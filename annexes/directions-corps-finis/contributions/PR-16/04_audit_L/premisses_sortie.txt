@@ -1,0 +1,4 @@
+# ERRATUM : « supports minimaux (inclusion) » = supports minimaux PAR RETRAIT (RET).
+p=5, 1≤n≤4, |A|≤4 : {'supports minimaux (inclusion)': 131400, 'tau=0': 95900, 'tau=1': 23900, 'tau=2': 11600} ; violations : 0
+---
+p=7, 1≤n≤3, |A|≤3 : {'supports minimaux (inclusion)': 5540724, 'tau=0': 5350506, 'tau=1': 190218} ; violations : 0  [sortie de la passe précédente, 5 min 08 s]

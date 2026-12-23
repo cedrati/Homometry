@@ -1,0 +1,7 @@
+n_tau2 80 orbits 2 sizes [40, 40]
+
+REP 1 size 40 M ((1, 0), (2, 0), (5, 1), (7, 8)) X (2, 3)
+
+REP 2 size 40 M ((1, 0), (2, 0), (3, 1), (7, 6)) X (3, 10)
+old1_class 1
+old2_class 2

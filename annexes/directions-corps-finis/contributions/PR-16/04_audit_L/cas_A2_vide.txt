@@ -1,0 +1,2 @@
+p=5, 1<=n<=4, |A|<=4, minimalite par inclusion : {'A2 vide': 66300, 'A2 vide et |U| <= n-2 ((★) strictement plus faible que r <= l+1)': 17800}
+exemple (V, A, X, T', |U|) : ((0, 1, 2), ((1, 0),), (4, 2), [0, 1, 2], 0)

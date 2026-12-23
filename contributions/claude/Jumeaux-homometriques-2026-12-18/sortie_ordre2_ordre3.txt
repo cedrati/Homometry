@@ -1,0 +1,10 @@
+== Bloom dans R^64
+   isométriques (toutes bijections testées) : False
+   ORDRE 2 : distributions des 15 distances égales : True ; W1 = 4.51e-16
+   ORDRE 3 : multiensembles des 20 triangles égaux : False ; triangles communs : 7/20
+            W1 entre distributions des aires de triangles = 0.0000
+== Z/19 sur le cercle
+   isométriques (toutes bijections testées) : False
+   ORDRE 2 : distributions des 15 distances égales : True ; W1 = 1.18e-16
+   ORDRE 3 : multiensembles des 20 triangles égaux : False ; triangles communs : 12/20
+            W1 entre distributions des aires de triangles = 0.0786
