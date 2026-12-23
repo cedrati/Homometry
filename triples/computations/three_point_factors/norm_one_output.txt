@@ -1,0 +1,4 @@
+1+3y+2y^2 : t=1, P(1)=6
+coefficients in [-1,1]: 794976 non symmetric polynomials, t=1 for 72, of which not 1+y^a+y^N: 0 ; norm below the edge bound: 0
+coefficients in [-2,2]: 486720 non symmetric polynomials, t=1 for 32, of which not 1+y^a+y^N: 0 ; norm below the edge bound: 0
+coefficients in [-3,3]: 136458 non symmetric polynomials, t=1 for 18, of which not 1+y^a+y^N: 0 ; norm below the edge bound: 0

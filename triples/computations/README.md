@@ -22,6 +22,7 @@ This takes about 2 seconds and should accept the certificates for 2 and 3 unmatc
 | [`extended_search/`](extended_search/README.md) | All pairs up to diameter 32: no exception to the conjecture on 7 |
 | [`small_cases/`](small_cases/README.md) | Which pairs have 4 or 5 unmatched triples? All have 9 points |
 | [`six_triples/`](six_triples/README.md) | Which pairs have exactly 6? An attempt that is too slow |
+| [`three_point_factors/`](three_point_factors/README.md) | Do pairs with at most 6 unmatched triples come from two three-point factors? |
 | `m4_m5/` | Exploration of 4 and 5 unmatched triples, and all pairs up to diameter 27 |
 | `circle_and_strings/` | Sets on a circle (6 to 22 positions) and binary strings |
 | `mod9/` | Quadruples modulo 9: a negative result |
