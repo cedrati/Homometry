@@ -42,7 +42,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-7 | TRI-3 holds in any dimension when the difference *vectors* agree | `WRITTEN_PROOF` | note 08 |
 | TRI-8 | If m triples are unmatched, at least m(n−3)/4 quadruples are too | `WRITTEN_PROOF` | note 08 |
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
-| TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked on all pairs up to [diameter 32](computations/extended_search/README.md) (the paper says 29; the search was extended since), and on longer pairs built from one short factor (total length up to 36 to 56, depending on the factor) | main note, [outputs](computations/english_note/facteur2_output.txt) |
+| TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked on all pairs up to [diameter 32](computations/extended_search/README.md), and on longer pairs built from one short factor (total length up to 36 to 56, depending on the factor) | main note, [outputs](computations/english_note/facteur2_output.txt) |
 | TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16 |
 | TRI-14 | The conjecture on 7 holds for "separated scales": A = P + MQ, B = P − MQ with M > 2·diam(P). There m = 6 with 9 points, and m ≥ 12 otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |

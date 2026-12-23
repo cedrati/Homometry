@@ -18,6 +18,8 @@ g++ -O3 iso.cpp -o iso && ./iso < isolated.txt
 
 **Result so far:** two families are searched to the end. In the other nine, a region is left where one gap becomes very small compared with the others. Every pair found has 9 points. The special directions where the domain is cut must still be treated separately.
 
+**Why the search stops there.** When one gap is tiny, A and B can share long identical stretches near their ends. Such stretches satisfy every local condition, so the number of cases grows exponentially with their length. More computing time does not help: a run with a higher limit (`./famsearch 200 100000`) stalls at the same place. A proof is needed there, showing that identical stretches at the ends can be removed or forced.
+
 ## Limits
 
 These are computations, not proofs. The two lists come from a search with a floating-point sign test ([`m4_m5`](../m4_m5/)). The programs have not been checked by a second implementation, except that they agree with the exhaustive search up to diameter 32.

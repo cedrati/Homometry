@@ -2,7 +2,7 @@
 
 Olivier Cedrati. AI contributors: Claude (Anthropic) and ChatGPT (OpenAI). Preprint, 23 December 2026. Not peer reviewed.
 
-**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. In an exhaustive computation up to diameter 29, seven is the minimum for n ≥ 10. We conjecture that this holds in general.
+**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. In an exhaustive computation up to diameter 32, seven is the minimum for n ≥ 10. We conjecture that this holds in general.
 
 ## 1. Notation
 
@@ -112,7 +112,7 @@ So P = {−h, a, h}. Conversely, a non-symmetric set of three points has t = 1.
 
 The results of this section are computations, not proofs, and they rest on the correctness of the programs supplied with this note.
 
-**First search.** For each diameter up to 29, we listed all sets of integers with that diameter, up to reflection. Sets were grouped by a 64-bit linear hash of their distance counts. Homometric sets always share the same hash, so no pair can be missed. Within each group, the distance counts were compared exactly; no false collision occurred. The triples were then compared exactly.
+**First search.** For each diameter up to 29, we listed all sets of integers with that diameter, up to reflection. Sets were grouped by a 64-bit linear hash of their distance counts. Homometric sets always share the same hash, so no pair can be missed. Within each group, the distance counts were compared exactly; no false collision occurred. The triples were then compared exactly. A second, separately written program gave the same counts and extended the search to diameter 32.
 
 | n | 6 | 7 or 8 | 9 | 10 or more |
 | --- | --- | --- | --- | --- |
@@ -128,7 +128,23 @@ No pair with n ≥ 10 and m < 7 was found. In this search, every pair with n ≥
 
 **Conjecture.** If A and B are homometric, not congruent, and have n ≥ 10 points, then m(A, B) ≥ 7. Equality holds only for the family of Theorem 3, up to congruence and scaling.
 
-Theorem 1 alone cannot prove this. For P = {0, 2, 3} and Q = {0, 1, 3, 4, 5}, the product PQ has total weight 15 but is not the indicator of a set, and the right side of Theorem 1 has weight 24 · 5. A proof must use that A and B have coefficients 0 and 1.
+Theorem 1 alone cannot prove this. For P = {0, 2, 3} and Q = {0, 1, 3, 4, 5}, the product PQ has total weight 15 but is not the indicator of a set, and the right side of Theorem 1 has weight 24 · 5. A proof must use that A and B have coefficients 0 and 1. The next result is a first step in that direction.
+
+**Theorem 5 (scale lemma).** Let A and B be homometric, not congruent, and both have least element 0. If g divides every side of every unmatched triple, then g divides every element of A and of B.
+
+**Proof.** Let N be the common diameter, so A and B lie in \[0, N\] and contain 0 and N. Write A\* for `y^N A(1/y)`, and A\_i for the coefficient of A at i. We first note a *mirror remark*: if E = A − B satisfies E = −y^k E° for some k, then A and B are congruent. For if E ≠ 0, expanding AA° = BB° with A = B + E and dividing by E gives A = y^k B°.
+
+In ⟨A⟩ + ⟨A°⟩ − ⟨B⟩ − ⟨B°⟩, the part with x-exponent u > 0 is zero unless u is a side of an unmatched triple. For u = N − j this part is the sum over i + i′ = j of `A_i A_(N−i′) y^(−i) A + A_(i′) A_(N−i) y^(−i) A*`, minus the same for B.
+
+For j = 0 it is A + A\* − B − B\*. If this were zero, then E = −y^N E°, against the mirror remark. So N is a side of an unmatched triple, and g divides N.
+
+Let 0 < j < N with g not dividing j, and suppose that no i in (0, j) that is not a multiple of g belongs to A, A\*, B or B\*. Since g does not divide N − j, the part for u = N − j is zero, and only i = 0 and i = j contribute. With p = A\_j, q = A\_(N−j), r = B\_j and s = B\_(N−j), this reads
+
+`(q + p y^(−j)) A + (p + q y^(−j)) A* = (s + r y^(−j)) B + (r + s y^(−j)) B*`.
+
+The type {j, N − j} is not unmatched, so p + q = r + s. If this number is 2, then (1 + y^(−j))(A + A\* − B − B\*) = 0, which is impossible. If it is 1, we may replace A or B by its mirror image so that p = r = 1 and q = s = 0. Then E = −y^j E\* = −y^(N+j) E°, against the mirror remark. So p = q = r = s = 0, and the claim follows by induction on j. ∎
+
+The hypothesis on coefficients 0 and 1 is needed: the statement fails for general integer coefficients.
 
 ## 7. Related work
 
@@ -138,7 +154,7 @@ The triples of a finite subset of the line determine it up to translation when o
 
 ## 8. Verification and use of AI
 
-Theorem 1 and Theorem 3 are formalized in Lean 4. For Theorem 2, the formal statement is the following: if two finite sets of integers have the same number of points and the same distances, then either their unoriented triples coincide or at least four triples of A are unmatched. That equal triples imply congruence is the corollary above, also covered by \[3\]. The Lean files use only the standard axioms, without native\_decide and without `sorry`. The remaining arguments are written by hand and have not been checked by an independent human reader. The steps of the second half of the proof of Theorem 4 were also checked by computer on all sets of diameter at most 18; this finite check does not replace the proof. Claude was used for proof development, computation, formalization, literature search and drafting, and ChatGPT for adversarial review. The author takes responsibility for the content.
+Theorems 1, 3 and 5 are formalized in Lean 4. In the formal version of Theorem 5, the sets are assumed to have different triples instead of being non-congruent. For Theorem 2, the formal statement is the following: if two finite sets of integers have the same number of points and the same distances, then either their unoriented triples coincide or at least four triples of A are unmatched. That equal triples imply congruence is the corollary above, also covered by \[3\]. The Lean files use only the standard axioms, without native\_decide and without `sorry`. The remaining arguments are written by hand and have not been checked by an independent human reader. The steps of the second half of the proof of Theorem 4 were also checked by computer on all sets of diameter at most 18; this finite check does not replace the proof. Claude was used for proof development, computation, formalization, literature search and drafting, and ChatGPT for adversarial review. The author takes responsibility for the content.
 
 ## References
 
