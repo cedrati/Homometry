@@ -113,7 +113,7 @@ A first computation gave 5 isolated configurations for m = 4. Two of them do not
 
 To prove the conjecture, three things remain:
 
-1. show that if all unmatched sides are multiples of g, then so are the sets (**now proved by hand**, see the [scale lemma](16_scale_lemma.md));
+1. show that if all unmatched sides are multiples of g, then so are the sets (**now proved in Lean**, see the [scale lemma](16_scale_lemma.md));
 2. handle the two-parameter families for m = 4 and m = 5;
 3. handle m = 6, where the families will have more parameters.
 

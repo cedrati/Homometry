@@ -2,7 +2,7 @@
 
 Olivier Cedrati, with Claude (Anthropic). 23 December 2026.
 
-**Status: written proof.** Not checked in Lean, not reviewed by a human. A stronger form (section 3) was tested on all 87,807 pairs of diameter 5 to 30, with no violation.
+**Status: the theorem is checked in Lean** (`Echelle.echelle`, standard axioms only). In Lean, "non-congruent" is replaced by "with different triples", which is the same thing for homometric sets. No human has reviewed it. The stronger form of section 3 is proved by hand; it was tested on all 87,807 pairs of diameter 5 to 30, with no violation.
 
 **Theorem.** Let A and B be homometric, non-congruent finite sets of integers, both with least element 0. If every side of every unmatched triple is a multiple of g, then all elements of A and B are multiples of g.
 
@@ -54,7 +54,7 @@ So the few unmatched triples generate all positions, starting from the two ends.
 If the unmatched triples are known up to a common factor, that factor can be divided out of the sets. So each *isolated* configuration of [note 02](02_at_least_four.md) fixes the diameter, and leaves finitely many sets to examine.
 
 - **4 unmatched triples:** the three isolated configurations have largest sides 11, 13 and 14. All pairs up to diameter 32 are known, and those with 4 unmatched triples all have 9 points.
-- **5 unmatched triples:** some isolated configurations have larger sides, up to 47. They remain to be examined.
+- **5 unmatched triples:** the isolated configurations have sides up to 47. A [dedicated search](../computations/small_cases/README.md) finds pairs for five of them, all with 9 points.
 - **Still open:** the two-parameter families for 4 and 5, and the whole case of 6.
 
 The lists of isolated configurations come from a computation with a floating-point sign test, so these consequences are not yet proofs.
