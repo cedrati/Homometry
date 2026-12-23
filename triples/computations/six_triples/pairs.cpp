@@ -33,10 +33,11 @@ static void ad(Pol&p,const P&f,ll w){auto k=ky(f);auto it=p.find(k);if(it==p.end
 static Pol mul(const Pol&a,const Pol&b,ll s,Pol r=Pol()){for(auto&x:a)for(auto&y:b)ad(r,x.second.second+y.second.second,s*x.second.first*y.second.first);return r;}
 static array<Pol,5> row(const P&i){array<Pol,5> r;P u=N-i;for(int s=0;s<2;s++)for(auto&c:occ[s])if(cmp(c,i)<=0&&in(s,c+u)){ad(r[2*s],O0-c,s?-1:1);ad(r[2*s+1],c-i,s?-1:1);}vector<P> vs;tv(u,vs);uniq(vs);for(auto&v:vs){int w=want(u,v);if(w)ad(r[4],v,w);}return r;}
 // a polynomial that is not zero stays non zero at every point of the cone as soon as its top exponent is unique there
+static ll fbr=0;
 static bool surely(const Pol&d){if(d.empty())return false;
  // it is enough to find one exponent that is never equal to another one inside the cone
  size_t R0=C.size();size_t tried=0;for(auto&x:d){if(++tried>400)break;bool ok=true;for(auto&y:d)if(&x!=&y){bool p=false,q=false;for(size_t r=0;r<R0;r++){p|=x.first[r]>y.first[r];q|=x.first[r]<y.first[r];}if(p&&q){ok=false;break;}}if(ok)return true;}
- const P*b=0;for(auto&x:d)if(!b||cmp(x.second.second,*b)>0)b=&x.second.second;return true;}
+ fbr++;return false;} // undecided: the branch is kept
 static const ull MP=(1ull<<61)-1;static ull mm(ull a,ull b){__uint128_t t=(__uint128_t)a*b;ull r=(ull)(t&MP)+(ull)(t>>61);return r>=MP?r-MP:r;}
 static ull pw(ull a,ull e){ull r=1;for(;e;e>>=1,a=mm(a,a))if(e&1)r=mm(r,a);return r;}
 static ull ev(const P&f){ull r=1;int j=0;for(auto&x:C){ll e=dot(f,x);ull g=(1234567890123456789ull+987654321987654321ull*(ull)++j)%MP;r=mm(r,pw(g,e>=0?e:(ull)(MP-1)-(ull)(-e)));}return r;}
@@ -133,4 +134,4 @@ int main(int ac,char**av){if(ac>1)LIM=atoll(av[1]);int part=ac>2?atoi(av[2]):0,n
   tr[0].clear();tr[1].clear();side.clear();for(int i=0;i<m;i++){tr[0].push_back({sl(3*i),sl(3*i+1)});tr[1].push_back({sl(bs[2*i]),sl(bs[2*i+1])});}for(int i=0;i<3*m;i++)side.push_back(sl(i));nodes=0;mxr=0;found.clear();
   try{start();}catch(int){lim++;printf("LIMIT id %d dim %d\n",id,k);fflush(stdout);}st[k][0]++;st[k][1]+=nodes;st[k][2]=max(st[k][2],nodes);for(auto&x:found)all[x.first]+=x.second;
   if(ac>4){printf("id %d dim %d rays %d nodes %lld maxrays %zu cuts %lld",id,k,n,nodes,mxr,cuts);cuts=0;for(auto&x:found)printf(" n=%d(x%lld)",x.first,x.second);puts("");fflush(stdout);}}
- for(auto&x:st)printf("dim %d: families %lld nodes %lld max %lld\n",x.first,x.second[0],x.second[1],x.second[2]);printf("too big %lld pair test %lld closed %lld difference test %lld smaller %lld limits %lld linear prunings %lld sizes:",toobig,pairt,closed,etest,smaller,lim,prn);for(auto&x:all)printf(" n=%d(x%lld)",x.first,x.second);printf(" %.1fs\n",(clock()-t0)/1e6);return lim?2:0;}
+ for(auto&x:st)printf("dim %d: families %lld nodes %lld max %lld\n",x.first,x.second[0],x.second[1],x.second[2]);printf("undecided, branch kept %lld\n",fbr);printf("too big %lld pair test %lld closed %lld difference test %lld smaller %lld limits %lld linear prunings %lld sizes:",toobig,pairt,closed,etest,smaller,lim,prn);for(auto&x:all)printf(" n=%d(x%lld)",x.first,x.second);printf(" %.1fs\n",(clock()-t0)/1e6);return lim?2:0;}

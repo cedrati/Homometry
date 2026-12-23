@@ -1,14 +1,17 @@
 == 4 unmatched triples
 dim 1: families 3 nodes 51 max 17
 dim 2: families 2 nodes 191 max 104
+undecided, branch kept 0
 too big 0 pair test 0 closed 56 difference test 0 smaller 1 limits 0 linear prunings 14 sizes: 0.0s
 == 5 unmatched triples
 dim 1: families 19 nodes 1155 max 209
 dim 2: families 3 nodes 275 max 137
+undecided, branch kept 0
 too big 0 pair test 0 closed 92 difference test 32 smaller 1 limits 0 linear prunings 53 sizes: 0.0s
 == 6 unmatched triples
 dim 1: families 1576 nodes 83968 max 401
 dim 2: families 1286 nodes 313555 max 6375
 dim 3: families 250 nodes 601926 max 25339
 dim 4: families 19 nodes 1222386 max 378782
-too big 0 pair test 0 closed 110452 difference test 94252 smaller 1471 limits 0 linear prunings 165565 sizes: 84.4s
+undecided, branch kept 0
+too big 0 pair test 0 closed 110452 difference test 94252 smaller 1471 limits 0 linear prunings 165565 sizes: 71.8s

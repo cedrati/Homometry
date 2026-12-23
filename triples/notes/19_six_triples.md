@@ -1,7 +1,7 @@
 # At most 6 unmatched triples: 9 points
 
 *Olivier Cedrati, with Claude (Anthropic) and ChatGPT (OpenAI). December 2026.*
-*Status: section 1 is a written proof. Section 2 is a computer search. Neither has been checked by Lean, by a human, or by another AI.*
+*Status: section 1 is a written proof, read by ChatGPT, which found no error. Section 2 is a computer search; ChatGPT read the programs and its objections were tested ([details](../computations/six_triples/README.md)), but nobody has reproduced the search. Nothing here has been checked by Lean or by a human.*
 
 > **Result (computer search).** Let A and B be finite sets of integers with the same distances, not congruent. If at most 6 triples are unmatched, then both sets have 9 points.
 > So **from 10 points up, at least 7 triples are unmatched**. The value 7 is reached for every size ([note 04](04_seven_triples_family.md)).

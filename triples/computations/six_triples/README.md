@@ -33,6 +33,15 @@ g++ -O3 -march=native pairs.cpp -o pairs && ./pairs 3000000 0 1 v < families6.tx
 
 For `control_pairs.py`, build `pairs.cpp` as `pairs40`, with every array size 12 replaced by 40.
 
+## After the audit by ChatGPT
+
+- **`surely()`.** ChatGPT objected that its last step could reject a branch without a proof. That step called `cmp`, which cuts the domain when a comparison is undecided, so it never returned a wrong answer. It was also hard to read. It is now replaced by the version ChatGPT asked for: an undecided branch is kept. The full run gives the same result, and this case never occurs (`undecided, branch kept 0`).
+- **Adjacency of rays in `parity_tree.cpp`.** The cones are given by equalities inside the positive orthant, so the extreme rays are those with minimal support, and the usual combinatorial test is exact. `control_cuts.cpp` compares it with a direct method that tries every pair of rays: 2,373,717 cuts, no difference.
+- **Symmetries in `systems.cpp`.** `control_symmetry.cpp`: 300,400 random relabellings give the same representative, and in 800 cases a full search confirms that the representative is a relabelling of the system. The numbers of systems for 4 and 5 agree with the older program, which tries all relabellings.
+- **Old program.** `iso.cpp` ([small cases](../small_cases/README.md)) uses none of the tests of notes 17 and 19. On 234 random members of the 3,131 families, with diameter at most 32, it finds 9 points or no pair.
+
+ChatGPT found no error in the uniqueness lemma or in the closing rule. It has not run its own program on these cases.
+
 ## Limits
 
 All the programs were written by Claude. The search relies on the ends lemma (checked in Lean), on note 17, and on the closing rule (written proof).

@@ -60,7 +60,7 @@ static void rec(const Cone&c){nodes++;size_t n=c.size();vector<Val> P(2*m),Q(2*m
   if(ch.size()<bs_){bs_=ch.size();best.swap(ch);}}
  if(!any){leaf(c);return;}
  bool any2=false;for(auto&l:best){Cone d=cut(c,l);if(inside(d)){any2=true;rec(d);}}if(!any2)puts("LOST");}
-int main(int ac,char**av){m=6;set<V> S;{FILE*f=fopen("run6/sys6.bin","rb");V z;while(fread(&z,sizeof z,1,f)==1)S.insert(z);}fo=fopen("chk_leaves.txt","w");int n=0,bad=0;
+int main(int ac,char**av){m=6;set<V> S;{FILE*f=fopen("sys6.bin","rb");V z;while(fread(&z,sizeof z,1,f)==1)S.insert(z);}fo=fopen("chk_leaves.txt","w");int n=0,bad=0;
  while(scanf("%d",&X[0])==1){for(int i=1;i<12;i++)scanf("%d",&X[i]);V z;for(int j=0;j<6;j++)scanf("%d",&z[j]);sort(z.begin(),z.end());n++;Can k;if(!S.count(k.run(z))){bad++;puts("SYSTEM NOT IN LIST");continue;}
   Cone c;for(int i=0;i<12;i++){R r{};r[i]=1;c.push_back(r);}for(int j=0;j<6;j++){Val l(c.size());bool p=false,q=false;for(size_t i=0;i<c.size();i++){l[i]=slot(c[i],z[j]>>5&31)+slot(c[i],z[j]&31)-slot(c[i],z[j]>>10);p|=l[i]>0;q|=l[i]<0;}if(p&&q)c=cut(c,l);bs[2*j]=z[j]>>5&31;bs[2*j+1]=z[j]&31;}
   if(!inside(c)){puts("OUT");bad++;continue;}auto b=dims.size();rec(c);} printf("configurations %d not in the list %d distinct leaves %zu\n",n,bad,fams.size());}

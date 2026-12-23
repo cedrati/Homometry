@@ -2,7 +2,7 @@
 
 Olivier Cedrati. AI contributors: Claude (Anthropic) and ChatGPT (OpenAI). Preprint, 23 December 2026. Not peer reviewed.
 
-**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. In an exhaustive computation up to diameter 32, seven is the minimum for n ≥ 10. A further computer search, with no bound on the diameter, gives at least six for n ≥ 10. We conjecture that this holds in general.
+**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. In an exhaustive computation up to diameter 32, seven is the minimum for n ≥ 10. A further computer search, with no bound on the diameter, also gives at least seven for n ≥ 10. This search has not been checked independently, and we state the bound as a conjecture.
 
 ## 1. Notation
 
@@ -148,13 +148,13 @@ The hypothesis on coefficients 0 and 1 is needed: the statement fails for genera
 
 **Ends lemma.** Let A and B be as in Theorem 5, with greatest element N, and let 0 < j < N. If j or N − j belongs to A or to B, then N − j is a side of an unmatched triple, or j = i + i′ with i, i′ > 0, where i and N − i′ both belong to A or both belong to B.
 
-The proof is that of Theorem 5, with “g does not divide N − j” replaced by “N − j is not a side of an unmatched triple”. So the unmatched triples generate all positions, starting from the two ends.
+The proof is that of Theorem 5, with “g does not divide N − j” replaced by “N − j is not a side of an unmatched triple”.
 
-**Third search: exactly 4 or 5 unmatched triples.** This search has no bound on the diameter. The parity lemma and the equality of sides leave 22 isolated configurations, up to scale, and 11 families with two parameters. Every rejected configuration has an exact integer certificate. For each remaining one, all pairs were searched from the two ends, with the ends lemma. Every pair found has 9 points.
+**Third search: 4, 5 or 6 unmatched triples.** This search has no bound on the diameter. The parity lemma and the equality of sides leave 5 families of configurations for 4 triples, 22 for 5 and 3,131 for 6, with 1 to 4 parameters. Every rejected configuration has an exact integer certificate. For each remaining one, all pairs were searched from the two ends, with the ends lemma. Every family was searched to the end, and every pair has 9 points.
 
-**Computational result.** If exactly 4 or 5 triples are unmatched, then n = 9. So for n ≥ 10, at least 6 triples are unmatched.
+**Computational result.** If 4, 5 or 6 triples are unmatched, then n = 9. So for n ≥ 10, at least 7 triples are unmatched.
 
-This result depends on the programs. Two programs agree on the families, but both were written by Claude. Granting it, the bound m ≥ 7 is reduced to one case: excluding exactly 6 unmatched triples for n ≥ 10. The uniqueness of the family is a separate question.
+This result depends on the programs. They were all written by Claude, and no one else has reproduced the search for 6 triples. Notes 17 and 19 of the repository describe them. The uniqueness of the family of Theorem 3 is a separate question, and it is open.
 
 ## 7. Related work
 
