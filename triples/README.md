@@ -23,6 +23,7 @@ flowchart TD
 | [The family with seven](notes/04_seven_triples_family.md) | English | Twins of every size from 10 up that differ in exactly 7 triples |
 | [Dimensions and scale](notes/08_dimensions_and_scale.md) | English | What happens in the plane, on a circle, and an open problem |
 | [The scale lemma](notes/16_scale_lemma.md) | English | A short proof, and a step towards 7 |
+| [Identical ends](notes/17_identical_ends.md) | English | Why 4 or 5 unmatched triples force 9 points |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
 | [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
 | [Bridges](notes/07_bridges_fr.md) | French | Ideas linking triples to other fields, several of them negative |
@@ -46,7 +47,8 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
 | TRI-14 | The conjecture on 7 holds for "separated scales": A = P + MQ, B = P − MQ with M > 2·diam(P). There m = 6 with 9 points, and m ≥ 12 otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |
-| TRI-16 | The 22 isolated configurations with 4 or 5 unmatched triples only occur with 9 points | `COMPUTED` | [small cases](computations/small_cases/README.md) |
+| TRI-16 | With exactly 4 or 5 unmatched triples, the sets have 9 points. So from 10 points up, at least 6 triples are unmatched | `COMPUTED`: computer search, with exact certificates for the rejected cases | note 17, [small cases](computations/small_cases/README.md) |
+| TRI-17 | Identical ends: before the first asymmetry they only contain positions given by the unmatched triples; after it, A − B is fixed | `WRITTEN_PROOF` | note 17 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 
@@ -69,8 +71,8 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 ## Limits, dead ends and corrections
 
-- The conjecture on 7 is open. The cases with 6 or fewer unmatched triples are not settled.
-- The search for 4 and 5 unmatched triples uses a floating-point sign test, so it proves nothing.
+- The conjecture on 7 is open. The case of 6 unmatched triples is not settled.
+- The result for 4 and 5 unmatched triples depends on programs that nobody else has checked.
 - The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
 - An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
 - A proposed coprimality lemma for the scale problem was refuted.
@@ -78,5 +80,6 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 ## Next steps
 
-1. Finish the [two-parameter families](computations/small_cases/README.md) with 4 and 5 unmatched triples: only the region where one gap is very small is left. More computing will not settle it, because the twins can share long identical stretches near their ends. A proof is needed there. Theorem 4 (separated scales) and the full block theorem cover close situations.
-2. Have the main note reviewed by a specialist.
+1. Settle the case of 6 unmatched triples with the same method. The list of configurations is much longer.
+2. Have the result for 4 and 5 checked by a second program, written from scratch.
+3. Have the main note reviewed by a specialist.

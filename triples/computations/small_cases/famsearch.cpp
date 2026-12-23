@@ -23,7 +23,26 @@ static bool slc(P i){ P u=N-i; if(sg(u)<=0) return true; vector<P> cs[2]; vector
   sort(vs.begin(),vs.end()); vs.erase(unique(vs.begin(),vs.end()),vs.end());
   for(P v:vs){ int t=0; bool k=true; for(int s=0;s<2&&k;s++) for(P c:cs[s]){ t+=(s?-1:1)*(at(s,c+v,k)+at(s,c+u-v,k)); if(!k) break; } if(k&&t!=want(u,v)) return false; }
   return true; }
-static vector<P> done;
+
+// Linear test. The slice at N-m reads S_m A + S'_m A* - R_m B - R'_m B* = T_m, where the coefficients only use the
+// positions at distance <= m from the ends. All these equations share the same unknowns A, A*, B, B*, so the system
+// must be consistent; it is evaluated at a random point modulo a prime.
+typedef unsigned long long ull; static const ull MP=(1ull<<61)-1; static ull mm(ull a,ull b){__uint128_t t=(__uint128_t)a*b;ull r=(ull)(t&MP)+(ull)(t>>61);return r>=MP?r-MP:r;}
+static ull pw(ull a,ull e){ull r=1;for(;e;e>>=1,a=mm(a,a))if(e&1)r=mm(r,a);return r;}
+static ull Y[2]={1234567890123456789ull%MP,987654321987654321ull%MP},Yi[2]; static ull ev(P x){ull r=1;for(int h=0;h<2;h++){ll e=h?x.b:x.a;r=mm(r,e>=0?pw(Y[h],e):pw(Yi[h],-e));}return r;}
+typedef array<ull,5> Row; static vector<Row> ech; static vector<int> piv; static ll linp=0;
+static FILE*cert=0; static vector<P> done;
+static void dump(P last){ if(!cert) return; fprintf(cert,"PRUNE cone %lld %lld %lld %lld\n",d1.a,d1.b,d2.a,d2.b); fprintf(cert,"N %lld %lld\nTR",N.a,N.b); for(int s=0;s<2;s++) for(auto&t:tr[s]) fprintf(cert," %d %lld %lld %lld %lld",s?-1:1,t.first.a,t.first.b,t.second.a,t.second.b);
+  for(int s=0;s<2;s++){ fprintf(cert,"\n%c",s?'B':'A'); for(P x:occ[s]) fprintf(cert," %lld %lld",x.a,x.b);} fprintf(cert,"\nM"); for(P x:done) fprintf(cert," %lld %lld",x.a,x.b); fprintf(cert,"\n"); }
+static bool addrow(P i){ Row r{}; P u=N-i; if(sg(u)<=0) return true;
+  for(int s=0;s<2;s++) for(P c:occ[s]) if(cmp(c,i)<=0){ P o=N-(i-c); if(!in(s,o)) continue;
+     ull a=ev(P{0,0}-c),b=ev(P{0,0}-(i-c)); if(s){a=MP-a;b=MP-b;} r[2*s]=(r[2*s]+a)%MP; r[2*s+1]=(r[2*s+1]+b)%MP; }
+  vector<P> vs; for(int s=0;s<2;s++) for(auto&t:tr[s]) for(int h=0;h<2;h++){ P p=h?t.second:t.first,q=h?t.first:t.second; if(cmp(p+q,u)==0) vs.push_back(p); if(cmp(p,u)==0){ vs.push_back(p+q); vs.push_back(P{0,0}-q);} }
+  vector<P> vd; for(P v:vs){ bool f=false; for(P x:vd) if(cmp(x,v)==0) f=true; if(!f) vd.push_back(v); }
+  for(P v:vd){ int w=want(u,v); if(w) r[4]=(r[4]+mm(w>0?w:MP+w,ev(v)))%MP; }
+  for(size_t k=0;k<ech.size();k++){ ull f=r[piv[k]]; if(f) for(int c=0;c<5;c++) r[c]=(r[c]+MP-mm(f,ech[k][c]))%MP; }
+  int c=0; while(c<4&&!r[c]) c++; if(c==4){ if(r[4]){linp++; dump(i); return false;} return true; }
+  ull iv=pw(r[c],MP-2); for(auto&x:r) x=mm(x,iv); ech.push_back(r); piv.push_back(c); return true; }
 static bool checkall(){ for(P i:done) if(!slc(i)) return false; return true; }
 static void fin(){ // exact check of the whole pair
   P k0=K; K=N; vector<P> A[2]; for(int s=0;s<2;s++){ A[s]=occ[s]; sort(A[s].begin(),A[s].end(),[](P x,P y){return cmp(x,y)<0;}); }
@@ -43,17 +62,27 @@ static void rec(){ nodes++; if(nodes>LIM){ throw 1; }
   bool mid=cmp(b+b,N)==0; size_t z0=occ[0].size(),z1=occ[1].size(); done.push_back(b); K=b;
   for(int w=0;w<16;w++){ int p=w&1,q=w>>1&1,r=w>>2&1,s=w>>3&1; if(mid&&(p!=q||r!=s)) continue;
     if(p) occ[0].push_back(b); if(q&&!mid) occ[0].push_back(N-b); if(r) occ[1].push_back(b); if(s&&!mid) occ[1].push_back(N-b);
-    if(checkall()) rec(); occ[0].resize(z0); occ[1].resize(z1); }
+    size_t e0=ech.size(); if(checkall()&&addrow(b)) rec(); ech.resize(e0); piv.resize(e0); occ[0].resize(z0); occ[1].resize(z1); }
   K=K0; done.pop_back(); }
-int main(int ac,char**av){ int maxs=ac>1?atoi(av[1]):2000; if(ac>2) LIM=atoll(av[2]); ofstream R("rays.txt"); string l; int id=0; while(getline(cin,l)){ vector<P> f; for(size_t i=0;i<l.size();i++) if(l[i]=='('){ P p; sscanf(l.c_str()+i,"(%lld %lld",&p.a,&p.b); f.push_back(p); }
+static const ull Z0=1122334455667788991ull%MP;
+// each line of the input: index of the family, then the direction (a,b) of the ray; families are read from the file
+static int raymode(const char*ff){ vector<string> F; {ifstream I(ff); string l; while(getline(I,l)) F.push_back(l);} int id; ll a,b; ll tot=0,mx=0; int lim=0,cnt=0; cert=0; map<int,ll> all;
+  while(cin>>id>>a>>b){ vector<P> f; string&l=F[id-1]; for(size_t i=0;i<l.size();i++) if(l[i]=='('){ P p; sscanf(l.c_str()+i,"(%lld %lld",&p.a,&p.b); f.push_back(p); }
+    m=f.size()/4; tr[0].clear();tr[1].clear(); side.clear(); for(int i=0;i<2*m;i++){ tr[i>=m].push_back({f[2*i],f[2*i+1]}); side.push_back(f[2*i]);side.push_back(f[2*i+1]);side.push_back(f[2*i]+f[2*i+1]); }
+    d1=d2=P{a,b}; for(P x:f) if(sg(x)<=0){printf("BAD RAY\n");return 1;} Y[0]=pw(Z0,a);Y[1]=pw(Z0,b); for(int h=0;h<2;h++) Yi[h]=pw(Y[h],MP-2);
+    nodes=0; found.clear(); done.clear(); ech.clear(); piv.clear(); N=side[0]; for(P s:side) if(cmp(s,N)>0) N=s; for(int s=0;s<2;s++) occ[s]={P{0,0},N}; K=P{0,0}; done={P{0,0}};
+    try{ if(checkall()&&addrow(P{0,0})) rec(); }catch(int){lim++;printf("LIMIT family %d ray (%lld,%lld)\n",id,a,b);} cnt++; tot+=nodes; mx=max(mx,nodes);
+    printf("family %d ray (%lld,%lld) nodes %lld sizes:",id,a,b,nodes); for(auto&x:found){printf(" n=%d(x%lld)",x.first,x.second);all[x.first]+=x.second;} puts(""); }
+  printf("TOTAL rays %d nodes %lld (max %lld) limits %d linear prunings %lld sizes:",cnt,tot,mx,lim,linp); for(auto&x:all) printf(" n=%d(x%lld)",x.first,x.second); puts(""); return 0; }
+int main(int ac,char**av){ for(int h=0;h<2;h++) Yi[h]=pw(Y[h],MP-2); int maxs=ac>1?atoi(av[1]):2000; if(ac>2) LIM=atoll(av[2]); cert=fopen("prunings.txt","w"); if(ac>3) return raymode(av[3]); ofstream R("rays.txt"); string l; int id=0; while(getline(cin,l)){ vector<P> f; for(size_t i=0;i<l.size();i++) if(l[i]=='('){ P p; sscanf(l.c_str()+i,"(%lld %lld",&p.a,&p.b); f.push_back(p); }
     m=f.size()/4; tr[0].clear();tr[1].clear(); side.clear(); for(int i=0;i<2*m;i++){ tr[i>=m].push_back({f[2*i],f[2*i+1]}); side.push_back(f[2*i]);side.push_back(f[2*i+1]);side.push_back(f[2*i]+f[2*i+1]); }
     P c1{1,0},c2{0,1}; bool ch=true; // cone where all gaps are positive
     for(P x:f){ ll a=dot(x,c1),b=dot(x,c2); if(a<=0&&b<=0&&!(a==0&&b==0)&&(a<0||b<0)){ch=false;} if(a<0&&b>0){ P d{-x.b,x.a}; if(d.a<0||d.b<0) d={x.b,-x.a}; c1=d; } else if(b<0&&a>0){ P d{-x.b,x.a}; if(d.a<0||d.b<0) d={x.b,-x.a}; c2=d; } }
     printf("FAMILY %d m=%d cone (%lld,%lld)-(%lld,%lld)%s\n",++id,m,c1.a,c1.b,c2.a,c2.b,ch?"":" EMPTY"); found.clear(); ll tot=0; int cones=0,limit=0; set<P> rays; deque<pair<P,P>> Q{{c1,c2}};
     while(!Q.empty()){ if(cones+(int)Q.size()>maxs){ printf("   STOP: %zu cones left, e.g. (%lld,%lld)-(%lld,%lld)\n",Q.size(),Q[0].first.a,Q[0].first.b,Q[0].second.a,Q[0].second.b); break; }
       auto c=Q.front(); Q.pop_front(); d1=c.first; d2=c.second; nodes=0; for(int s=0;s<2;s++) occ[s].clear(); done.clear(); auto keep=found;
-      try{ N=side[0]; for(P s:side) if(cmp(s,N)>0) N=s; for(int s=0;s<2;s++){occ[s]={P{0,0},N};} K=P{0,0}; done={P{0,0}}; if(checkall()) rec(); cones++; tot+=nodes; }
+      try{ N=side[0]; for(P s:side) if(cmp(s,N)>0) N=s; for(int s=0;s<2;s++){occ[s]={P{0,0},N};} K=P{0,0}; done={P{0,0}}; ech.clear(); piv.clear(); if(checkall()&&addrow(P{0,0})) rec(); cones++; tot+=nodes; }
       catch(Split&s){ found=keep; rays.insert(s.d); Q.push_back({c.first,s.d}); Q.push_back({s.d,c.second}); }
       catch(int){ limit++; printf("   limit in cone (%lld,%lld)-(%lld,%lld)\n",c.first.a,c.first.b,c.second.a,c.second.b); } }
-    printf("   cones %d, split rays %zu, nodes %lld, limits %d, sizes:",cones,rays.size(),tot,limit); for(auto&x:found) printf(" n=%d(x%lld)",x.first,x.second); puts(""); fflush(stdout);
-    for(P d:rays){ ll g=0; vector<ll> v; for(P x:f){ v.push_back(dot(x,d)); g=__gcd(g,llabs(v.back())); } for(int i=0;i<2*m;i++){ if(i==m) R<<" | "; R<<"("<<v[2*i]/g<<","<<v[2*i+1]/g<<")"; } R<<"\n"; } } }
+    printf("   cones %d, split rays %zu, nodes %lld, limits %d, linear prunings %lld, sizes:",cones,rays.size(),tot,limit,linp); for(auto&x:found) printf(" n=%d(x%lld)",x.first,x.second); puts(""); fflush(stdout);
+    for(P d:rays) printf("   ray (%lld,%lld)\n",d.a,d.b); for(P d:rays){ ll g=0; vector<ll> v; for(P x:f){ v.push_back(dot(x,d)); g=__gcd(g,llabs(v.back())); } for(int i=0;i<2*m;i++){ if(i==m) R<<" | "; R<<"("<<v[2*i]/g<<","<<v[2*i+1]/g<<")"; } R<<"\n"; } } }

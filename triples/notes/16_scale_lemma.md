@@ -55,6 +55,7 @@ If the unmatched triples are known up to a common factor, that factor can be div
 
 - **4 unmatched triples:** the three isolated configurations have largest sides 11, 13 and 14. All pairs up to diameter 32 are known, and those with 4 unmatched triples all have 9 points.
 - **5 unmatched triples:** the isolated configurations have sides up to 47. A [dedicated search](../computations/small_cases/README.md) finds pairs for five of them, all with 9 points.
-- **Still open:** the two-parameter families for 4 and 5, and the whole case of 6.
+- **Two-parameter families for 4 and 5:** settled by a computer search in [note 17](17_identical_ends.md), again with 9 points only.
+- **Still open:** the case of 6.
 
-The lists of isolated configurations come from a computation with a floating-point sign test, so these consequences are not yet proofs.
+The lists of configurations come from a computer search. It was redone with an exact certificate for every rejected case. These consequences are computations, not formal proofs.
