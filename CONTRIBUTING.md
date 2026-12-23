@@ -1,6 +1,6 @@
 # Contributing
 
-The most useful things you can send are **a mistake, a counterexample or a missing reference**. Just [open an issue](https://github.com/cedrati/homometrie/issues), in English or French.
+The most useful things you can send are **a mistake, a counterexample or a missing reference**. Just [open an issue](https://github.com/cedrati/Homometry/issues), in English or French.
 
 ## What the status labels mean
 

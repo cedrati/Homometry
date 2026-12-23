@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Cedrati
     given-names: Olivier
-repository-code: "https://github.com/cedrati/homometrie"
+repository-code: "https://github.com/cedrati/Homometry"
 date-released: 2026-12-23
 keywords:
   - homometric sets

@@ -94,7 +94,7 @@ Everything you need for the main result is in English. Older working notes are i
 - **No mathematician has reviewed this work yet.** Lean guarantees the exact statement in the file, nothing more.
 - **We do not claim it is new.** Others have listed homometric sets before, mostly on a circle. We found no earlier work that counts how many triples differ, but a search can miss things. [Our sources](BIBLIOGRAPHY.md).
 - **AI helped a lot.** Olivier Cedrati directed the work. Claude (Anthropic) and ChatGPT (OpenAI) wrote most of the proofs, code and notes, and checked each other.
-- **Found a mistake, a counterexample or a missing reference?** Please [open an issue](https://github.com/cedrati/homometrie/issues). It is the best help you can give.
+- **Found a mistake, a counterexample or a missing reference?** Please [open an issue](https://github.com/cedrati/Homometry/issues). It is the best help you can give.
 
 ## Cite and reuse
 
