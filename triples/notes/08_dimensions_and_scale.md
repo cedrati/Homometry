@@ -39,7 +39,9 @@ Only two triples differ. So knowing the lengths cannot replace knowing the vecto
 
 **Three dimensions of space and one of time.** Part 1 applies to ℝ⁴ if the difference vectors are known. It says nothing if only the Minkowski intervals are known. No physical link is established; this case is **open**.
 
-## 3. The scale problem (open)
+## 3. The scale problem (now solved)
+
+> **Update, 23 December 2026.** The answer is yes: see the [scale lemma](16_scale_lemma.md) for a written proof. The text below records the earlier attempts.
 
 **Question.** If all sides of the unmatched triples are multiples of g, are A and B, up to translation, made of multiples of g?
 

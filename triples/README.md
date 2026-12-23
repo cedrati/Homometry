@@ -22,6 +22,7 @@ flowchart TD
 | [At least four](notes/02_at_least_four.md) | English | The proof step by step, the certificates, and the road to 7 |
 | [The family with seven](notes/04_seven_triples_family.md) | English | Twins of every size from 10 up that differ in exactly 7 triples |
 | [Dimensions and scale](notes/08_dimensions_and_scale.md) | English | What happens in the plane, on a circle, and an open problem |
+| [The scale lemma](notes/16_scale_lemma.md) | English | A short proof, and a step towards 7 |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
 | [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
 | [Bridges](notes/07_bridges_fr.md) | French | Ideas linking triples to other fields, several of them negative |
@@ -42,7 +43,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-8 | If m triples are unmatched, at least m(n−3)/4 quadruples are too | `WRITTEN_PROOF` | note 08 |
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
 | TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked on all pairs up to [diameter 32](computations/extended_search/README.md) (the paper says 29; the search was extended since), and on longer pairs built from one short factor (total length up to 36 to 56, depending on the factor) | main note, [outputs](computations/english_note/facteur2_output.txt) |
-| TRI-11 | Scale problem | `CONJECTURE`; no exception among all pairs up to [diameter 31](computations/extended_search/README.md) | note 08 |
+| TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `WRITTEN_PROOF`; tested on [all pairs up to diameter 31](computations/extended_search/README.md) | note 16 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 
@@ -74,5 +75,5 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 ## Next steps
 
-1. Settle the scale problem for g = 2 when both classes have the same size, using the fact that the coefficients are 0 or 1.
+1. Check the [scale lemma](notes/16_scale_lemma.md) in Lean, then use it to settle the isolated cases with 4 and 5 unmatched triples.
 2. Have the main note reviewed by a specialist.

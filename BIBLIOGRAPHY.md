@@ -29,7 +29,18 @@
 | Jedrzejewski, Johnson, *The Structure of Z-related Sets* ([arXiv](https://arxiv.org/abs/1304.6608)) | Homometric sets on small circles, for music theory |
 | Erickson, Jones, *Homometric subsets of ℤₙ with cardinality 5* ([arXiv](https://arxiv.org/abs/2412.08997)) | All 5-point homometric sets on a circle |
 
-We found no list of this kind that also counts unmatched triples (searches of 22 and 23 December 2026, partly limited to abstracts and excerpts).
+## Recent related work (December 2026)
+
+These are public projects, mostly written with AI tools and not peer reviewed. We read their front pages and searched their texts for our keywords; we did not check their proofs. None of them, as far as we could see, counts how many triples differ between two homometric sets.
+
+| Project | Question |
+| --- | --- |
+| foundanotusedname, [binary-phase-retrieval](https://github.com/foundanotusedname/binary-phase-retrieval), and the follow-up *Three-term sum collisions forced by homometry on integer lattices* ([Zenodo](https://doi.org/10.5281/zenodo.25407227), 19 December 2026) | How many triples inside one set have equal sums? |
+| kanami-strinova, [homometric-rulers](https://github.com/kanami-strinova/homometric-rulers) | Do rulers with the same distances give the same statistical accuracy? |
+| Atlas Lean, [exact turnpike reconstructions](https://github.com/facebookresearch/atlas-lean/pull/51085) (excerpt only) | List all sets with given distances |
+| isaack31, [oeis-lean-proofs](https://github.com/isaack31/oeis-lean-proofs) | Homometric shapes made of unit squares |
+
+We found no list of homometric sets that also counts unmatched triples (searches of 22 and 23 December 2026, partly limited to abstracts and excerpts).
 
 The [main note](triples/notes/01_main_note.md) lists its own references, including the closest recent work we found.
 
