@@ -18,7 +18,7 @@ flowchart TD
 
 | Note | Language | In short |
 | --- | --- | --- |
-| ⭐ [Main note](notes/01_main_note.md) ([PDF](notes/01_main_note.pdf)) | English | The paper: factorization, the bound 4, the family with 7, the conjecture, the scale lemma |
+| ⭐ [Main note](notes/01_main_note.md) ([PDF](notes/01_main_note.pdf)) | English | The paper: factorization, the bound 4, the family with 7 as a tiling, the conjecture, the scale lemma |
 | [At least four](notes/02_at_least_four.md) | English | The proof step by step, the certificates, and the road to 7 |
 | [The family with seven](notes/04_seven_triples_family.md) | English | Twins of every size from 10 up that differ in exactly 7 triples |
 | [Dimensions and scale](notes/08_dimensions_and_scale.md) | English | What happens in the plane, on a circle, and an open problem |

@@ -2,7 +2,7 @@
 
 Olivier Cedrati. AI contributors: Claude (Anthropic) and ChatGPT (OpenAI). Preprint, 23 December 2026. Not peer reviewed.
 
-**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. In an exhaustive computation up to diameter 32, seven is the minimum for n ≥ 10. A further computer search, with no bound on the diameter, also gives at least seven for n ≥ 10. This search has not been checked independently, and we state the bound as a conjecture.
+**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. This family is a tiling by {0, 1, 5} with one gap, which explains why the number seven does not depend on n. In an exhaustive computation up to diameter 32, seven is the minimum for n ≥ 10. A further computer search, with no bound on the diameter, also gives at least seven for n ≥ 10. This search has not been checked independently, and we state the bound as a conjecture.
 
 ## 1. Notation
 
@@ -80,7 +80,21 @@ Then A and B have n points, are homometric, and m(A, B) = 7. The unmatched tripl
 | {4, n − 2} | {7, n − 2} |
 | {4, n + 1} | {8, n − 4} |
 
-The proof is by cancellation of the triples meeting the interval, and it has been checked in Lean 4 for all n ≥ 10.
+The proof is by cancellation of the triples meeting the interval, and it has been checked in Lean 4 for all n ≥ 10. The next statement explains where the family comes from, and why the number 7 does not depend on n.
+
+**Proposition (tiling with one gap).** Put `N(y) = 1 − y^(n−3) + y^n − y^(n+3)`. For every n ≥ 10,
+
+`(1 − y^3) A(y) = (1 + y + y^5) N(y)` and `(1 − y^3) B(y) = (1 + y^4 + y^5) N(y)`.
+
+If n is a multiple of 3, then A is the union of the copies of the tile {0, 1, 5} placed at 0, 3, 6, …, n − 6 and n: the place n − 3 is left empty. B uses the mirror tile {0, 4, 5} at the same places. For the other sizes, `1 + y + y^5 = (1 + y + y^2)(1 − y^2 + y^3)` shows that the tile is still present, divided by a symmetric factor.
+
+**Proof.** The integers from 3 to n − 4 give `(1 − y)(y^3 + … + y^(n−4)) = y^3 − y^(n−3)`. Multiply by 1 + y + y^2, add the other points of A or of B, and expand. ∎
+
+**Why the number 7 does not depend on n.** Let `P = 1 − y^2 + y^3` and `Q = N/(1 − y)`, so that A = PQ, and B = P°Q up to a shift. Put D = (1 − x)(1 − y)(1 − z), with xyz = 1. Reversal changes the sign of D, so ⟨Q⟩ − ⟨Q°⟩ = (⟨N⟩ + ⟨N°⟩)/D. A direct expansion gives ⟨P⟩ − ⟨P°⟩ = −WD, where W is the sum of the six monomials
+
+`x^2 y, x y^2, x/y, y/x, 1/(x y^2), 1/(x^2 y)`.
+
+The factors D cancel. By Theorem 1, the difference between the triples of A and those of B is, up to sign, W(⟨N⟩ + ⟨N°⟩). The polynomial N has four terms for every n. The exponents have the form nu + v, where the coordinates of u are −1, 0 or 1 and those of v are at most 8 in absolute value. So for n ≥ 17 the count is the same for all n. It is 7 for n = 10, …, 17 by direct computation, which gives a second proof that m(A, B) = 7.
 
 ## 5. Separated scales
 
@@ -164,7 +178,7 @@ The triples of a finite subset of the line determine it up to translation when o
 
 ## 8. Verification and use of AI
 
-Theorems 1, 3 and 5 and the ends lemma are formalized in Lean 4. In the formal version of Theorem 5, the sets are assumed to have different triples instead of being non-congruent. For Theorem 2, the formal statement is the following: if two finite sets of integers have the same number of points and the same distances, then either their unoriented triples coincide or at least four triples of A are unmatched. That equal triples imply congruence is the corollary above, also covered by \[3\]. The Lean files use only the standard axioms, without native\_decide and without `sorry`. The remaining arguments are written by hand and have not been checked by an independent human reader. The steps of the second half of the proof of Theorem 4 were also checked by computer on all sets of diameter at most 18; this finite check does not replace the proof. Claude was used for proof development, computation, formalization, literature search and drafting, and ChatGPT for adversarial review. The author takes responsibility for the content.
+Theorems 1, 3 and 5, the ends lemma and the two identities of the tiling proposition are formalized in Lean 4. In the formal version of Theorem 5, the sets are assumed to have different triples instead of being non-congruent. For Theorem 2, the formal statement is the following: if two finite sets of integers have the same number of points and the same distances, then either their unoriented triples coincide or at least four triples of A are unmatched. That equal triples imply congruence is the corollary above, also covered by \[3\]. The Lean files use only the standard axioms, without native\_decide and without `sorry`. The remaining arguments are written by hand and have not been checked by an independent human reader. The steps of the second half of the proof of Theorem 4 were also checked by computer on all sets of diameter at most 18; this finite check does not replace the proof. Claude was used for proof development, computation, formalization, literature search and drafting, and ChatGPT for adversarial review. The author takes responsibility for the content.
 
 ## References
 
