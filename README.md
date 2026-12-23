@@ -59,7 +59,7 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | Twins differ in at least 4 triples | ✅ Proved in Lean |
 | For every size from 10 points up, some twins differ in exactly 7 triples | ✅ Proved in Lean |
 | If all triples match, the sets are the same up to a shift or a flip | 📚 Already known |
-| From 10 points up, twins always differ in at least 7 triples | ❓ **Our conjecture, not proved.** Our computer search found no exception up to length 29 |
+| From 10 points up, twins always differ in at least 7 triples | ❓ **Our conjecture, not proved.** No exception among all pairs up to length 29, nor among longer pairs of a special form, up to length 56 |
 
 **Want a challenge?** Prove that last line, or break it.
 

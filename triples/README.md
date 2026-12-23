@@ -41,7 +41,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-7 | TRI-3 holds in any dimension when the difference *vectors* agree | `WRITTEN_PROOF` | note 08 |
 | TRI-8 | If m triples are unmatched, at least m(n−3)/4 quadruples are too | `WRITTEN_PROOF` | note 08 |
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
-| TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked up to diameter 29 | main note |
+| TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked on all pairs up to diameter 29, and on longer pairs built from one short factor (total length up to 36 to 56, depending on the factor) | main note, [outputs](computations/english_note/facteur2_output.txt) |
 | TRI-11 | Scale problem | `CONJECTURE`; no exception in 26,209 pairs | note 08 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
