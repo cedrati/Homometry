@@ -61,9 +61,22 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | If all triples match, the sets are the same up to a shift or a flip | 📚 Already known |
 | If the unmatched triples are all multiples of one number, so are the twins ([scale lemma](triples/notes/16_scale_lemma.md)) | ✅ Proved in Lean |
 | From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, not a proof yet.** No one else has reproduced it |
+| This family is a tiling with one gap, for every size | ✅ Proved in Lean |
 | From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
 
 **Want a challenge?** Check the search with your own program, or prove the last line. Or break them.
+
+## A family that always stops at 7
+
+From 10 points up, there are twins of every size that differ in **exactly 7** triples. Ten points or a billion, the count never moves. Why?
+
+**Because they are a tiling with one gap.** Take the tile {0, 1, 5}. Place a copy every 3 steps, and leave the second to last place empty:
+
+```text
+{0, 1, 5} + {0, 3, 6, _, 12}  =  0 1 3 4 5 6 7 8 11 12 13 17
+```
+
+Its twin uses the mirror tile {0, 4, 5}. The copies fit together and fill the middle, so only the ends can tell the twins apart. When the size is not a multiple of 3, the same tile is there, but hidden. [Read why it gives 7](triples/notes/20_why_seven.md).
 
 ## How the proof works
 
@@ -102,3 +115,5 @@ Everything you need for the main result is in English. Older working notes are i
 **Keywords:** homometric sets · Z-related sets · turnpike problem · phase retrieval · triple correlation · 3-deck · combinatorics · discrete geometry · Lean 4 · Mathlib · formal verification · AI-assisted research
 
 By **Olivier Cedrati**, 2026. See [`CITATION.cff`](CITATION.cff). Code and Lean proofs: [Apache 2.0](LICENSE). Text and data: [CC BY 4.0](LICENSE-TEXT.md).
+
+**Contact:** Olivier Cedrati, [olivier@cedrati.fr](mailto:olivier@cedrati.fr)
