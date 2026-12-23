@@ -19,6 +19,7 @@ This takes about 2 seconds and should accept the certificates for 2 and 3 unmatc
 | --- | --- |
 | `certificates/` | 2 and 3 unmatched triples are impossible: generator, two certificates, checker |
 | `english_note/` | Computations for the main note; `run_all.sh` reruns them |
+| [`extended_search/`](extended_search/README.md) | All pairs up to diameter 32: no exception to the conjecture on 7 |
 | `m4_m5/` | Exploration of 4 and 5 unmatched triples, and all pairs up to diameter 27 |
 | `circle_and_strings/` | Sets on a circle (6 to 22 positions) and binary strings |
 | `mod9/` | Quadruples modulo 9: a negative result |
