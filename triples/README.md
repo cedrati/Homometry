@@ -26,6 +26,7 @@ flowchart TD
 | [Identical ends](notes/17_identical_ends.md) | English | Why 4 or 5 unmatched triples force 9 points |
 | [Six triples](notes/19_six_triples.md) | English | The computer search that gives at least 7 from 10 points up |
 | [Three-point factors](notes/18_three_point_factors.md) | English | Why pairs with 4 to 6 unmatched triples are made of two factors with three points |
+| [Why seven?](notes/20_why_seven.md) | English | Hypotheses: the family as a tiling with one gap |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
 | [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
 | [Bridges](notes/07_bridges_fr.md) | French | Ideas linking triples to other fields, several of them negative |
@@ -89,5 +90,5 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Next steps
 
 1. Have the search for 4, 5 and 6 unmatched triples checked by a program written by someone else.
-2. Settle whether the family with exactly 7 is unique.
+2. Settle whether the family with exactly 7 is unique. [Note 20](notes/20_why_seven.md) suggests a way.
 3. Have the main note reviewed by a specialist.
