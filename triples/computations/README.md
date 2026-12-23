@@ -1,0 +1,28 @@
+# Programs and certificates
+
+These programs support the notes. A finite computation is not a general proof.
+
+## Check the certificates
+
+In a copy of `certificates/`:
+
+```bash
+gunzip arbre_m3.json.gz
+python3 verifie.py
+```
+
+This takes about 2 seconds and should accept the certificates for 2 and 3 unmatched triples. The case of 3 covers 7,560 systems in 219 classes; the first certificate has 2,141 nodes and the second 88,626. `falsifie.py` checks that damaged certificates are rejected.
+
+## Folders
+
+| Folder | Contents |
+| --- | --- |
+| `certificates/` | 2 and 3 unmatched triples are impossible: generator, two certificates, checker |
+| `english_note/` | Computations for the main note; `run_all.sh` reruns them |
+| `m4_m5/` | Exploration of 4 and 5 unmatched triples, and all pairs up to diameter 27 |
+| `circle_and_strings/` | Sets on a circle (6 to 22 positions) and binary strings |
+| `mod9/` | Quadruples modulo 9: a negative result |
+| `scale/` | Polynomial counterexamples to the scale problem, and the plane test (`plan.py`) |
+| `loop_audit/` | Checks for notes 05 and 06 |
+
+Comments inside the programs are mostly in French. Two working scripts mentioned in older notes, `temoins.py` and `seuil.py`, are not included.

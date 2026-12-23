@@ -1,33 +1,33 @@
-# Consolidation homométrie — 19 décembre 2026
+# How twins bend and deform
 
-Ce dossier rassemble en un point canonique les travaux des PR #27, #37–#39 et #42–#44, avec leurs contrôles de consolidation initialement livrés dans la PR #45.
+A study of 90 pairs of homometric sets. When two sets have the same distances, can you move their points a little and keep it that way? In how many directions? What happens where several families of twins meet?
 
-## Parcours de lecture
+**These are working documents in French, not reviewed by a human.**
 
-1. [Rapport de consolidation](RAPPORT_CONSOLIDATION.md) — résultats, corrections et limites en synthèse.
-2. [Note scientifique](NOTE_CONSOLIDATION_HOMOMETRIE.md) — définitions, espaces, branches, schéma local et corpus.
-3. [Graphe de dépendances](GRAPHE_DEPENDANCES.md) — dépendances entre énoncés, hypothèses et calculs.
-4. [Audit des moteurs](AUDIT_MOTEURS.md) — indépendance réelle et limites des contrôles.
-5. [Ce qui pourrait être faux](CE_QUI_POURRAIT_ETRE_FAUX.md) — objections et réfutations prioritaires.
-6. [Questions de relecture extérieure](QUESTIONS_RELECTURE_EXTERIEURE.md) — points à soumettre à un spécialiste.
-7. [Reproduction](REPRODUIRE.sh) et [résultats de reproduction](RESULTATS_REPRODUCTION.md).
+## Where to start
 
-## Statut épistémique
+1. [Report](RAPPORT_CONSOLIDATION.md): results, corrections and limits in brief
+2. [Scientific note](NOTE_CONSOLIDATION_HOMOMETRIE.md): definitions, spaces, branches, local structure and data
+3. [Dependency graph](GRAPHE_DEPENDANCES.md): which statement relies on which
+4. [What could be wrong](CE_QUI_POURRAIT_ETRE_FAUX.md): the weakest points, listed first
+5. [Questions for an outside reader](QUESTIONS_RELECTURE_EXTERIEURE.md)
+6. [Audit of the programs](AUDIT_MOTEURS.md)
+7. [How to reproduce](REPRODUIRE.sh) and [results of the reproduction](RESULTATS_REPRODUCTION.md)
 
-- Les énoncés [D] sont des preuves proposées par IA, non relues par un mathématicien humain.
-- Les résultats [Calc] sont limités aux corpus et domaines explicitement indiqués.
-- Les conjectures et questions ouvertes restent telles quelles.
-- La reproduction établit la reproductibilité, non la validité mathématique.
-- La consolidation signale une correction importante : la PR #44 affirmait l'absence de composantes immergées ; Singular en trouve 25 dans les corpus étudiés.
+## How far to trust it
 
-## Analyses ajoutées
+- Statements marked **[D]** are proofs proposed by AI. No mathematician has reviewed them.
+- Results marked **[Calc]** hold only for the data and ranges given.
+- Reproducing a computation shows that it can be repeated, not that the mathematics is right.
+- One earlier claim was wrong and is corrected here: embedded components do exist. Singular finds 25 of them in the cases studied.
 
-- [Dépendances minimales par triplets](AUDIT_DEPENDANCES_TRIPLES_V1.0.md) — protocole exact sur les 90 cas et ses 1 396 triplets positifs.
-- [Décomposition D4](DECOMPOSITION_D4_TRIPLETS_INTERCLASSES_V1.0.md) — classification de ces 1 396 triplets.
-- [Obstructions et multiplicités](PISTE_EXP-LG-01_obstructions_multiplicites_piccard.md) — piste, non validée.
+## Later analyses
 
-Ces analyses se rejouent avec `python-flint`, dans l'ordre : `analyse_supports_certificats.py`, `test_necessite_interclasse.py`, `test_necessite_interclasse_groupes.py`, `preflight_triplets_interclasses.py`, `test_necessite_interclasse_triplets.py`, `analyse_quotients_triplets_interclasses.py`, puis `analyse_decomposition_D4_triplets.py`. Compter environ deux heures. Les résultats complets sont dans [`resultats_dependances/`](resultats_dependances/README.md). La première étape a été rejouée le 23 décembre 2026 : empreinte identique à celle d'origine.
+- [Minimal dependencies by triples](AUDIT_DEPENDANCES_TRIPLES_V1.0.md): exact protocol on the 90 cases, with 1,396 positive triples
+- [D4 decomposition](DECOMPOSITION_D4_TRIPLETS_INTERCLASSES_V1.0.md): classification of these 1,396 triples
+- [Obstructions and multiplicities](PISTE_EXP-LG-01_obstructions_multiplicites_piccard.md): an idea, not validated
+- [Complete results](resultats_dependances/README.md)
 
-## Provenance et intégrité
+To rerun them you need `python-flint` and about two hours. Run in order: `analyse_supports_certificats.py`, `test_necessite_interclasse.py`, `test_necessite_interclasse_groupes.py`, `preflight_triplets_interclasses.py`, `test_necessite_interclasse_triplets.py`, `analyse_quotients_triplets_interclasses.py`, `analyse_decomposition_D4_triplets.py`. The first step was rerun on 23 December 2026 and gave an identical file.
 
-Les fichiers viennent d'un dépôt de travail privé ; les numéros de PR y renvoient. `EMPREINTES_SHA256.txt` couvre les fichiers de la consolidation d'origine. Les analyses `ANALYSE_*` ont été ajoutées ensuite.
+`EMPREINTES_SHA256.txt` covers the files of the original study. The `ANALYSE_*` files were added later.

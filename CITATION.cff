@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-title: "Homométrie : notes, preuves Lean et certificats"
-message: "Si vous utilisez ce travail, merci de le citer ainsi."
+title: "Homometry: notes, Lean proofs and certificates on sets with the same distances"
+message: "If you use this work, please cite it as below."
 type: software
 authors:
   - family-names: Cedrati

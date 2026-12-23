@@ -7,12 +7,18 @@
 \theoremstyle{remark}\newtheorem{remark}[theorem]{Remarque}
 \newcommand{\Z}{\mathbb{Z}}\newcommand{\F}{\mathbb{F}}\newcommand{\Q}{\mathbb{Q}}
 \title{Ensembles homométriques de sept points dans $\Z/p\Z$ :\\ comptage, premiers exceptionnels et reformulation circulaire\\[2mm]\large Prépublication de travail --- statuts épistémiques explicites}
-\author{Projet \texttt{cedrati/maths}\\ Rédaction et calculs : Claude (Anthropic), sous la direction d'Olivier}
-\date{19 décembre 2026 (version 0.2, non revue par les pairs)}
+\author{Olivier Cedrati\\ Rédaction et calculs : Claude (Anthropic)}
+\date{19 décembre 2026 (version 0.2.1, non revue par les pairs)}
 \begin{document}\maketitle
 \begin{abstract}
 Deux parties de $\Z/n\Z$ sont homométriques si elles ont le même multiensemble de différences. Pour $n=p$ premier, nous étudions les paires homométriques non triviales de cardinal $k\le 7$ en distinguant celles qui sont réductions modulo $p$ de paires homométriques de $\Z$ (\emph{relevables}) des autres (\emph{exceptionnelles}). Pour $k=6$, nous reproduisons indépendamment le résultat de Bown (2026) : les premiers exceptionnels sont $17,19,23,31$. Pour $k=7$, nous obtenons par recensement exhaustif ($17\le p\le 179$) la liste $\{19,29,31,37,41,43,47\}$, une classification complète de la sous-famille stable par un multiplicateur d'ordre~$3$ (exceptions $19,31,43$), et la formule $P_7(p)=\tfrac{(p-1)(p-3)}{4}+E_7(p)$ pour le nombre de paires, où le terme principal se décompose en $\tfrac{(p-1)(p-13)}{4}$ (une famille à deux paramètres, d'origine Rosenblatt--Seymour) et $\tfrac{5(p-1)}{2}$ (cinq configurations sporadiques de $\Z$, déjà listées sans preuve par W.~D.~Smith en 2011). Nous reformulons les premiers exceptionnels comme dénominateurs de points rationnels isolés de la variété d'homométrie du cercle. Les énoncés sont étiquetés : \textbf{[Th]} démontré dans la littérature, \textbf{[D]} démontré ici (élémentaire), \textbf{[D-cand]} preuve candidate non auditée, \textbf{[Calc]} calcul exhaustif reproductible, \textbf{[Conj]} conjecture. \emph{Aucune nouveauté n'est revendiquée au-delà de ce que la comparaison bibliographique du \S1 permet.}
 \end{abstract}
+
+\begin{center}\textbf{English abstract}\end{center}
+\begin{quote}\small
+Two subsets of $\Z/n\Z$ are homometric if they have the same multiset of differences. For prime $n=p$ we study non-trivial homometric pairs of size $k\le 7$, separating those that are reductions of homometric pairs of integers (\emph{liftable}) from the others (\emph{exceptional}). For $k=6$ we independently reproduce Bown's result (2026): the exceptional primes are $17,19,23,31$. For $k=7$, an exhaustive census for $17\le p\le 179$ gives the list $\{19,29,31,37,41,43,47\}$. We also give a classification of the subfamily stable under a multiplier of order~$3$, and a formula for the number of pairs. Statements carry a status label; proofs are not peer reviewed and no novelty is claimed beyond the comparison made in \S1.
+\end{quote}
+
 
 \section{Contexte et antériorités}
 Le problème de l'homométrie (récupération de phase discrète, problème du «~beltway~», relation Z en théorie musicale) remonte à Patterson. Pour $\Z/n\Z$ : $k\le 3$ trivial ; $k=4$ : paires non triviales seulement pour $4\mid n$ ou $13\mid n$ (Rosenblatt 1984, paire de mod 13 attribuée à Edgar) ; $k=5$ : classification complète (Erickson--Jones, arXiv:2412.08997), sans paire non triviale pour $n$ premier ; $k=6$ : problème ouvert 5.2 d'Erickson--Jones.
@@ -76,7 +82,7 @@ $k$ & premiers exceptionnels ($p$ premier) & borne prouvée & statut\\\midrule
 \textbf{Observations [Conj].} (a) \emph{Rigidité} : pour toutes les paires exceptionnelles connues ($k=4,6,7$), chaque appariement est rigide sur $\Q$ et son rang baisse d'exactement 1 modulo $p$, le dernier facteur invariant valant $p$ (une fois $2p$). (b) \emph{Intervalle} : pour $k=7$ les exceptions sont tous les premiers de 29 à 47 plus 19 ; pour $k=6$ tous les premiers de 17 à 31 sauf 29.
 
 \section{Méthodes et reproductibilité}
-Balayage en C (normalisation $\{0,1\}\subset A,B$ par multiplicateur commun et translations séparées ; hachage des multiensembles de distances ; passes multiples), validé contre l'énumération directe pour $p\le 31$ ($k=6$) et $p\le 23$ ($k=7$) ; test de relèvement exact par deux implémentations (noyau entier saturé et forme de Smith, PARI/GP), sans aucun désaccord. Les comptages $k=6$ concordent avec Jedrzejewski--Johnson (2013) et Bown (2026). Codes et sorties : dépôt \texttt{cedrati/maths}, branche \texttt{claude/homometrie-cyclotomique}, dossiers \texttt{audit-releve/} et \texttt{k7/}.
+Balayage en C (normalisation $\{0,1\}\subset A,B$ par multiplicateur commun et translations séparées ; hachage des multiensembles de distances ; passes multiples), validé contre l'énumération directe pour $p\le 31$ ($k=6$) et $p\le 23$ ($k=7$) ; test de relèvement exact par deux implémentations (noyau entier saturé et forme de Smith, PARI/GP), sans aucun désaccord. Les comptages $k=6$ concordent avec Jedrzejewski--Johnson (2013) et Bown (2026). Codes et sorties : dépôt \texttt{cedrati/homometrie}, dossiers \texttt{audit-releve/} et \texttt{k7/}.
 
 \section{Questions ouvertes}
 (1) Démontrer la classification de Smith à 7 points (analogue du théorème I de Bown), d'où $P_7$. (2) Fermer $181\le p\le 431$ pour les paires non symétriques, par énumération des types rigides sur le cercle. (3) Expliquer l'ensemble $\{19,29,\dots,47\}$ et la structure «~en intervalle~». (4) $k=8$ : le recensement brut devient coûteux (nombre d'appariements à tester), une méthode circulaire semble nécessaire.

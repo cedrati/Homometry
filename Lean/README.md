@@ -1,14 +1,19 @@
-# Autres formalisations
+# More formal proofs
 
-Modules liés au « Lemme N » de la [consolidation](../consolidation/README.md). La preuve du résultat principal est dans [`triplets/lean/`](../triplets/lean/README.md).
+These modules support the "Lemma N" of the [deformation study](../consolidation/README.md). The proof of the main result is in [`triples/lean/`](../triples/lean/README.md).
 
-| Module | Portée |
+| Module | What it covers |
 | --- | --- |
-| `Newton` | Cœur algébrique : deux paires de même somme |
-| `MultisetCancellation` | Retrait d'une partie commune entre deux multiensembles |
-| `SignatureBridge` | Lien avec les signatures des classes de longueurs |
-| `LaurentFoundation` | Opérations sur les exposants ; première étape seulement |
+| `Newton` | Algebraic core: two pairs with the same sum |
+| `MultisetCancellation` | Removing the common part of two multisets |
+| `SignatureBridge` | Link with the signatures of the length classes |
+| `LaurentFoundation` | Operations on exponents; a first step only |
 
-`claims.json` donne l'énoncé exact et la portée de huit résultats des trois premiers modules. La bibliothèque entière a été compilée le 21 décembre 2026 dans l'ancien dépôt de travail, et le type et les axiomes de ces huit résultats y ont été contrôlés. Le [rapport et le journal](validation-2026-12-21/) sont joints. **Le Lemme N complet n'est pas formalisé.**
+`claims.json` gives the exact statement and scope of eight results from the first three modules. The whole library was compiled on 21 December 2026, and the types and axioms of these eight results were checked; see the [report and log](validation-2026-12-21/). It has not been recompiled since it was copied here. **The full Lemma N is not formalized.**
 
-Compilation : `lake exe cache get`, puis `lake build`, à la racine (Lean 4.37.0). Ces modules n'ont pas été recompilés depuis leur copie ici.
+To build, from the root of the repository, with Lean 4.37.0:
+
+```bash
+lake exe cache get
+lake build
+```

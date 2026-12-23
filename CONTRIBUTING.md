@@ -1,24 +1,26 @@
-# Statuts et contributions
+# Contributing
 
-## Statuts
+The most useful things you can send are **a mistake, a counterexample or a missing reference**. Just [open an issue](https://github.com/cedrati/homometrie/issues), in English or French.
 
-| Statut | Sens |
-| --- | --- |
-| `PISTE` | Idée à préciser |
-| `CONJECTURE` | Énoncé précis, sans preuve |
-| `EXPERIMENTAL` | Calcul ou observation, dans un domaine indiqué |
-| `PREUVE_ECRITE` | Preuve rédigée, non vérifiée en Lean |
-| `LEAN_VERIFIE` | Énoncé exact du fichier accepté par Lean, sans `sorry` ni axiome ajouté |
-| `CONNU` | Résultat déjà publié, source citée |
-| `REFUTE` | Contre-exemple ou erreur trouvée |
+## What the status labels mean
 
-Un calcul fini ne prouve pas un énoncé général. Lean garantit l'énoncé formalisé, pas une phrase plus large ni la nouveauté.
+| Label | French label in older notes | Meaning |
+| --- | --- | --- |
+| `LEAN_VERIFIED` | `LEAN_VERIFIE` | Lean accepts the exact statement in the file, with no `sorry` and no added axiom |
+| `WRITTEN_PROOF` | `PREUVE_ECRITE` | A proof is written down but not checked in Lean |
+| `KNOWN` | `CONNU` | Already published; the source is cited |
+| `COMPUTED` | `EXPERIMENTAL` | A calculation, valid only for the range given |
+| `CONJECTURE` | `CONJECTURE` | A precise statement with no proof |
+| `IDEA` | `PISTE` | Something to explore |
+| `REFUTED` | `REFUTE` | A counterexample or an error was found |
 
-## Proposer une correction
+A finite computation never proves a general statement. Lean guarantees the formal statement, not a broader sentence about it, and not that the result is new.
 
-- **Erreur, contre-exemple ou référence manquante :** ouvrez une *issue*. C'est l'aide la plus utile.
-- **Nouveau résultat :** indiquez l'énoncé, son statut, ses limites et la façon de le vérifier.
-- **Preuve Lean :** elle doit compiler en local, avec les versions de Lean et de Mathlib indiquées. Il n'y a pas de contrôle automatique.
-- **Usage d'une IA :** signalez-le. L'avis d'une IA n'est pas une preuve.
+## Sending a result
 
-Les erreurs corrigées et les résultats négatifs restent documentés. Olivier Cedrati décide des fusions.
+- **State it precisely**, with its label and its limits.
+- **Say how to check it**: files, versions and commands.
+- **Lean proofs** must compile locally with the versions given. There is no automatic check on this repository.
+- **If you used AI, say so.** An AI's opinion is not a proof.
+
+Negative results and corrected errors stay documented. Olivier Cedrati decides what is merged.

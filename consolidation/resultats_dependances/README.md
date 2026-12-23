@@ -1,7 +1,7 @@
-# Résultats des dépendances minimales
+# Results on minimal dependencies
 
-Sorties complètes des analyses exactes sur les 90 cas, calculées le 21 décembre 2026 (run 50804897920 de l'ancien dépôt). Calcul fini : `EXPERIMENTAL`.
+Complete output of the exact analyses of the 90 cases, computed on 21 December 2026. This is a finite computation: `COMPUTED`.
 
-- Les `.md` résument chaque étape ; les `.json.gz` contiennent le détail.
-- `decomposition-D4.json.gz` a été recalculé le 23 décembre 2026 à partir des autres fichiers.
-- Avant compression, `interclass-quotient-geometry.json` et `certificate-support-detail.json` ont les empreintes SHA-256 citées dans la [décomposition D4](../DECOMPOSITION_D4_TRIPLETS_INTERCLASSES_V1.0.md).
+- The `.md` files summarize each step; the `.json.gz` files hold the details.
+- `decomposition-D4.json.gz` was recomputed on 23 December 2026 from the other files.
+- Uncompressed, `interclass-quotient-geometry.json` and `certificate-support-detail.json` have the SHA-256 fingerprints quoted in the [D4 decomposition](../DECOMPOSITION_D4_TRIPLETS_INTERCLASSES_V1.0.md).

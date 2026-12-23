@@ -1,67 +1,100 @@
-# Homométrie
+<p align="center">
+  <img src="assets/twins.svg" alt="Two clock faces with points at 0, 1, 4, 6 and at 0, 1, 3, 7. The shapes differ, but both contain each distance from 1 to 6 exactly once." width="820">
+</p>
 
-**Deux objets différents peuvent-ils avoir exactement les mêmes distances ?** Oui. On les appelle *homométriques*. Ce dépôt étudie ce qui permet alors de les distinguer.
+<h1 align="center">Homometry</h1>
 
-Auteur : **Olivier Cedrati**, avec l'aide d'assistants IA (Claude d'Anthropic, ChatGPT d'OpenAI).
+<p align="center"><b>What can you rebuild when all you know is the distances?</b></p>
 
-> **English summary.** Notes, Lean 4 proofs, certificates and exact computations on homometric sets: point sets that share all pairwise distances without being congruent. Main result, checked in Lean 4 / Mathlib: two finite integer sets of the same size with the same distances either have the same triples, or at least four triples of one are missing from the other; the bound is attained at 9 points. Start with the [English note](triplets/notes/01_NOTE_ANGLAISE_homometric_few_triples.md) ([PDF](triplets/notes/01_NOTE_ANGLAISE_homometric_few_triples.pdf)). AI-assisted work, not yet peer reviewed.
+<p align="center">
+  <a href="triples/README.md">The main result</a> ·
+  <a href="triples/notes/01_main_note.pdf">Read the paper (PDF)</a> ·
+  <a href="triples/lean/README.md">Lean proofs</a> ·
+  <a href="#try-it-in-10-seconds">Try it</a>
+</p>
 
-## Le résultat principal
+---
 
-Deux ensembles d'entiers de même taille et de mêmes distances ont **les mêmes triplets, ou au moins 4 triplets de différence**.
+Pick some points. Write down every distance between them, then throw the points away. Can you get them back?
+
+**Not always.** Some sets are *homometric*: they have exactly the same distances, yet different shapes. Think of them as twins. This matters wherever only distances can be measured. In crystallography, for example, X-ray intensities reveal the differences between atom positions, not the positions themselves.
+
+This repository asks: **how much more do you need to see to tell the twins apart?**
+
+## The answer: look at three points at a time
+
+Instead of pairs, compare **triples**: patterns of three points, such as "a gap of 1, then a gap of 5". The order of the two gaps does not matter.
+
+> **Theorem.** Take two sets of whole numbers with the same size and the same distances. Either all their triples match, or **at least 4** triples of one set are missing from the other.
+
+If all the triples match, the two sets are the same up to a shift or a flip. So twins always give themselves away at least four times. And you cannot do better than 4:
+
+<p align="center">
+  <img src="assets/record_pair.svg" alt="Two sets of nine points with the same 36 distances. Of their 84 triples, only four differ." width="820">
+</p>
+
+The theorem is checked by the [Lean 4](https://lean-lang.org) proof assistant, with no gaps and no added axioms.
+
+## Try it in 10 seconds
+
+```bash
+python3 demo.py
+```
+
+```text
+A  ● ● ● ● ● · ● ● ● · · ●
+B  ● ● · · ● ● ● ● ● ● · ●
+
+Same shape, even after a flip?  False
+Same distances?                 True
+Triples that differ:            4 out of 84
+```
+
+Change the points in [`demo.py`](demo.py) and hunt for your own twins.
+
+## What we know, and what we don't
+
+| Statement | Status |
+| --- | --- |
+| Twins differ in at least 4 triples | ✅ Proved in Lean |
+| For every size from 10 points up, some twins differ in exactly 7 triples | ✅ Proved in Lean |
+| If all triples match, the sets are the same up to a shift or a flip | 📚 Already known |
+| From 10 points up, twins always differ in at least 7 triples | ❓ **Open.** True for every pair of length up to 29 |
+
+**Want a challenge?** Prove that last line, or break it.
+
+## How the proof works
 
 ```mermaid
 flowchart TD
-    A["Mêmes distances"] --> B["Même objet ?"]
-    B -->|"pas toujours"| C["Comparer les triplets"]
-    C --> D["Mêmes triplets : même objet"]
-    C --> E["Sinon : au moins 4 différents"]
-    E -.-> F["Dès 10 points : au moins 7 ? (ouvert)"]
+    A["Same distances"] --> B["Cancel the triples<br/>that match"]
+    B --> C["A parity rule limits<br/>what can be left"]
+    C --> D["1, 2 or 3 left over?<br/>Impossible"]
+    D --> E["So 0,<br/>or at least 4"]
 ```
 
-| Énoncé | Statut |
+The case of 3 leftover triples splits into 7,560 systems of equations. A certificate rules out every one of them, and Lean checks it line by line. The [step-by-step note](triples/notes/02_at_least_four.md) tells the full story.
+
+## Explore
+
+| Folder | What's inside |
 | --- | --- |
-| Mêmes triplets, ou au moins 4 différents | `LEAN_VERIFIE` |
-| Une famille avec exactement 7 triplets différents, pour tout n ≥ 10 | `LEAN_VERIFIE` |
-| Mêmes triplets : mêmes ensembles, à déplacement et symétrie près | `CONNU` |
-| Dès 10 points, au moins 7 triplets différents | `CONJECTURE` |
+| ⭐ [`triples/`](triples/README.md) | **Start here.** The main result: notes, Lean proofs, certificates |
+| 🕐 [`contributions/`](contributions/README.md) | Twins on a circle, 7-point sets and other studies |
+| 🔬 [`consolidation/`](consolidation/README.md) | How twins bend and deform: a study of 90 pairs |
+| 📐 [`Lean/`](Lean/README.md) | More formal proofs |
+| 📎 [`appendix/`](appendix/README.md) | Side topics: finite fields, semifields |
+| 📖 [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md) | Sources |
 
-Les statuts sont définis dans [CONTRIBUTING.md](CONTRIBUTING.md).
+Everything you need for the main result is in English. Older working notes are in French.
 
-## Aussi : les ensembles à 7 points
+## Please read this too
 
-Une [prépublication de travail](contributions/claude/Homometrie-cyclotomique/prepublication/homometrie7.pdf) étudie les ensembles à 7 points sur un cercle à p positions, p premier.
+- **No mathematician has reviewed this work yet.** Lean guarantees the exact statement in the file, nothing more.
+- **We do not claim it is new.** We searched and did not find the main results elsewhere, but a search can miss things.
+- **AI helped a lot.** Olivier Cedrati directed the work. Claude (Anthropic) and ChatGPT (OpenAI) wrote most of the proofs, code and notes, and checked each other.
+- **Found a mistake, a counterexample or a missing reference?** Please [open an issue](https://github.com/cedrati/homometrie/issues). It is the best help you can give.
 
-| Énoncé | Statut |
-| --- | --- |
-| Pour p de 17 à 179, des paires qui ne viennent pas des entiers n'existent que pour p = 19, 29, 31, 37, 41, 43 et 47 | `EXPERIMENTAL`, énumération complète |
-| Même liste pour tous les p | `CONJECTURE` |
-| Sur les entiers, 1 035 paires à 7 points jusqu'au diamètre 112 : une famille et cinq cas isolés | `EXPERIMENTAL` ; concorde avec une liste publiée sans preuve par W. D. Smith en 2011 |
+## Cite and reuse
 
-## Contenu
-
-| Dossier | Ce qu'on y trouve |
-| --- | --- |
-| [`triplets/`](triplets/README.md) | **Le résultat principal** : notes, preuves Lean, certificats |
-| [`consolidation/`](consolidation/README.md) | Corpus de paires, branches, rigidité, singularités |
-| [`contributions/`](contributions/README.md) | Rapports, scripts et sorties d'origine |
-| [`Lean/`](Lean/README.md) | Autres formalisations |
-| [`annexes/`](annexes/README.md) | Sujets voisins : corps finis, semicorps |
-| [`BIBLIOGRAPHIE.md`](BIBLIOGRAPHIE.md) | Sources |
-
-## Vérifier soi-même
-
-- **Certificats** (Python, quelques secondes) : [mode d'emploi](triplets/calculs/README.md)
-- **Preuves Lean** (Lean 4.37.0, Mathlib) : [mode d'emploi](triplets/lean/README.md)
-- **Intégrité des fichiers** : `sha256sum -c SHA256SUMS`
-
-## Ce qu'il faut savoir
-
-- **Aucune relecture par un mathématicien n'a encore eu lieu.** Remarques et contre-exemples sont bienvenus : ouvrez une *issue*.
-- **La nouveauté n'est pas confirmée.** Nos recherches n'ont pas retrouvé les énoncés principaux ailleurs, ce qui ne suffit pas à conclure.
-- **`consolidation/`, `contributions/` et `annexes/` sont des documents de travail.** « Démontré » peut y désigner une preuve écrite, non vérifiée en Lean.
-- **Numéros de PR.** Ceux cités dans les notes renvoient à un ancien dépôt de travail privé.
-
-## Citer et réutiliser
-
-Métadonnées dans [CITATION.cff](CITATION.cff). Code et preuves Lean : [Apache 2.0](LICENSE). Textes et données : [CC BY 4.0](LICENSE-TEXTES.md).
+By **Olivier Cedrati**, 2026. See [`CITATION.cff`](CITATION.cff). Code and Lean proofs: [Apache 2.0](LICENSE). Text and data: [CC BY 4.0](LICENSE-TEXT.md).

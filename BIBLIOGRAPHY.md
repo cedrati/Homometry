@@ -1,0 +1,31 @@
+# Bibliography
+
+"To check" means that we have not yet studied the full text.
+
+## Homometric sets and reconstruction from distances
+
+| ID | Reference | Link | Our reading |
+| --- | --- | --- | --- |
+| BIB-0001 | Rosenblatt, Seymour, *The Structure of Homometric Sets* (1982) | [DOI](https://doi.org/10.1137/0603035) | To check |
+| BIB-0002 | Skiena, Smith, Lemke, *Reconstructing Sets From Interpoint Distances* (1990; long version 2003) | [1990](https://doi.org/10.1145/98524.98598) · [2003](https://doi.org/10.1007/978-3-642-55566-4_27) · [DIMACS report](https://archive.dimacs.rutgers.edu/TechnicalReports/abstracts/2002/2002-37.html) | Versions checked; details to check |
+| BIB-0003 | Elder, Marçais, Kingsford, *Turnpike with Uncertain Measurements* (WABI 2026) | [DOI](https://doi.org/10.4230/LIPIcs.WABI.2026.20) · [arXiv](https://arxiv.org/abs/2603.18283) | To check |
+| BIB-0004 | Buhai, *The Exact Turnpike Problem in Polynomial Time* (2026) | [Text](https://hexagonmath.org/2612.00321v1) | Introduction and definitions read; proof not checked |
+| BIB-0005 | Grimm, Baake, *Homometric Point Sets and Inverse Problems* | [PDF](https://oro.open.ac.uk/14992/1/hps.pdf) | To check |
+| BIB-0006 | Methawisal, *Unit Actions on Homometric Five-Point Subsets of Cyclic Groups* (2026) | [arXiv](https://arxiv.org/abs/2608.11414) | To check |
+
+## Reconstruction from triples
+
+| Reference | Why it matters here |
+| --- | --- |
+| Rautenbach, Triesch, *Reconstruction up to isometries*, Discrete Mathematics 259 (2002), 331–336 | Unoriented triples determine a finite set on the line, up to a shift or a flip |
+| Radcliffe, Scott (1999) | Oriented triples determine a set on the line, up to a shift |
+
+The [main note](triples/notes/01_main_note.md) lists its own references, including the closest recent work we found.
+
+## Tools from number theory
+
+| ID | Reference | Link | Used for |
+| --- | --- | --- | --- |
+| BIB-0007 | Beukers, Smyth, *Cyclotomic points on curves* (2002) | [PDF](https://webhomes.maths.ed.ac.uk/~chris/preprints/beukers_smyth.pdf) | Method for finding cyclotomic points (§3.4) |
+| BIB-0008 | Miller, *Real cyclotomic fields of prime conductor and their class numbers*, Math. Comp. 84 (2015), 2459–2469 | [DOI](https://doi.org/10.1090/S0025-5718-2015-02924-X) · [arXiv](https://arxiv.org/abs/1407.2373) | The "plus" class number is 1 for every prime up to 151 |
+| BIB-0009 | LMFDB, number field 3.1.23.1 | [Page](https://www.lmfdb.org/NumberField/3.1.23.1) | Unit group of the cubic field of discriminant −23 |

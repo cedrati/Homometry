@@ -1,0 +1,46 @@
+# Lean proofs
+
+Lean 4.37.0, Mathlib `b19a33db`. Compiled locally: status `LEAN_VERIFIED` for the exact statements below. There is no `sorry` and no `native_decide`, and `#print axioms` shows only `propext`, `Classical.choice` and `Quot.sound`.
+
+## The main statement
+
+```lean
+theorem au_moins_quatre (A B : Finset ℤ)
+    (hn : A.card = B.card) (hd : distances A = distances B) :
+    triplets A = triplets B ∨ 4 ≤ (triplets A - triplets B).card
+```
+
+In words: two finite sets of integers with the same size and the same distances have the same triples, or at least 4 triples of A are missing from B. (*Au moins quatre* means "at least four".)
+
+## Files
+
+| File | Main statements |
+| --- | --- |
+| `Factorisation` | `Factorisation.ecart`, `memes_triplets`: algebra only; the link with sets is proved by hand |
+| `SeptTriplets` | `SeptTriplets.homometrique`, `triplets_eq`, `sept_triplets`: the family with seven |
+| `TroisTriplets` | `TroisTriplets.un`, `deux`: 1 or 2 unmatched triples are impossible |
+| `Trois0` to `Trois3`, `Trois` | `Trois.trois_impossible`: 3 unmatched triples are impossible |
+| `Parite`, `Quatre` | `Trois.parite_h` (parity rule) and `Trois.au_moins_quatre` (main statement) |
+
+## Build
+
+Run `gunzip -k trois.json.gz`, keep `trois.json` next to the files, then compile in this order:
+
+1. `Factorisation` and `SeptTriplets` (independent)
+2. `Trois0`, `Trois1`, `Trois2`, `Trois3`, `Trois`
+3. `TroisTriplets`, `Parite`, `Quatre`
+
+`Trois2` makes the Lean kernel walk through the certificate for 3 triples. It takes about 17 minutes; set a memory limit with `lean -M`.
+
+## Folder `autres/` (other proofs)
+
+These files go with notes 09 to 15. Each one covers only part of its note:
+
+| File | Scope |
+| --- | --- |
+| `BlocPlein`, `Bords`, `Lecture` | full block, classification, and reading one edge |
+| `Echange` | step 4 of note 09 only |
+| `Etape3` | step 3 of note 12 only |
+| `ThR` | uniqueness of the block factorization, not all of Theorem R |
+| `Miroirs` | algebraic steps of note 15 |
+| `LemmeN` | assembly; the bound `X.card ≤ 2` is an **assumption that is false in general** |

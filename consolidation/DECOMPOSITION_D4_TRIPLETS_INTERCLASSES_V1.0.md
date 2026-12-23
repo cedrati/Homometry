@@ -2,7 +2,7 @@
 
 **Statut : [Calc] post-traitement exact des dimensions déjà archivées ; aucune appartenance à un idéal ni aucun rang matriciel n'a été recalculé.**
 
-**Provenance :** CI run [#245](https://github.com/cedrati/maths/actions/runs/50804897920), terminé `success`, HEAD `d4839570d2d1169d449e1261ce7c12d5adb265629feae6ec0cec25d07f505e31`, artifact `17448073214`. SHA-256 de `interclass-quotient-geometry.json` : `47f6449c354228b4465acdf6f4ebdd9e297f3fc0733908cc7e39e3a68d090b19` ; SHA-256 de `certificate-support-detail.json` : `dfca940ff61ef6af41c088f0307aa2630b5eba75e4c3c0bd60cb0511266a7675`.
+**Provenance :** CI run #245 (ancien dépôt), terminé `success`, HEAD `d4839570d2d1169d449e1261ce7c12d5adb265629feae6ec0cec25d07f505e31`, artifact `17448073214`. SHA-256 de `interclass-quotient-geometry.json` : `47f6449c354228b4465acdf6f4ebdd9e297f3fc0733908cc7e39e3a68d090b19` ; SHA-256 de `certificate-support-detail.json` : `dfca940ff61ef6af41c088f0307aa2630b5eba75e4c3c0bd60cb0511266a7675`.
 
 - Triplets positifs : **1 396**
 - Clés distinctes `(cas, degré, triplet de classes sources)` : **402** (les cibles répétées sont regroupées)

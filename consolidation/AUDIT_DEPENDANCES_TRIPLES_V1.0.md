@@ -1,7 +1,7 @@
 # Audit CI et dépendances minimales par triplets — PR #57 — V1.0
 
 Date : 21 décembre 2026  
-PR : https://github.com/cedrati/maths/pull/57  
+PR : 57 (ancien dépôt)  
 Branche : `formalization/signature-bridge-2026-12-21`  
 HEAD de la PR : `615bd4a3c17e38d100a50ac19a0c444ed8c1f3f1cf68dc6c929a2748fa11ca31`
 

@@ -1,7 +1,7 @@
 # Audit indépendant de la synthèse Claude — homométrie k=7
 
 Date : 19 décembre 2026  
-Dépôt : `cedrati/maths`  
+Dépôt : ancien dépôt de travail  
 Branche : `chatgpt/audit-homometrie-k7-2026-12-19`  
 Rattachement : PR #20 de Claude ; aucun fichier Claude modifié.
 
@@ -9,7 +9,7 @@ Rattachement : PR #20 de Claude ; aucun fichier Claude modifié.
 
 Au moment de l'audit, la PR #20 est ouverte, en brouillon, non fusionnée, et contient 290 fichiers ajoutés, 55 380 additions et zéro suppression. La règle « ne rien supprimer » est explicitement consignée dans `contributions/claude/REGLES_DE_TRAVAIL_CLAUDE.md`. Le point d'entrée de synthèse est cohérent avec le contenu de la branche. Aucun changement de `main` ni du Journal central n'est proposé.
 
-Lien : https://github.com/cedrati/maths/pull/20
+Lien : (ancien dépôt)
 
 ## 2. Audit de la preuve candidate F₁
 

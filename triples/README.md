@@ -1,0 +1,78 @@
+# How many triples tell twins apart?
+
+Two sets are *homometric* when they have the same distances. When they also have different shapes, we call them twins. This folder answers one question: **how many of their triples must differ?**
+
+**At least 4.** And from 10 points up, probably at least 7.
+
+```mermaid
+flowchart TD
+    A["Two sets of integers,<br/>same distances"] --> B["Compare their triples"]
+    B --> C["The difference factors<br/>into a product"]
+    B --> D["Parity rule"]
+    D --> E["1, 2 or 3 unmatched triples:<br/>impossible"]
+    E --> F["0, or at least 4<br/>(reached at 9 points)"]
+    F -.-> G["10 points or more:<br/>at least 7? (open)"]
+```
+
+## Read
+
+| Note | Language | In short |
+| --- | --- | --- |
+| ⭐ [Main note](notes/01_main_note.md) ([PDF](notes/01_main_note.pdf)) | English | The paper: factorization, the bound 4, the family with 7, the conjecture |
+| [At least four](notes/02_at_least_four.md) | English | The proof step by step, the certificates, and the road to 7 |
+| [The family with seven](notes/04_seven_triples_family.md) | English | Twins of every size from 10 up that differ in exactly 7 triples |
+| [Dimensions and scale](notes/08_dimensions_and_scale.md) | English | What happens in the plane, on a circle, and an open problem |
+| [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
+| [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
+| [Bridges](notes/07_bridges_fr.md) | French | Ideas linking triples to other fields, several of them negative |
+
+## Results and status
+
+The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERIFIED` rows are checked by Lean, for the exact statement in the file. No human has reviewed any of this.
+
+| ID | Statement | Status | Where |
+| --- | --- | --- | --- |
+| TRI-1 | The difference in triples factors: (⟨A⟩+⟨A°⟩)−(⟨B⟩+⟨B°⟩) = (⟨P⟩−⟨P°⟩)(⟨Q⟩−⟨Q°⟩) | `LEAN_VERIFIED` for the algebra; `WRITTEN_PROOF` for its link with sets | `Factorisation.ecart` |
+| TRI-2 | Parity rule over the integers | `LEAN_VERIFIED` | `Trois.parite_h` |
+| TRI-3 | Same size, same distances: same triples, or at least 4 triples of A missing from B | `LEAN_VERIFIED` | `Trois.au_moins_quatre` |
+| TRI-4 | A family with exactly 7 unmatched triples, for every n ≥ 10 | `LEAN_VERIFIED` | `SeptTriplets.sept_triplets` |
+| TRI-5 | The value 4 is reached at 9 points | `COMPUTED`: explicit example | [`demo.py`](../demo.py) |
+| TRI-6 | Same triples ⇒ same set, up to a shift or a flip | `KNOWN` (Rautenbach–Triesch) | main note |
+| TRI-7 | TRI-3 holds in any dimension when the difference *vectors* agree | `WRITTEN_PROOF` | note 08 |
+| TRI-8 | If m triples are unmatched, at least m(n−3)/4 quadruples are too | `WRITTEN_PROOF` | note 08 |
+| TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
+| TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked up to diameter 29 | main note |
+| TRI-11 | Scale problem | `CONJECTURE`; no exception in 26,209 pairs | note 08 |
+| TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
+| TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
+
+## Check it yourself
+
+- [Certificates and programs](computations/README.md): a few seconds with Python
+- [Lean proofs](lean/README.md): about 17 minutes for the longest file
+- File integrity: `sha256sum -c SHA256SUMS`
+
+## Neighbouring notes
+
+| Note | Language | Good to know |
+| --- | --- | --- |
+| [Sets with a long full block](notes/11_full_block.md) ([French version](notes/10_full_block_fr.md)) | English | Lean: `BlocPlein`, `Bords`, `Lecture` |
+| [A single perfect snapshot](notes/09_single_snapshot_fr.md) | French | **Not new**: follows from a 2012 result. Only step 4 is in Lean |
+| [Reduced fiber product](notes/12_fiber_product_fr.md) | French | Lean covers one step only |
+| [The mirror of measurement](notes/13_mirror_of_measurement_fr.md) | French | Overview and interpretation; exploratory |
+| [Theorem R](notes/14_theorem_R_fr.md) | French | Lean covers the algebraic core only |
+| [Symmetric cone](notes/15_symmetric_cone_fr.md) | French | Lean covers algebraic steps; 16 review suggestions are still pending |
+
+## Limits, dead ends and corrections
+
+- The conjecture on 7 is open. The cases with 6 or fewer unmatched triples are not settled.
+- The search for 4 and 5 unmatched triples uses a floating-point sign test, so it proves nothing.
+- The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
+- An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
+- A proposed coprimality lemma for the scale problem was refuted.
+- Two approaches lead nowhere so far: one-variable derivatives, and quadruples modulo 9.
+
+## Next steps
+
+1. Settle the scale problem for g = 2 when both classes have the same size, using the fact that the coefficients are 0 or 1.
+2. Have the main note reviewed by a specialist.
