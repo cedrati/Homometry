@@ -57,11 +57,11 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | Statement | Status |
 | --- | --- |
 | Twins differ in at least 4 triples | ✅ Proved in Lean |
-| For every size from 10 points up, some twins differ in exactly 7 triples | ✅ Proved in Lean |
+| For every size from 10 points up, some twins differ in exactly 7 triples ([the family](triples/notes/04_seven_triples_family.md)) | ✅ Proved in Lean |
 | If all triples match, the sets are the same up to a shift or a flip | 📚 Already known |
 | If the unmatched triples are all multiples of one number, so are the twins ([scale lemma](triples/notes/16_scale_lemma.md)) | ✅ Proved in Lean |
 | From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, not a proof yet.** No one else has reproduced it |
-| The twins of the family above are the only ones with exactly 7, from 10 points up and up to scaling | ❓ **Our conjecture.** No exception known |
+| From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
 
 **Want a challenge?** Check the search with your own program, or prove the last line. Or break them.
 

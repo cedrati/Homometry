@@ -25,7 +25,7 @@ flowchart TD
 | [The scale lemma](notes/16_scale_lemma.md) | English | A short proof, and a step towards 7 |
 | [Identical ends](notes/17_identical_ends.md) | English | Why 4 or 5 unmatched triples force 9 points |
 | [Six triples](notes/19_six_triples.md) | English | The computer search that gives at least 7 from 10 points up |
-| [Three-point factors](notes/18_three_point_factors.md) | English | Why 9 points means two factors with three points |
+| [Three-point factors](notes/18_three_point_factors.md) | English | Why pairs with 4 to 6 unmatched triples are made of two factors with three points |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
 | [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
 | [Bridges](notes/07_bridges_fr.md) | French | Ideas linking triples to other fields, several of them negative |
