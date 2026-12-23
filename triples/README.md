@@ -18,7 +18,7 @@ flowchart TD
 
 | Note | Language | In short |
 | --- | --- | --- |
-| ⭐ [Main note](notes/01_main_note.md) ([PDF](notes/01_main_note.pdf)) | English | The paper: factorization, the bound 4, the family with 7, the conjecture |
+| ⭐ [Main note](notes/01_main_note.md) ([PDF](notes/01_main_note.pdf)) | English | The paper: factorization, the bound 4, the family with 7, the conjecture, the scale lemma |
 | [At least four](notes/02_at_least_four.md) | English | The proof step by step, the certificates, and the road to 7 |
 | [The family with seven](notes/04_seven_triples_family.md) | English | Twins of every size from 10 up that differ in exactly 7 triples |
 | [Dimensions and scale](notes/08_dimensions_and_scale.md) | English | What happens in the plane, on a circle, and an open problem |
@@ -43,7 +43,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-8 | If m triples are unmatched, at least m(n−3)/4 quadruples are too | `WRITTEN_PROOF` | note 08 |
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
 | TRI-10 | From 10 points up, at least 7 triples are unmatched | `CONJECTURE`; checked on all pairs up to [diameter 32](computations/extended_search/README.md), and on longer pairs built from one short factor (total length up to 36 to 56, depending on the factor) | main note, [outputs](computations/english_note/facteur2_output.txt) |
-| TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16 |
+| TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
 | TRI-14 | The conjecture on 7 holds for "separated scales": A = P + MQ, B = P − MQ with M > 2·diam(P). There m = 6 with 9 points, and m ≥ 12 otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |
 | TRI-16 | The 22 isolated configurations with 4 or 5 unmatched triples only occur with 9 points | `COMPUTED` | [small cases](computations/small_cases/README.md) |
@@ -78,5 +78,5 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 ## Next steps
 
-1. Finish the [two-parameter families](computations/small_cases/README.md) with 4 and 5 unmatched triples: only the region where one gap is very small is left. Theorem 4 (separated scales) and the full block theorem cover close situations.
+1. Finish the [two-parameter families](computations/small_cases/README.md) with 4 and 5 unmatched triples: only the region where one gap is very small is left. More computing will not settle it, because the twins can share long identical stretches near their ends. A proof is needed there. Theorem 4 (separated scales) and the full block theorem cover close situations.
 2. Have the main note reviewed by a specialist.
