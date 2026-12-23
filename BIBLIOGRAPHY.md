@@ -11,6 +11,8 @@
 | BIB-0003 | Elder, Marçais, Kingsford, *Turnpike with Uncertain Measurements* (WABI 2026) | [DOI](https://doi.org/10.4230/LIPIcs.WABI.2026.20) · [arXiv](https://arxiv.org/abs/2603.18283) | To check |
 | BIB-0004 | Buhai, *The Exact Turnpike Problem in Polynomial Time* (2026) | [Text](https://hexagonmath.org/2612.00321v1) | Introduction and definitions read; proof not checked |
 | BIB-0005 | Grimm, Baake, *Homometric Point Sets and Inverse Problems* | [PDF](https://oro.open.ac.uk/14992/1/hps.pdf) | To check |
+| BIB-0010 | Baake, Grimm, *Homometric model sets and window covariograms*, Z. Kristallogr. 222 (2007), 54–58 | [arXiv](https://arxiv.org/abs/math/0610411) | Read in part (abstract and excerpts) |
+| BIB-0011 | Deng, Moody, *How model sets can be determined by their two-point and three-point correlations* (2009) | [arXiv](https://arxiv.org/abs/0901.4381) | Read in part (abstract and excerpts) |
 | BIB-0006 | Methawisal, *Unit Actions on Homometric Five-Point Subsets of Cyclic Groups* (2026) | [arXiv](https://arxiv.org/abs/2608.11414) | To check |
 
 ## Reconstruction from triples

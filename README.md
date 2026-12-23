@@ -78,6 +78,10 @@ From 10 points up, there are twins of every size that differ in **exactly 7** tr
 
 Its twin uses the mirror tile {0, 4, 5}. The copies fit together and fill the middle, so only the ends can tell the twins apart. When the size is not a multiple of 3, the same tile is there, but hidden. [Read why it gives 7](triples/notes/20_why_seven.md).
 
+## What twins can do: two quasicrystals, one X-ray picture
+
+These twins also live in a sister project, [Cedra](https://github.com/cedrati/cedra). Used as windows, they draw **two different quasicrystals with exactly the same diffraction**. They can share 98 % of their points, or more, and diffraction still cannot tell them apart. Three points at a time can. [See the picture and the proof](https://github.com/cedrati/cedra/blob/main/docs/homometric-twins.md). The principle is due to Baake and Grimm (2007).
+
 ## How the proof works
 
 ```mermaid
