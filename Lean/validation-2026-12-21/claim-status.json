@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "commit_sha": "19d09bca4f2420cbd094b16050d4d9766c7d46c399eeeb69ba1c3f3de79bdf67",
+  "workflow_run_id": "50804897920",
+  "report_sha256": "96d46afb72b9566025d6a012c89bc3e1d9898088449a4d23a4c9d45d720cae90",
+  "policy": "Derived statuses report technical checks only. No research claim is promoted to LEAN_CERTIFIE; prose-to-Lean equivalence and mathematical scope require separate review.",
+  "claims": [
+    {
+      "claim_id": "INFRA-SMOKE-001",
+      "theorem": "CedratiMaths.nat_add_comm_smoke",
+      "derived_status": "INFRA_SMOKE_TEST_PASSED",
+      "registry_status": "INFRA_SMOKE_TEST"
+    },
+    {
+      "claim_id": "HOMOMETRY-LEMME-N-NEWTON-CORE",
+      "theorem": "CedratiMaths.Homometry.Newton.lemmaN_core",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    },
+    {
+      "claim_id": "HOMOMETRY-LEMME-N-MULTISET-CANCELLATION",
+      "theorem": "CedratiMaths.Homometry.MultisetCancellation.effective_card_zero_or_two",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    },
+    {
+      "claim_id": "HOMOMETRY-LEMME-N-SIGNATURE-BRIDGE",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.signature_bridge",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    },
+    {
+      "claim_id": "HOMOMETRY-PHI-CONCRETE-SIGNATURE-BALANCE",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.concrete_signature_balance",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    },
+    {
+      "claim_id": "HOMOMETRY-PHI-SIGNATURE-MULTISET-SUM",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.concrete_signature_multiset_sum_eq",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    },
+    {
+      "claim_id": "HOMOMETRY-MAXIMAL-COMMON-MULTISET",
+      "theorem": "CedratiMaths.Homometry.MultisetCancellation.maximalResidual_card_eq",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    },
+    {
+      "claim_id": "HOMOMETRY-CONCRETE-SIGNATURE-RESIDUALS",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.concrete_signature_residuals",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    },
+    {
+      "claim_id": "HOMOMETRY-HOMOMETRIC-CLASS-MULTIPLICITY",
+      "theorem": "CedratiMaths.Homometry.SignatureBridge.homometric_concrete_signature_residuals",
+      "derived_status": "LEAN_TYPE_AND_AXIOMS_PASSED__MATHEMATICAL_CERTIFICATION_PENDING",
+      "registry_status": "LEAN_FORMALISE_NON_CERTIFIE"
+    }
+  ]
+}

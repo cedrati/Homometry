@@ -1,0 +1,21 @@
+'CedratiMaths.nat_add_comm_smoke' does not depend on any axioms
+'CedratiMaths.Homometry.Newton.lemmaN_core' depends on axioms: [propext, Quot.sound]
+'CedratiMaths.Homometry.MultisetCancellation.effective_card_zero_or_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CedratiMaths.Homometry.SignatureBridge.signature_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CedratiMaths.Homometry.SignatureBridge.concrete_signature_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CedratiMaths.Homometry.SignatureBridge.concrete_signature_multiset_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CedratiMaths.Homometry.MultisetCancellation.maximalResidual_card_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CedratiMaths.Homometry.SignatureBridge.concrete_signature_residuals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CedratiMaths.Homometry.SignatureBridge.homometric_concrete_signature_residuals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

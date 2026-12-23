@@ -26,7 +26,7 @@ Ce dossier rassemble en un point canonique les travaux des PR #27, #37–#39 et 
 - [Décomposition D4](DECOMPOSITION_D4_TRIPLETS_INTERCLASSES_V1.0.md) — classification de ces 1 396 triplets.
 - [Obstructions et multiplicités](PISTE_EXP-LG-01_obstructions_multiplicites_piccard.md) — piste, non validée.
 
-Ces analyses se rejouent avec `python-flint`, dans l'ordre : `analyse_supports_certificats.py`, `test_necessite_interclasse.py`, `test_necessite_interclasse_groupes.py`, `preflight_triplets_interclasses.py`, `test_necessite_interclasse_triplets.py`, `analyse_quotients_triplets_interclasses.py`, puis `analyse_decomposition_D4_triplets.py`. Compter environ deux heures. La première étape a été rejouée le 23 décembre 2026 : empreinte identique à celle d'origine.
+Ces analyses se rejouent avec `python-flint`, dans l'ordre : `analyse_supports_certificats.py`, `test_necessite_interclasse.py`, `test_necessite_interclasse_groupes.py`, `preflight_triplets_interclasses.py`, `test_necessite_interclasse_triplets.py`, `analyse_quotients_triplets_interclasses.py`, puis `analyse_decomposition_D4_triplets.py`. Compter environ deux heures. Les résultats complets sont dans [`resultats_dependances/`](resultats_dependances/README.md). La première étape a été rejouée le 23 décembre 2026 : empreinte identique à celle d'origine.
 
 ## Provenance et intégrité
 
