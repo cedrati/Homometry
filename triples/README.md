@@ -72,7 +72,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Limits, dead ends and corrections
 
 - The conjecture on 7 is open. The case of 6 unmatched triples is not settled.
-- The result for 4 and 5 unmatched triples depends on programs that nobody else has checked.
+- The result for 4 and 5 unmatched triples depends on programs. Two of them agree, but both were written by Claude.
 - The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
 - An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
 - A proposed coprimality lemma for the scale problem was refuted.
@@ -81,5 +81,5 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Next steps
 
 1. Settle the case of 6 unmatched triples with the same method. The list of configurations is much longer.
-2. Have the result for 4 and 5 checked by a second program, written from scratch.
+2. Have the result for 4 and 5 checked by a program written by someone else.
 3. Have the main note reviewed by a specialist.

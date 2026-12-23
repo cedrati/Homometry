@@ -1,7 +1,7 @@
 # Twins with identical ends, and the cases of 4 and 5 triples
 
 *Olivier Cedrati, with Claude (Anthropic), after an audit by ChatGPT (OpenAI). December 2026.*
-*Status: sections 1 and 2 are written proofs, not checked by Lean. Section 3 is a computation. No human has reviewed them.*
+*Status: sections 1 and 2 are written proofs, not checked by Lean. Section 3 is a computation. ChatGPT checked sections 1 and 2 by hand and found no error. No human has reviewed them.*
 
 Notation as in [note 16](16_scale_lemma.md): A and B are homometric, not congruent, with least element 0 and greatest element N. A_i is 1 if i is in A, and 0 otherwise. A(y) is the sum of y^a over A, and A*(y) = y^N A(1/y). T_m is the part of ⟨A⟩ + ⟨A°⟩ − ⟨B⟩ − ⟨B°⟩ with x-exponent N − m. It only depends on the unmatched triples, and it is 0 when N − m is not one of their sides.
 
@@ -53,5 +53,7 @@ This rests on the parity rule, the scale and ends lemmas of note 16, section 1 a
 | Isolated configurations | All searched: 9 points only |
 | Families, general values | All 11 searched to the end: 9 points only. Each of the 64 cuts by the compatibility test has an exact certificate |
 | Families, special directions | All 53 searched: 9 points only |
+
+A second program, in exact arithmetic, gives the same result for the families. The special directions were confirmed by a search that does not use section 1.
 
 **Still open:** 6 unmatched triples. The conjecture asks for at least 7.

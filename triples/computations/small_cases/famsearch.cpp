@@ -73,16 +73,17 @@ static int raymode(const char*ff){ vector<string> F; {ifstream I(ff); string l; 
     nodes=0; found.clear(); done.clear(); ech.clear(); piv.clear(); N=side[0]; for(P s:side) if(cmp(s,N)>0) N=s; for(int s=0;s<2;s++) occ[s]={P{0,0},N}; K=P{0,0}; done={P{0,0}};
     try{ if(checkall()&&addrow(P{0,0})) rec(); }catch(int){lim++;printf("LIMIT family %d ray (%lld,%lld)\n",id,a,b);} cnt++; tot+=nodes; mx=max(mx,nodes);
     printf("family %d ray (%lld,%lld) nodes %lld sizes:",id,a,b,nodes); for(auto&x:found){printf(" n=%d(x%lld)",x.first,x.second);all[x.first]+=x.second;} puts(""); }
-  printf("TOTAL rays %d nodes %lld (max %lld) limits %d linear prunings %lld sizes:",cnt,tot,mx,lim,linp); for(auto&x:all) printf(" n=%d(x%lld)",x.first,x.second); puts(""); return 0; }
+  printf("TOTAL rays %d nodes %lld (max %lld) limits %d linear prunings %lld sizes:",cnt,tot,mx,lim,linp); for(auto&x:all) printf(" n=%d(x%lld)",x.first,x.second); puts(""); if(lim){ puts("INCOMPLETE"); return 2; } return 0; }
+static bool incomplete=false; // set when a limit stops the search: the exit code is then 2
 int main(int ac,char**av){ for(int h=0;h<2;h++) Yi[h]=pw(Y[h],MP-2); int maxs=ac>1?atoi(av[1]):2000; if(ac>2) LIM=atoll(av[2]); cert=fopen("prunings.txt","w"); if(ac>3) return raymode(av[3]); ofstream R("rays.txt"); string l; int id=0; while(getline(cin,l)){ vector<P> f; for(size_t i=0;i<l.size();i++) if(l[i]=='('){ P p; sscanf(l.c_str()+i,"(%lld %lld",&p.a,&p.b); f.push_back(p); }
     m=f.size()/4; tr[0].clear();tr[1].clear(); side.clear(); for(int i=0;i<2*m;i++){ tr[i>=m].push_back({f[2*i],f[2*i+1]}); side.push_back(f[2*i]);side.push_back(f[2*i+1]);side.push_back(f[2*i]+f[2*i+1]); }
     P c1{1,0},c2{0,1}; bool ch=true; // cone where all gaps are positive
     for(P x:f){ ll a=dot(x,c1),b=dot(x,c2); if(a<=0&&b<=0&&!(a==0&&b==0)&&(a<0||b<0)){ch=false;} if(a<0&&b>0){ P d{-x.b,x.a}; if(d.a<0||d.b<0) d={x.b,-x.a}; c1=d; } else if(b<0&&a>0){ P d{-x.b,x.a}; if(d.a<0||d.b<0) d={x.b,-x.a}; c2=d; } }
     printf("FAMILY %d m=%d cone (%lld,%lld)-(%lld,%lld)%s\n",++id,m,c1.a,c1.b,c2.a,c2.b,ch?"":" EMPTY"); found.clear(); ll tot=0; int cones=0,limit=0; set<P> rays; deque<pair<P,P>> Q{{c1,c2}};
-    while(!Q.empty()){ if(cones+(int)Q.size()>maxs){ printf("   STOP: %zu cones left, e.g. (%lld,%lld)-(%lld,%lld)\n",Q.size(),Q[0].first.a,Q[0].first.b,Q[0].second.a,Q[0].second.b); break; }
+    while(!Q.empty()){ if(cones+(int)Q.size()>maxs){ incomplete=true; printf("   STOP: %zu cones left, e.g. (%lld,%lld)-(%lld,%lld)\n",Q.size(),Q[0].first.a,Q[0].first.b,Q[0].second.a,Q[0].second.b); break; }
       auto c=Q.front(); Q.pop_front(); d1=c.first; d2=c.second; nodes=0; for(int s=0;s<2;s++) occ[s].clear(); done.clear(); auto keep=found;
       try{ N=side[0]; for(P s:side) if(cmp(s,N)>0) N=s; for(int s=0;s<2;s++){occ[s]={P{0,0},N};} K=P{0,0}; done={P{0,0}}; ech.clear(); piv.clear(); if(checkall()&&addrow(P{0,0})) rec(); cones++; tot+=nodes; }
       catch(Split&s){ found=keep; rays.insert(s.d); Q.push_back({c.first,s.d}); Q.push_back({s.d,c.second}); }
-      catch(int){ limit++; printf("   limit in cone (%lld,%lld)-(%lld,%lld)\n",c.first.a,c.first.b,c.second.a,c.second.b); } }
+      catch(int){ incomplete=true; limit++; printf("   limit in cone (%lld,%lld)-(%lld,%lld)\n",c.first.a,c.first.b,c.second.a,c.second.b); } }
     printf("   cones %d, split rays %zu, nodes %lld, limits %d, linear prunings %lld, sizes:",cones,rays.size(),tot,limit,linp); for(auto&x:found) printf(" n=%d(x%lld)",x.first,x.second); puts(""); fflush(stdout);
-    for(P d:rays) printf("   ray (%lld,%lld)\n",d.a,d.b); for(P d:rays){ ll g=0; vector<ll> v; for(P x:f){ v.push_back(dot(x,d)); g=__gcd(g,llabs(v.back())); } for(int i=0;i<2*m;i++){ if(i==m) R<<" | "; R<<"("<<v[2*i]/g<<","<<v[2*i+1]/g<<")"; } R<<"\n"; } } }
+    for(P d:rays) printf("   ray (%lld,%lld)\n",d.a,d.b); for(P d:rays){ ll g=0; vector<ll> v; for(P x:f){ v.push_back(dot(x,d)); g=__gcd(g,llabs(v.back())); } for(int i=0;i<2*m;i++){ if(i==m) R<<" | "; R<<"("<<v[2*i]/g<<","<<v[2*i+1]/g<<")"; } R<<"\n"; } } if(incomplete){ puts("INCOMPLETE"); return 2; } }

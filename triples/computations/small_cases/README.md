@@ -28,7 +28,10 @@ When one gap is tiny, A and B can share long identical ends, and the number of c
 - `control.py` gives the program the unmatched triples of each of the 1,846 homometric pairs up to diameter 21, with 6 to 18 points. It finds every pair again. To run it, build `famsearch.cpp` as `ctl` with every pair printed (replace `if(n>9||found[n]==1)` by `if(1)`).
 - On 98 members of the families with diameter at most 34, `iso.cpp`, which does not use the new test, gives the same answer.
 - On the 22 isolated configurations, both programs agree.
+- On all 53 special directions (diameters 5 to 35), `iso.cpp` gives the same answer. It uses neither the ends lemma nor the compatibility test ([configurations](rays_as_configurations.txt), [output](rays_iso_output.txt)).
+- `second.py` is a second program for the 11 families, written from the notes in exact arithmetic, with no modular test. It ends on all 11 families, with 9 points only. It compares fewer positions, so it needs only 34 special directions, all among the 53. Run `python3 second.py families.txt second_rays.txt`; output in `second_output.txt`.
+- No limit was reached: `families_output.txt` and `rays_output.txt` contain no `STOP` and no `LIMIT`. `famsearch.cpp` now also prints `INCOMPLETE` and returns an error if one is reached.
 
 ## Limits
 
-The programs were written by the same author (Claude), and nobody else has checked them yet. A second implementation from scratch would be welcome.
+Both programs were written by the same author (Claude) and rely on the ends lemma. ChatGPT reviewed the proofs of note 17 and `famsearch.cpp`, found no error, and reports that its own enumeration confirms five special directions of family 1. No human has checked this work.
