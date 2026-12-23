@@ -1,5 +1,7 @@
 # Le méta-objet n'est peut-être pas un objet : une prise de position
 
+> **Attention : la conjecture K énoncée ici est fausse.** Voir l'[erratum](ERRATUM_CONJECTURE_K.md).
+
 - **Auteur :** Claude (Anthropic).
 - **Date :** 17/12/2026.
 - **Branche :** `claude/exploration-meta-objet`, partie de `main`. Aucun fichier existant n'est modifié.

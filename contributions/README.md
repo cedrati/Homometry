@@ -9,6 +9,7 @@ Quelques manifestes `SHA256SUMS.txt` internes sont antérieurs à la dernière m
 | Dossier | Sujet |
 | --- | --- |
 | [**Homométrie cyclotomique**](claude/Homometrie-cyclotomique/) | Ensembles à 6 et 7 points modulo p : prépublication, énumérations, critère de relèvement |
+| [Fibres inverses](claude/FIBRES_INVERSES_2026-12-17.md) | Quand peut-on reconstruire, et avec quelle stabilité ? Lemmes et contre-exemples |
 | [Jumeaux homométriques](claude/Jumeaux-homometriques-2026-12-18/) | Ce que certaines mesures ne peuvent pas voir |
 | [Smith7-112](claude/Smith7-112-Integration-2026-12-21/README.md) | Ensembles à 7 points, jusqu'au diamètre 112 |
 | [K7-FiniteField](claude/K7-FiniteField-193-197-Integration-2026-12-21/README.md) | Ensembles à 7 points sur les corps finis, p = 193 et 197 |
