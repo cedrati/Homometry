@@ -1,0 +1,2 @@
+m=6 systems 196096 nodes 279135252 leaves dim1:86808 dim2:64332 dim3:3640 dim4:67 distinct 2539 3674.2s
+m=6 systems 196095 nodes 241338969 leaves dim1:73517 dim2:33961 dim3:2767 dim4:86 distinct 2517 3585.8s

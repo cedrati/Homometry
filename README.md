@@ -60,10 +60,10 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | For every size from 10 points up, some twins differ in exactly 7 triples | ✅ Proved in Lean |
 | If all triples match, the sets are the same up to a shift or a flip | 📚 Already known |
 | If the unmatched triples are all multiples of one number, so are the twins ([scale lemma](triples/notes/16_scale_lemma.md)) | ✅ Proved in Lean |
-| From 10 points up, twins differ in at least 6 triples ([how](triples/notes/17_identical_ends.md)) | 💻 Computer search: two programs agree, no mathematician has checked it yet |
-| From 10 points up, twins always differ in at least 7 triples | ❓ **Our conjecture, not proved.** No exception among all pairs up to length 32, nor among longer pairs of a special form, up to length 56 |
+| From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, not a proof yet.** No one else has checked it |
+| The twins of the family above are the only ones with exactly 7, from 10 points up and up to scaling | ❓ **Our conjecture.** No exception known |
 
-**Want a challenge?** Prove that last line, or break it.
+**Want a challenge?** Check the search with your own program, or prove the last line. Or break them.
 
 ## How the proof works
 

@@ -56,6 +56,8 @@ Large cancellations do occur elsewhere. In the family with seven triples, for n 
 
 ## 3. The question that remains
 
+> **Update, 23 December 2026.** A computer search now gives a positive answer: see [note 19](19_six_triples.md). The text below was written before it.
+
 > **Conjecture (rigidity).** If m(A, B) ≤ 6, then A and B have a factorization with t(P) = t(Q) = 1.
 
 By the corollary, this would give m ≥ 7 for n ≥ 10. The case m ≤ 5 is consistent with [note 17](17_identical_ends.md), which finds 9 points by computer. The case m = 6 is open.

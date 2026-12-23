@@ -115,9 +115,9 @@ To prove the conjecture, three things remain:
 
 1. show that if all unmatched sides are multiples of g, then so are the sets (**now proved in Lean**, see the [scale lemma](16_scale_lemma.md));
 2. handle the two-parameter families for m = 4 and m = 5 (done by computer in [note 17](17_identical_ends.md));
-3. handle m = 6, where the families will have more parameters.
+3. handle m = 6, where the families have more parameters (done by computer in [note 19](19_six_triples.md)).
 
-Point 3 is open. Whether the family with seven triples is unique is a separate question, also open.
+These two points are computations, not proofs. Whether the family with seven triples is unique is a separate question, also open.
 
 ## 6. Correction of an earlier computation
 

@@ -1,0 +1,6 @@
+level 1 : 10 systems (tested 18) 0s
+level 2 : 358 systems (tested 658) 0s
+level 3 : 14490 systems (tested 29017) 2s
+level 4 : 332607 systems (tested 760329) 78s
+level 5 : 1947181 systems (tested 5296078) 715s
+level 6 : 392191 systems (tested 1930191) 960s

@@ -56,4 +56,4 @@ This rests on the parity rule, the scale and ends lemmas of note 16 (both checke
 
 A second program, in exact arithmetic, gives the same result for the families. The special directions were confirmed by a search that does not use section 1.
 
-**Still open:** 6 unmatched triples. The conjecture asks for at least 7.
+**Six unmatched triples** are treated in [note 19](19_six_triples.md).
