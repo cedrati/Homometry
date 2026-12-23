@@ -2,7 +2,7 @@
 
 Olivier Cedrati. AI contributors: Claude (Anthropic) and ChatGPT (OpenAI). Preprint, 23 December 2026. Not peer reviewed.
 
-**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. In an exhaustive computation up to diameter 32, seven is the minimum for n ≥ 10. We conjecture that this holds in general.
+**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size n ≥ 10, in which exactly seven differ. In an exhaustive computation up to diameter 32, seven is the minimum for n ≥ 10. A further computer search, with no bound on the diameter, gives at least six for n ≥ 10. We conjecture that this holds in general.
 
 ## 1. Notation
 
@@ -110,7 +110,7 @@ So P = {−h, a, h}. Conversely, a non-symmetric set of three points has t = 1.
 
 ## 6. Computation and conjecture
 
-The results of this section are computations, not proofs, and they rest on the correctness of the programs supplied with this note.
+Except for Theorem 5 and the ends lemma, the results of this section are computations, not proofs, and they rest on the correctness of the programs supplied with this note.
 
 **First search.** For each diameter up to 29, we listed all sets of integers with that diameter, up to reflection. Sets were grouped by a 64-bit linear hash of their distance counts. Homometric sets always share the same hash, so no pair can be missed. Within each group, the distance counts were compared exactly; no false collision occurred. The triples were then compared exactly. A second, separately written program gave the same counts and extended the search to diameter 32.
 
@@ -146,6 +146,16 @@ The type {j, N − j} is not unmatched, so p + q = r + s. If this number is 2, t
 
 The hypothesis on coefficients 0 and 1 is needed: the statement fails for general integer coefficients.
 
+**Ends lemma.** Let A and B be as in Theorem 5, with greatest element N, and let 0 < j < N. If j or N − j belongs to A or to B, then N − j is a side of an unmatched triple, or j = i + i′ with i, i′ > 0, where i and N − i′ both belong to A or both belong to B.
+
+The proof is that of Theorem 5, with “g does not divide N − j” replaced by “N − j is not a side of an unmatched triple”. So the unmatched triples generate all positions, starting from the two ends.
+
+**Third search: exactly 4 or 5 unmatched triples.** This search has no bound on the diameter. The parity lemma and the equality of sides leave 22 isolated configurations, up to scale, and 11 families with two parameters. Every rejected configuration has an exact integer certificate. For each remaining one, all pairs were searched from the two ends, with the ends lemma. Every pair found has 9 points.
+
+**Computational result.** If exactly 4 or 5 triples are unmatched, then n = 9. So for n ≥ 10, at least 6 triples are unmatched.
+
+This result depends on the programs. Two programs agree on the families, but both were written by Claude. Granting it, the bound m ≥ 7 is reduced to one case: excluding exactly 6 unmatched triples for n ≥ 10. The uniqueness of the family is a separate question.
+
 ## 7. Related work
 
 Reconstructing points on a line from their unlabelled distances is known as the turnpike problem \[6\]. It arises in DNA restriction mapping, where partial digestion gives the lengths of all fragments between cut sites \[7\]. Homometric sets are exactly the cases in which these data are ambiguous. On a circle, they are known in music theory as Z-related sets \[8\].
@@ -154,7 +164,7 @@ The triples of a finite subset of the line determine it up to translation when o
 
 ## 8. Verification and use of AI
 
-Theorems 1, 3 and 5 are formalized in Lean 4. In the formal version of Theorem 5, the sets are assumed to have different triples instead of being non-congruent. For Theorem 2, the formal statement is the following: if two finite sets of integers have the same number of points and the same distances, then either their unoriented triples coincide or at least four triples of A are unmatched. That equal triples imply congruence is the corollary above, also covered by \[3\]. The Lean files use only the standard axioms, without native\_decide and without `sorry`. The remaining arguments are written by hand and have not been checked by an independent human reader. The steps of the second half of the proof of Theorem 4 were also checked by computer on all sets of diameter at most 18; this finite check does not replace the proof. Claude was used for proof development, computation, formalization, literature search and drafting, and ChatGPT for adversarial review. The author takes responsibility for the content.
+Theorems 1, 3 and 5 and the ends lemma are formalized in Lean 4. In the formal version of Theorem 5, the sets are assumed to have different triples instead of being non-congruent. For Theorem 2, the formal statement is the following: if two finite sets of integers have the same number of points and the same distances, then either their unoriented triples coincide or at least four triples of A are unmatched. That equal triples imply congruence is the corollary above, also covered by \[3\]. The Lean files use only the standard axioms, without native\_decide and without `sorry`. The remaining arguments are written by hand and have not been checked by an independent human reader. The steps of the second half of the proof of Theorem 4 were also checked by computer on all sets of diameter at most 18; this finite check does not replace the proof. Claude was used for proof development, computation, formalization, literature search and drafting, and ChatGPT for adversarial review. The author takes responsibility for the content.
 
 ## References
 

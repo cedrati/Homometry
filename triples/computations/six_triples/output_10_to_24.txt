@@ -1,0 +1,15 @@
+N=10 nodes 602 0.0s :
+N=11 nodes 1268 0.0s : n9,m4:1
+N=12 nodes 2668 0.0s : n9,m6:3
+N=13 nodes 5562 0.0s : n9,m4:1 n9,m6:4
+N=14 nodes 11146 0.0s : n9,m4:1 n9,m6:7
+N=15 nodes 22767 0.0s : n9,m6:12
+N=16 nodes 45464 0.1s : n9,m6:17
+N=17 nodes 89788 0.1s : n9,m4:1 n9,m6:23
+N=18 nodes 177897 0.2s : n9,m4:1 n9,m5:1 n9,m6:29
+N=19 nodes 344161 0.5s : n9,m4:1 n9,m5:1 n9,m6:39
+N=20 nodes 696616 1.0s : n9,m4:1 n9,m6:48
+N=21 nodes 1315143 2.2s : n9,m4:1 n9,m6:66
+N=22 nodes 2682729 4.8s : n9,m4:1 n9,m6:74
+N=23 nodes 4971802 10.7s : n9,m4:2 n9,m5:1 n9,m6:93
+N=24 nodes 10340630 26.5s : n9,m6:112

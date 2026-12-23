@@ -77,6 +77,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 - The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
 - An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
 - A proposed coprimality lemma for the scale problem was refuted.
+- Building the pairs from their ends is too slow for [6 unmatched triples](computations/six_triples/README.md).
 - Two approaches lead nowhere so far: one-variable derivatives, and quadruples modulo 9.
 
 ## Next steps
