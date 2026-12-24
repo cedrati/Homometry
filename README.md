@@ -82,6 +82,16 @@ Its twin uses the mirror tile {0, 4, 5}. The copies fit together and fill the mi
 
 These twins also live in a sister project, [Cedra](https://github.com/cedrati/cedra). Used as windows, they draw **two different quasicrystals with exactly the same diffraction**. They can share 98 % of their points, or more, and diffraction still cannot tell them apart. Three points at a time can. [See the picture and the proof](https://github.com/cedrati/cedra/blob/main/docs/homometric-twins.md). The principle is due to Baake and Grimm (2007).
 
+## And in space?
+
+On a line, three points at a time always tell twins apart. In the plane or in space, if we only know **lengths**, this fails:
+
+<p align="center">
+  <img src="assets/clock.svg" alt="Two clocks with 18 positions and 9 points each. One point moves, and it sees the others at the same distances, 1 to 8." width="640">
+</p>
+
+One point moves, and it still sees the others at 1, 2, …, 8 steps. The two figures have the same distances **and the same triangles**, yet they are different. Four points at a time tell them apart, here and in every small case we tried. On spheres of high dimension, no fixed number of points is enough. [Read the note](triples/notes/21_lengths_only.md).
+
 ## How the proof works
 
 ```mermaid

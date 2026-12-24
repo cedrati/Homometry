@@ -1,0 +1,26 @@
+sets up to symmetry 2852287
+n=3 sets 101 same triangles 0 same 4-point shapes 0
+n=4 sets 483 same triangles 0 same 4-point shapes 0
+n=5 sets 1956 same triangles 0 same 4-point shapes 0
+n=6 sets 6748 same triangles 9 same 4-point shapes 0 | A=011 021 102 110 120 201  B=011 021 102 112 120 201 
+n=7 sets 19587 same triangles 29 same 4-point shapes 0
+n=8 sets 48086 same triangles 78 same 4-point shapes 0
+n=9 sets 100446 same triangles 173 same 4-point shapes 0
+n=10 sets 179686 same triangles 345 same 4-point shapes 0
+n=11 sets 276646 same triangles 578 same 4-point shapes 0
+n=12 sets 368072 same triangles 841 same 4-point shapes 0
+n=13 sets 424308 same triangles 1018 same 4-point shapes 0
+n=14 sets 424308 same triangles 1018 same 4-point shapes 0
+n=15 sets 368072 same triangles 839 same 4-point shapes 0
+n=16 sets 276646 same triangles 578 same 4-point shapes 0
+n=17 sets 179686 same triangles 352 same 4-point shapes 0
+n=18 sets 100446 same triangles 180 same 4-point shapes 0
+n=19 sets 48086 same triangles 83 same 4-point shapes 0
+n=20 sets 19587 same triangles 31 same 4-point shapes 0
+n=21 sets 6748 same triangles 13 same 4-point shapes 0
+n=22 sets 1956 same triangles 3 same 4-point shapes 0
+n=23 sets 483 same triangles 2 same 4-point shapes 0
+n=24 sets 101 same triangles 1 same 4-point shapes 0
+n=25 sets 20 same triangles 0 same 4-point shapes 0
+n=26 sets 4 same triangles 0 same 4-point shapes 0
+n=27 sets 1 same triangles 0 same 4-point shapes 0

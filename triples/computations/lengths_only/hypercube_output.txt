@@ -1,0 +1,17 @@
+k=3: 6 points, hypercube of dimension 7,7; distances [2, 4]
+   shapes of 2 points: same
+   shapes of 3 points: same
+   shapes of 4 points: DIFFERENT (4)
+k=4: 8 points, hypercube of dimension 9,9; distances [2, 4]
+   shapes of 2 points: same
+   shapes of 3 points: same
+   shapes of 4 points: same
+   shapes of 5 points: DIFFERENT (8)
+   A ['100000010', '110000000', '011000000', '001100000', '000110000', '000011000', '000001100', '000000101']
+   B ['100010000', '110000000', '011000000', '001100000', '000110000', '000001010', '000001100', '000000101']
+k=5: 10 points, hypercube of dimension 11,11; distances [2, 4]
+   shapes of 2 points: same
+   shapes of 3 points: same
+   shapes of 4 points: same
+   shapes of 5 points: same
+   shapes of 6 points: DIFFERENT (16)

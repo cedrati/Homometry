@@ -26,6 +26,7 @@ flowchart TD
 | [Identical ends](notes/17_identical_ends.md) | English | Why 4 or 5 unmatched triples force 9 points |
 | [Six triples](notes/19_six_triples.md) | English | The computer search that gives at least 7 from 10 points up |
 | [Three-point factors](notes/18_three_point_factors.md) | English | Why pairs with 4 to 6 unmatched triples are made of two factors with three points |
+| [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere: how many points must we look at together? |
 | [Why seven?](notes/20_why_seven.md) | English | The family is a tiling with one gap, why the 7 never moves, and some hypotheses |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
 | [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
@@ -58,6 +59,8 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |
 | TRI-16 | With exactly 4 or 5 unmatched triples, the sets have 9 points. So from 10 points up, at least 6 triples are unmatched | `COMPUTED`: computer search, with exact certificates for the rejected cases | note 17, [small cases](computations/small_cases/README.md) |
 | TRI-17 | Identical ends: before the first asymmetry they only contain positions given by the unmatched triples; after it, A − B is fixed | `WRITTEN_PROOF` | note 17 |
+| TRI-24 | With lengths only, for every k there are different sets of 2k points on a sphere with the same k-point shapes, in dimension 2k + 1 | `WRITTEN_PROOF`, from a theorem of Spinoza and West | note 21 |
+| TRI-25 | With lengths only, on clocks up to 30 positions and in small cubes: triangles can fail, 4-point shapes never do | `COMPUTED` | note 21, [programs](computations/lengths_only/README.md) |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 

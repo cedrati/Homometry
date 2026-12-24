@@ -1,0 +1,5 @@
+4x4x4 n=4 sets 11733 same triangles 0 same 4-point shapes 0
+4x4x4 n=5 sets 149131 same triangles 0 same 4-point shapes 0
+4x4x4 n=6 sets 1517349 same triangles 68 same 4-point shapes 0
+4x4x4 n=7 sets 12769543 same triangles 466 same 4-point shapes 0
+4x4x4 n=8 sets 91682720 same triangles 2120 same 4-point shapes 0
