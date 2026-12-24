@@ -1,7 +1,7 @@
 # When only lengths are known: circle, cube, sphere
 
 *Olivier Cedrati, with Claude (Anthropic). 24 December 2026.*
-*Status: sections 1 and 4 are written proofs; section 4 rests on a theorem of Spinoza and West. Sections 2 and 3 are computations. Section 5 is a question. Nothing here has been checked by Lean or by a human.*
+*Status: sections 1, 4 and 5 are written proofs; sections 4 and 5 rest on a theorem of Spinoza and West. Sections 2, 3 and 6 are searches by computer. The clock, the cube example and the two networks of 8 cities are checked in Lean ([`Longueurs`](../lean/README.md)); the searches are not. Section 7 is a question. No human has reviewed this note.*
 
 On the line, twins with the same distances always differ in at least 4 triples ([main note](01_main_note.md)). There, a difference keeps its direction. This note looks at points in the plane, in space or on a sphere, when we only know **lengths**.
 
@@ -24,7 +24,7 @@ Take a clock with 18 positions, and
 - A = {2, 5, 7, 8, 11, **13**, 14, 16, 17},
 - B = {2, 5, 7, 8, **10**, 11, 14, 16, 17}.
 
-One point moves. Before and after, it sees the eight others at distances 1, 2, …, 8 steps, once each. The two sets have **the same distances and the same triangles**, and no isometry sends one to the other.
+One point moves. Before and after, it sees the eight others at distances 1, 2, …, 8 steps, once each. The two sets have **the same distances and the same triangles**, and no isometry sends one to the other: their 4-point shapes differ. This example is checked in Lean (`Longueurs.horloge`).
 
 **Computation.** We searched all subsets of all clocks with 6 to 30 equally spaced positions:
 
@@ -40,7 +40,7 @@ One point moves. Before and after, it sees the eight others at distances 1, 2, �
 | 3 × 3 × 3 | all | 6,171, from 6 points up | **none** |
 | 4 × 4 × 4 | all sets with at most 8 points | 2,654, from 6 points up | **none** |
 
-A smallest example in the 3 × 3 × 3 grid: the points 011, 021, 102, 120, 201, and a sixth point that is either 110 or 112. It moves from the centre of a face to the centre of the opposite face.
+A smallest example in the 3 × 3 × 3 grid: the points 011, 021, 102, 120, 201, and a sixth point that is either 110 or 112. It moves from the centre of a face to the centre of the opposite face (Lean: `Longueurs.cube`).
 
 ## 4. In high dimension, no number of points is enough
 
@@ -54,19 +54,45 @@ The shape of a subset is then the induced subgraph, and nothing more. So the k-p
 
 For k = 4, this gives two sets of 8 points in dimension 9 with the same distances, triangles and 4-point shapes. The construction was checked by computer for k = 3, 4 and 5.
 
-## 5. The question that remains
+## 5. Costs and travel times
+
+The theorem of section 4 does not need a space, only a table of costs. Take 2k cities. A direct road costs 1, any other trip costs 2. Network A is a chain of 2k cities. Network B is a loop of k + 1 cities and a chain of k − 1.
+
+**Statement.** The two networks have the same costs in every count of groups of at most k cities. Yet visiting all the cities costs 2k − 1 in A, and 2k in B.
+
+**Proof.** The first part is the theorem of Spinoza and West. In A, follow the chain. In B, a trip through all the cities has 2k − 1 steps, and at least one is not a direct road, because B is in two pieces. So it costs at least 2k. One such step is enough. ∎
+
+So perfect local statistics do not give the best global cost. For 8 cities (k = 4), groups of 2, 3 and 4 cities agree, and the costs are 7 and 8. This case is checked in Lean (`Longueurs.reseaux`, `Longueurs.visite`).
+
+## 6. Space-time
+
+In relativity, the squared interval between two events is t² − x² (one dimension of space, speed of light 1), with a minus sign. We took the same square grids of points, and measured them in both ways.
+
+| Pairs with the same triangles | Plane, t² + x² | Space-time, t² − x² |
+| --- | --- | --- |
+| 4 × 4 grid, at most 14 points | 2 | **0** |
+| 5 × 5 grid, at most 12 points | 18 | **0** |
+
+In the plane, the smallest pairs have 8 points. In space-time, we found none.
+
+> **Hypothesis.** The minus sign keeps a trace of the direction, so shapes in space-time are easier to recognize than shapes in space.
+
+This rests on two small grids. A square grid also has more symmetries for t² + x² than for t² − x², which may explain part of the difference.
+
+## 7. The question that remains
 
 | Where | Points to look at together |
 | --- | --- |
 | On a line, with the directions | 3 are enough (known) |
 | On a circle or in a cube, lengths only | 3 are not enough; 4 were enough in every case we tried |
-| In any dimension, lengths only | no fixed number is enough |
+| In space-time, small grids | 3 were enough in every case we tried |
+| In any dimension, or in a network of costs | no fixed number is enough |
 
 > **Question.** In our space of dimension 3, are the 4-point shapes always enough?
 
 We have no proof, and only small cases support it. A counterexample could be large.
 
-## 6. What is known
+## 8. What is known
 
 We made a short search only. We do not claim that these examples are new.
 

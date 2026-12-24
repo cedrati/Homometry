@@ -1,0 +1,48 @@
+== grid 4 1 14
+space     n=3 same triangles 0 same 4-groups 0
+space     n=4 same triangles 0 same 4-groups 0
+space     n=5 same triangles 0 same 4-groups 0
+space     n=6 same triangles 0 same 4-groups 0
+space     n=7 same triangles 0 same 4-groups 0
+space     n=8 same triangles 2 same 4-groups 0
+space     n=9 same triangles 0 same 4-groups 0
+space     n=10 same triangles 0 same 4-groups 0
+space     n=11 same triangles 0 same 4-groups 0
+space     n=12 same triangles 0 same 4-groups 0
+space     n=13 same triangles 0 same 4-groups 0
+space     n=14 same triangles 0 same 4-groups 0
+== grid 4 -1 14
+spacetime n=3 same triangles 0 same 4-groups 0
+spacetime n=4 same triangles 0 same 4-groups 0
+spacetime n=5 same triangles 0 same 4-groups 0
+spacetime n=6 same triangles 0 same 4-groups 0
+spacetime n=7 same triangles 0 same 4-groups 0
+spacetime n=8 same triangles 0 same 4-groups 0
+spacetime n=9 same triangles 0 same 4-groups 0
+spacetime n=10 same triangles 0 same 4-groups 0
+spacetime n=11 same triangles 0 same 4-groups 0
+spacetime n=12 same triangles 0 same 4-groups 0
+spacetime n=13 same triangles 0 same 4-groups 0
+spacetime n=14 same triangles 0 same 4-groups 0
+== grid 5 1 12
+space     n=3 same triangles 0 same 4-groups 0
+space     n=4 same triangles 0 same 4-groups 0
+space     n=5 same triangles 0 same 4-groups 0
+space     n=6 same triangles 0 same 4-groups 0
+space     n=7 same triangles 0 same 4-groups 0
+space     n=8 same triangles 6 same 4-groups 0
+space     n=9 same triangles 4 same 4-groups 0
+space     n=10 same triangles 0 same 4-groups 0
+space     n=11 same triangles 0 same 4-groups 0
+space     n=12 same triangles 8 same 4-groups 0
+== grid 5 -1 12
+spacetime n=3 same triangles 0 same 4-groups 0
+spacetime n=4 same triangles 0 same 4-groups 0
+spacetime n=5 same triangles 0 same 4-groups 0
+spacetime n=6 same triangles 0 same 4-groups 0
+spacetime n=7 same triangles 0 same 4-groups 0
+spacetime n=8 same triangles 0 same 4-groups 0
+spacetime n=9 same triangles 0 same 4-groups 0
+spacetime n=10 same triangles 0 same 4-groups 0
+spacetime n=11 same triangles 0 same 4-groups 0
+spacetime n=12 same triangles 0 same 4-groups 0

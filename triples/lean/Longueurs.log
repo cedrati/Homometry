@@ -1,0 +1,4 @@
+'Longueurs.horloge' does not depend on any axioms
+'Longueurs.cube' does not depend on any axioms
+'Longueurs.reseaux' does not depend on any axioms
+'Longueurs.visite' depends on axioms: [propext, Classical.choice]

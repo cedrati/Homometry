@@ -1,0 +1,3 @@
+same groups {2: True, 3: True, 4: True, 5: False}
+A visit all 7 tour 9 spanning tree 7
+B visit all 8 tour 10 spanning tree 8

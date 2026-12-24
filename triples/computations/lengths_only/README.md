@@ -8,6 +8,8 @@ For [note 21](../../notes/21_lengths_only.md). These are computations, not proof
 | `cube3.cpp` ([output](cube3_output.txt)) | All subsets of the 3 × 3 × 3 grid | 5 seconds |
 | `cube4.cpp` ([output](cube4_output.txt)) | All subsets of the 4 × 4 × 4 grid with 4 to 8 points | 3 minutes, 2 GB of memory |
 | `hypercube.py` ([output](hypercube_output.txt)) | Checks the construction of section 4 for k = 3, 4, 5 | seconds |
+| `network.py` ([output](network_output.txt)) | Two networks of 8 cities: groups of cities, best trips | seconds |
+| `spacetime.cpp` ([output](spacetime_output.txt)) | Square grids, in the plane and in space-time | 1 minute |
 | `clock_figure.py` | Draws the figure of the note | |
 
 ```bash
@@ -15,6 +17,8 @@ g++ -O3 -march=native clock.cpp -o clock && ./clock 6 30
 g++ -O3 -march=native cube3.cpp -o cube3 && ./cube3
 g++ -O3 -march=native cube4.cpp -o cube4 && ./cube4 4 8
 python3 hypercube.py
+python3 network.py
+g++ -O3 -march=native spacetime.cpp -o spacetime && ./spacetime 5 1 12 && ./spacetime 5 -1 12
 ```
 
 **Reliability.** On clocks, only subsets with at most half of the positions are searched. This is enough: the shapes of a set determine those of its complement. In the grids, shapes are compared through 64-bit fingerprints. Two equal lists always have equal fingerprints, so the answer "none" for 4-point shapes cannot come from a collision.
