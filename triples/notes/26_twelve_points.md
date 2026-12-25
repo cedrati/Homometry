@@ -1,7 +1,7 @@
 # On a clock, twelve points are enough
 
 *Olivier Cedrati, with Claude (Anthropic). 25 December 2026.*
-*Status: the theorem is checked by Lean ([`Douze`](../lean/Douze.lean)). It uses a theorem of Pebody (2004) as an explicit assumption. **The result is not new:** it follows from a general theorem of Radcliffe and Scott (section 4). What this note adds is a short direct proof and its check in Lean. No human has reviewed it.*
+*Status: two theorems, both checked by Lean. "Twelve points are enough" ([`Douze`](../lean/Douze.lean)) uses a theorem of Pebody (2004) as an explicit assumption. **It is not new:** it follows from a general theorem of Radcliffe and Scott (section 4). "Seven points are not enough" ([`Huit`](../lean/Huit.lean)) uses no assumption; it follows the construction of Domina and Ceriotti (2026), with other patterns. No human has reviewed this note.*
 
 ## 1. The question
 
@@ -11,7 +11,9 @@ Take a clock with n equally spaced positions, and choose some of them. The *shap
 
 **Theorem.** Yes. If two sets on the same clock have the same shapes with at most 12 points, they are equal up to a rotation or a flip.
 
-The best number is not known to us. Domina and Ceriotti (2026) publish two different sets, on 20,790 positions, with the same shapes up to 7 points. We did not check that pair. If it is right, **the best number is between 8 and 12**.
+**Seven points are not enough.** On a clock with 15,120 positions, two different sets have the same shapes up to 7 points (section 5). Domina and Ceriotti (2026) had published such a pair, on 20,790 positions; we did not check theirs.
+
+So **the best number is between 8 and 12**. We do not know it.
 
 ## 2. What was known: six points, with the direction
 
@@ -49,9 +51,9 @@ The difference of the two lines is **u(X, P)·u(X, Q)**. So the shapes with at m
 
 We found these papers after writing the proof above.
 
-## 5. Why pairs that need many points exist
+## 5. Seven points are not enough
 
-This explains the construction of Domina and Ceriotti. Let n = n₀·n₁·n₂, without common divisors. Choose a pattern α on a clock with n₁ positions and a pattern β on a clock with n₂ positions. A position t is in X if
+The construction is the one of Domina and Ceriotti. Let n = n₀·n₁·n₂, where no two of the three numbers have a common divisor. Choose a pattern α on a clock with n₁ positions and a pattern β on a clock with n₂ positions. A position t is in X if
 
 - n₀ divides t, and t modulo n₁ is in α, or
 - n₀ does not divide t, and t modulo n₂ is in β.
@@ -60,7 +62,16 @@ Flip α only: this gives X′. To see a difference, a pattern must show the dire
 
 *Proof.* A pattern P is split in two by each position g: the part I that falls on multiples of n₀, and the rest J. So d(X, P) is a sum over the ways to split of d(α, I)·d(β, J). In s(X, P) − s(X′, P), each term becomes u(α, I)·u(β, J), up to sign. It is 0 if I has fewer than p points or J fewer than q points. ∎
 
-With n = 2·7·11 = 154 and three points in each pattern, p = q = 3, so the shapes agree up to 5 points. A [program](../computations/lengths_only/README.md) confirms it for one choice.
+**First example.** With n = 2·7·11 = 154 and three points in each pattern, p = q = 3, so the shapes agree up to 5 points. A [program](../computations/lengths_only/README.md) confirms it for one choice.
+
+**Patterns that hide their direction from 3 points.** Two points never show a direction. Some patterns also hide it from 3 points, so p = 4:
+
+- on a clock with 16 positions, β = {0, 1, 3, 4, 5, 6, 7, 10}. The opposite of a chosen position is never chosen. Write +1 on the chosen positions and −1 on the others: products of three values cancel over the whole turn, so 3-point counts depend only on distances;
+- on a clock with 135 positions, α = {0, 1, 2, 3, 4, 5, 7, 26, 28, 29, 31, 32, 34, 42, 45, 48, 53, 55, 56, 58, 59, 61, 80, 82, 83, 85, 86, 87, 88, 90, 93, 107, 109, 110, 112, 113, 115, 132, 134}. It mixes two symmetric pieces with different centres: the multiples of 3, symmetric about 0, and the others, symmetric about 3 modulo 27. That 3 points never show its direction is a finite check, done by Lean and by a program.
+
+Neither pattern is symmetric. With n = 7·135·16 = **15,120** and p = q = 4, this gives two sets of 7,104 points with the same shapes up to 7 points. They are not congruent: if they were, α or β would be symmetric.
+
+Lean checks all of this, from the two lists to the final statement. A separate [program](../computations/lengths_only/seven_points.cpp) finds no difference on 60,000 random patterns of 5 to 7 points, and differences with 8 points ([output](../computations/lengths_only/seven_points_output.txt)). We do not claim that 15,120 is the smallest possible.
 
 ## 6. What Lean checks
 
@@ -72,8 +83,11 @@ With n = 2·7·11 = 154 and three points in each pattern, p = q = 3, so the shap
 | If r points with the direction are enough in a finite commutative group, 2r points are enough without it | `Douze.double` |
 | 12 points are enough on every clock | `Douze.douze`, with Pebody's theorem as the assumption `Douze.Pebody` |
 | The version with r + j points | `Douze.plus_fin` |
+| Section 5: 7 points see no difference if 3 points do not show the directions of α and β | `Douze.sept` |
+| The two sets of section 5 are different if α and β are not symmetric | `Douze.autres` |
+| On a clock with 15,120 positions, two different sets have the same shapes up to 7 points | `Douze.huit`, no assumption |
 
-**Not in Lean.** Pebody's theorem; section 5; and the fact that two parts of a clock are congruent in the plane exactly when a rotation or a flip of the clock sends one to the other. This last point is easy: three points determine the circle, so an isometry between two parts with at least 3 points sends the circle to itself.
+**Not in Lean.** Pebody's theorem; the general rule p + q of section 5; and the fact that two parts of a clock are congruent in the plane exactly when a rotation or a flip of the clock sends one to the other. This last point is easy: three points determine the circle, so an isometry between two parts with at least 3 points sends the circle to itself.
 
 ## 7. Sources
 

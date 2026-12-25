@@ -1,0 +1,4 @@
+'Douze.sept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Douze.autres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Douze.petit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Douze.huit' depends on axioms: [propext, Classical.choice, Quot.sound]

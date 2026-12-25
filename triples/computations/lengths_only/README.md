@@ -11,6 +11,7 @@ For [note 21](../../notes/21_lengths_only.md). These are computations, not proof
 | `network.py` ([output](network_output.txt)) | Two networks of 8 cities: groups of cities, best trips | seconds |
 | `spacetime.cpp` ([output](spacetime_output.txt)) | Square grids, in the plane and in space-time | 1 minute |
 | `rings.py` ([output](rings_output.txt)) | Two kinds of published pairs, on 36 and 154 positions, that 4-point shapes do not separate | 1 minute |
+| `seven_points.cpp` ([output](seven_points_output.txt)) | Note 26: a pair on 15,120 positions, tested on random patterns of 5 to 8 points | 1 minute |
 | `clock_figure.py` | Draws the figure of the note | |
 
 ```bash

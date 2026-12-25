@@ -97,7 +97,7 @@ This rests on two small grids. A square grid also has more symmetries for t² + 
 - On a clock with 36 positions, {0, 1, 2, 3, 4, 5, 7, 10, 12, 15, 19, 20, 22, 23, 24, 25, 27, 28} and {0, 1, 2, 3, 4, 5, 6, 9, 14, 17, 18, 19, 21, 22, 24, 26, 27, 29} have the same 4-point shapes and are not congruent ([Mandereau, Ghisi, Amiot, Andreatta and Agon, 2011](https://core.ac.uk/download/47721109.pdf)). Our search stopped at 30 positions.
 - Domina and Ceriotti ([2026](https://arxiv.org/abs/2607.26984)) build larger pairs. One has 54 points on 154 positions and the same shapes up to 5 points. Their largest one, on 20,790 positions, agrees up to 7 points and differs at 8.
 
-We checked again the pair on 36 positions, and a pair of 54 points on 154 positions made with the construction of 2026 ([program](../computations/lengths_only/rings.py), [output](../computations/lengths_only/rings_output.txt)). We did not check the larger ones.
+We checked again the pair on 36 positions, and a pair of 54 points on 154 positions made with the construction of 2026 ([program](../computations/lengths_only/rings.py), [output](../computations/lengths_only/rings_output.txt)). We did not check the larger ones, but [note 26](26_twelve_points.md) gives a pair on 15,120 positions, checked in Lean, that also agrees up to 7 points.
 
 > **Question.** In our space of dimension 3, is some fixed number of points always enough? Pebody, Radcliffe and Scott conjecture it (2003). On a circle and in the plane, the answer is yes ([note 26](26_twelve_points.md)).
 

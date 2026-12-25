@@ -1,0 +1,5 @@
+sizes 7104 7104 congruent 0
+k=5 patterns 20000 differ 0
+k=6 patterns 20000 differ 0
+k=7 patterns 20000 differ 0
+k=8 patterns 20000 differ 90
