@@ -6,12 +6,13 @@ authors:
   - family-names: Cedrati
     given-names: Olivier
 repository-code: "https://github.com/cedrati/Homometry"
-date-released: 2026-12-23
+date-released: 2026-12-25
 keywords:
   - homometric sets
   - turnpike problem
   - phase retrieval
   - triple correlation
+  - Mahler measure
   - combinatorics
   - discrete geometry
   - reconstruction

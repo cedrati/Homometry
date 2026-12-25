@@ -75,7 +75,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-32 | Up to 7 unmatched triples, twins differ by the move of three points | up to 6: from TRI-10, so `COMPUTED`; exactly 7: `CONJECTURE`, true up to diameter 32 from 10 points up, and up to 26 for smaller sets | note 22 |
 | TRI-33 | For every n ≥ 10, a set with the size and the distances of A (TRI-4) is A or B, up to a shift or a flip | `LEAN_VERIFIED` | `UnJumeau.un_seul_jumeau`, note 23 |
 | TRI-34 | If A has a long full middle, its twins are A = bM and B = b°M, up to a flip, where b divides both ends | `LEAN_VERIFIED` for each step (`milieu_plein`, `Bords.classification_ensembles`, `une_tuile_laurent`); `WRITTEN_PROOF` for their assembly | note 24 |
-| TRI-35 | If A has a full middle from w to N − w, with N ≥ 10w + 10, exactly 7 unmatched triples force the family, whatever the ends | `WRITTEN_PROOF` that rests on a finite search (`COMPUTED`). The largest case was run with one program only | note 24 |
+| TRI-35 | If A has a full middle from w to N − w, with N ≥ 10w + 10, exactly 7 unmatched triples force the family, whatever the ends | `WRITTEN_PROOF` that rests on a finite search (`COMPUTED`), done with exact fractions and with a second program; not reproduced by others | note 24 |
 | TRI-36 | A set with a twin has Mahler measure at least ρ² = 1.7548…, where ρ³ = ρ + 1, and this bound is reached | `LEAN_VERIFIED`, with Smyth's theorem (1971) as an assumption for the bound; none for the equality case | `Prix.prix_minimal`, note 25 |
 | TRI-37 | On a clock of any size, the shapes with at most 12 points determine a set, up to a rotation or a flip | `LEAN_VERIFIED`, with Pebody's theorem (2004) as an assumption. `KNOWN`: it follows from Radcliffe and Scott | `Douze.douze`, note 26 |
 | TRI-38 | On a clock with 15,120 positions, two different sets have the same shapes up to 7 points | `LEAN_VERIFIED`; construction of Domina and Ceriotti, with other patterns | `Douze.huit`, note 26 |
@@ -101,7 +101,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 ## Limits, dead ends and corrections
 
-- The bound 7 rests on programs written by Claude. The uniqueness of the family with 7 is open in general. For sets with a long full middle it rests on a search whose largest case was run with one program only (note 24).
+- The bound 7 rests on programs written by Claude. The uniqueness of the family with 7 is open in general. For sets with a long full middle it rests on a search that no one else has reproduced (note 24).
 - The result for 4 and 5 unmatched triples depends on programs. Two of them agree, but both were written by Claude.
 - The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
 - An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
@@ -112,5 +112,5 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Next steps
 
 1. Have the search for 4, 5 and 6 unmatched triples checked by a program written by someone else.
-2. Settle whether the family with exactly 7 is unique. [Note 24](notes/24_long_middle_tiles.md) treats the sets with a long full middle; for the others, [note 22](notes/22_moved_part.md) reduces it to two statements. The case l = 6, s = 1 of note 24 should be run again with exact fractions.
+2. Settle whether the family with exactly 7 is unique. [Note 24](notes/24_long_middle_tiles.md) treats the sets with a long full middle; for the others, [note 22](notes/22_moved_part.md) reduces it to two statements. The search of note 24 should be repeated by a program written by someone else.
 3. Have the main note reviewed by a specialist.

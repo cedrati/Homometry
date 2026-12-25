@@ -63,8 +63,10 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, not a proof yet.** No one else has reproduced it |
 | This family is a tiling with one gap, for every size | ✅ Proved in Lean |
 | In this family, each set has exactly one twin ([how](triples/notes/23_single_twin.md)) | ✅ Proved in Lean |
-| It is the only one with exactly 7 when the middle is full and long ([how](triples/notes/24_long_middle_tiles.md)) | 💻 **Written proof that rests on a computer search.** Its largest case was run with one program only |
+| It is the only one with exactly 7 when the middle is full and long ([how](triples/notes/24_long_middle_tiles.md)) | 💻 **Written proof that rests on a computer search.** No one else has reproduced it |
 | A number read from the distances can tell that a set has no twin ([how](triples/notes/25_price_of_a_twin.md)) | ✅ Proved in Lean, assuming a theorem of Smyth (1971) |
+| On a clock, looking at 7 points at a time is not always enough ([how](triples/notes/26_twelve_points.md)) | ✅ Proved in Lean |
+| On a clock, looking at 12 points at a time is always enough ([how](triples/notes/26_twelve_points.md)) | ✅ Proved in Lean, assuming a theorem of Pebody (2004). 📚 Already known |
 | From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
 
 **Want a challenge?** Check the search with your own program, or prove the last line. Or break them.
@@ -83,6 +85,12 @@ Its twin uses the mirror tile {0, 4, 5}. The copies fit together and fill the mi
 
 **And each set has only one twin.** Whatever the size, no third set has the same distances. The proof brings the whole question down to placing four points. [Read the proof](triples/notes/23_single_twin.md).
 
+## Twins have a minimum price
+
+Every set of points has a "price", a number that can be computed from its distances alone. **A set that has a twin always costs at least 1.7548…** This is the square of the plastic number, 1.3247…, which the architect Hans van der Laan used for his proportions. Some twins cost exactly that. So below this price, the distances are enough: no twin can exist.
+
+The price does not explain the number 7, and above 1.7548… it says nothing. [Read the note](triples/notes/25_price_of_a_twin.md).
+
 ## What twins can do: two quasicrystals, one X-ray picture
 
 These twins also live in a sister project, [Cedra](https://github.com/cedrati/cedra). Used as windows, they draw **two different quasicrystals with exactly the same diffraction**. They can share 98 % of their points, or more, and diffraction still cannot tell them apart. Three points at a time can. [See the picture and the proof](https://github.com/cedrati/cedra/blob/main/docs/homometric-twins.md). The principle is due to Baake and Grimm (2007).
@@ -95,7 +103,9 @@ On a line, three points at a time always tell twins apart. In the plane or in sp
   <img src="assets/clock.svg" alt="Two clocks with 18 positions and 9 points each. One point moves, and it sees the others at the same distances, 1 to 8." width="640">
 </p>
 
-One point moves, and it still sees the others at 1, 2, …, 8 steps. The two figures have the same distances **and the same triangles**, yet they are different. Four points at a time tell these two apart, but not always: on a clock with 36 positions, two different sets share all their groups of four ([published in 2011](https://core.ac.uk/download/47721109.pdf)). Larger pairs need eight points at a time ([2026](https://arxiv.org/abs/2607.26984)), and twelve are always enough on a clock ([why](triples/notes/26_twelve_points.md)). When the dimension grows, the number of points needed grows too: no fixed number works for all dimensions. The example of the clock is checked in Lean. [Read the note](triples/notes/21_lengths_only.md).
+One point moves, and it still sees the others at 1, 2, …, 8 steps. The two figures have the same distances **and the same triangles**, yet they are different. Four points at a time tell these two apart, but not always: on a clock with 36 positions, two different sets share all their groups of four ([published in 2011](https://core.ac.uk/download/47721109.pdf)). Larger pairs need eight points at a time ([2026](https://arxiv.org/abs/2607.26984); we give one with 15,120 positions, checked in Lean).
+
+**On a clock, the right number is between 8 and 12.** We do not know which ([why](triples/notes/26_twelve_points.md)). When the dimension grows, the number of points needed grows too: no fixed number works for all dimensions. The example of the clock is checked in Lean. [Read the note](triples/notes/21_lengths_only.md).
 
 ## How the proof works
 
@@ -122,16 +132,11 @@ The case of 3 leftover triples splits into 7,560 systems of equations. A certifi
 
 Everything you need for the main result is in English. Older working notes are in French.
 
-## Please read this too
-
-- **No mathematician has reviewed this work yet.** Lean guarantees the exact statement in the file, nothing more.
-- **We do not claim it is new.** Others have listed homometric sets before, mostly on a circle. We found no earlier work that counts how many triples differ, but a search can miss things. [Our sources](BIBLIOGRAPHY.md).
-- **AI helped a lot.** Olivier Cedrati directed the work. Claude (Anthropic) and ChatGPT (OpenAI) wrote most of the proofs, code and notes, and checked each other.
-- **Found a mistake, a counterexample or a missing reference?** Please [open an issue](https://github.com/cedrati/Homometry/issues). It is the best help you can give.
+[Limits, use of AI and how to report a mistake](LIMITS.md)
 
 ## Cite and reuse
 
-**Keywords:** homometric sets · Z-related sets · turnpike problem · phase retrieval · triple correlation · 3-deck · combinatorics · discrete geometry · Lean 4 · Mathlib · formal verification · AI-assisted research
+**Keywords:** homometric sets · Z-related sets · turnpike problem · phase retrieval · triple correlation · 3-deck · Mahler measure · plastic number · combinatorics · discrete geometry · Lean 4 · Mathlib · formal verification · AI-assisted research
 
 By **Olivier Cedrati**, 2026. See [`CITATION.cff`](CITATION.cff). Code and Lean proofs: [Apache 2.0](LICENSE). Text and data: [CC BY 4.0](LICENSE-TEXT.md).
 

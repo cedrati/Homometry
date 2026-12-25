@@ -1,0 +1,86 @@
+== l s cycles: 5 2 10
+  level 0: 1 states, 0 leaves, 0s
+  level 1: 4 states, 0 leaves, 0s
+  level 2: 15 states, 0 leaves, 0s
+  level 3: 35 states, 0 leaves, 0s
+  level 4: 71 states, 0 leaves, 0s
+  level 5: 68 states, 0 leaves, 0s
+  level 6: 737 states, 0 leaves, 0s
+  level 7: 5495 states, 0 leaves, 1s
+  level 8: 19809 states, 10 leaves, 1s
+  searched below the last level: 0 states
+cycles 10: 26235 states, 10 edge solutions (doubled 0)
+EDGES red 0-13 1-12 3-16 4-15 7-9 | blue 0-7 1-15 3-4 9-16 12-13
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+EDGES red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+EDGES red 0-13 1-12 3-16 4-15 7-9 | blue 0-7 1-15 3-4 9-16 12-13
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+EDGES red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+EDGES red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+EDGES red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+COMPLETE red 0-13 1-12 3-16 4-15 7-9 (1,1) (7,7) | blue 0-7 1-15 3-4 9-16 12-13 (2,11) (2,11)
+COMPLETE red 0-4 1-3 3-7 6-10 7-9 (1,7) (1,7) | blue 0-7 1-9 3-4 3-10 6-7 (2,2) (4,4)
+STATUS done 10: stage 2 34736 nodes, 22s of computing, no overflow
+== l s cycles: 5 2 6+4
+  level 0: 1 states, 0 leaves, 0s
+  level 1: 4 states, 0 leaves, 0s
+  level 2: 10 states, 0 leaves, 0s
+  level 3: 19 states, 0 leaves, 0s
+  level 4: 27 states, 0 leaves, 0s
+  level 5: 36 states, 0 leaves, 0s
+  level 6: 355 states, 0 leaves, 0s
+  level 7: 2366 states, 0 leaves, 0s
+  level 8: 5254 states, 10 leaves, 0s
+  searched below the last level: 0 states
+cycles 6+4: 8072 states, 10 edge solutions (doubled 0)
+EDGES red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+EDGES red 0-3 1-8 2-4 5-7 6-9 | blue 0-6 1-2 3-9 4-5 7-8
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+EDGES red 0-3 1-2 4-5 6-9 7-8 | blue 0-6 1-8 2-4 3-9 5-7
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+EDGES red 0-3 1-8 2-4 5-7 6-9 | blue 0-6 1-2 3-9 4-5 7-8
+EDGES red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+EDGES red 0-3 1-2 4-5 6-9 7-8 | blue 0-6 1-8 2-4 3-9 5-7
+EDGES red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+COMPLETE red 0-4 1-3 3-7 6-10 7-9 (1,7) (1,7) | blue 0-7 1-9 3-4 3-10 6-7 (2,2) (4,4)
+STATUS done 6+4: stage 2 28688 nodes, 30s of computing, no overflow
+== l s cycles: 4 3 8
+  level 0: 1 states, 0 leaves, 0s
+  level 1: 3 states, 0 leaves, 0s
+  level 2: 6 states, 0 leaves, 0s
+  level 3: 10 states, 0 leaves, 0s
+  level 4: 13 states, 1 leaves, 0s
+  level 5: 78 states, 2 leaves, 0s
+  level 6: 188 states, 2 leaves, 0s
+  searched below the last level: 0 states
+cycles 8: 299 states, 5 edge solutions (doubled 5)
+STATUS done 8: stage 2 0 nodes, 0s of computing, no overflow
+== l s cycles: 4 3 4+4
+  level 0: 1 states, 0 leaves, 0s
+  level 1: 3 states, 0 leaves, 0s
+  level 2: 5 states, 0 leaves, 0s
+  level 3: 7 states, 0 leaves, 0s
+  level 4: 24 states, 1 leaves, 0s
+  level 5: 103 states, 6 leaves, 0s
+  level 6: 97 states, 9 leaves, 0s
+  searched below the last level: 0 states
+cycles 4+4: 240 states, 16 edge solutions (doubled 16)
+STATUS done 4+4: stage 2 0 nodes, 0s of computing, no overflow
+== l s cycles: 3 4 6
+  level 0: 1 states, 0 leaves, 0s
+  level 1: 2 states, 0 leaves, 0s
+  level 2: 3 states, 0 leaves, 0s
+  level 3: 5 states, 0 leaves, 0s
+  level 4: 10 states, 0 leaves, 0s
+  searched below the last level: 0 states
+cycles 6: 21 states, 0 edge solutions (doubled 0)
+STATUS done 6: stage 2 0 nodes, 0s of computing, no overflow
+== l s cycles: 2 5 4
+  level 0: 1 states, 0 leaves, 0s
+  level 1: 1 states, 0 leaves, 0s
+  searched below the last level: 0 states
+cycles 4: 2 states, 0 edge solutions (doubled 0)
+STATUS done 4: stage 2 0 nodes, 0s of computing, no overflow

@@ -1,7 +1,7 @@
 # With a long full middle, only the family has 7
 
 *Olivier Cedrati, with Claude (Anthropic). 25 December 2026.*
-*Status: a written proof that rests on a finite computer search (section 5). The search puts no bound on the size of the ends, but its largest case (l = 6, s = 1) was run with only one program, which uses random points: that case is not yet reproduced. Several steps are checked by Lean (section 7). No human has reviewed it.*
+*Status: a written proof that rests on a finite computer search (section 5). The search puts no bound on the size of the ends. Every case was done with exact fractions, and again with a different program. All these programs were written by Claude; no one else has reproduced the search. Several steps are checked by Lean (section 7). No human has reviewed it.*
 
 ## 1. Statement
 
@@ -84,7 +84,7 @@ For m = 7, the pairs (l, s) left are those with 1 ≤ l ≤ 6 and s = 7 − l. B
 | 5 | 2 | 2 |
 | 6 | 1 | 1, besides excluded ones as for l = 4 |
 
-So three candidates remain, if the case l = 6, s = 1 is complete. Now g = W·G, and W does not change when x, y, z are permuted. So W must be a product of factors of g with this property, and W is not constant (note 20: ‖W‖ ≥ 6). We factored g for the three candidates ([output](../computations/long_middle_tiles/factors_output.txt)).
+So three candidates remain. Now g = W·G, and W does not change when x, y, z are permuted. So W must be a product of factors of g with this property, and W is not constant (note 20: ‖W‖ ≥ 6). We factored g for the three candidates ([output](../computations/long_middle_tiles/factors_output.txt)).
 
 - For two of them, no product of factors has this property: we tested every product with two independent libraries, SymPy ([output](../computations/long_middle_tiles/invariant_products_output.txt)) and FLINT ([output](../computations/long_middle_tiles/factors_flint_output.txt)). They are excluded.
 - For the third one, up to a power, **g = (1 − x³)(1 − y³)(x³ + y³)·W_P**, where W_P is the six-term polynomial of the tile P = 1 − y² + y³. The only invariant product of factors is W_P itself, so W = ±W_P.
@@ -121,7 +121,8 @@ Lean 4.37.0, Mathlib `b19a33db`, files `LongMilieu`, `UneTuile` and `Bord` in [`
 ## 8. Checks
 
 - **The puzzle, l = 1 to 5.** Three programs give the same solutions. The last one (`solver4.cpp`) works with exact fractions, without random points or rounding, and stops if a number is too large.
-- **The puzzle, l = 6, s = 1.** Only the second program (`puzzle2.cpp`) has finished this case. It compares numbers at random points modulo 2⁶¹ − 1; the probability of an accidental coincidence during a run is estimated below 10⁻⁵. A run in exact fractions was started and not finished. **This is the weakest point of the proof.**
+- **The puzzle, l = 6, s = 1.** Two programs give the same single solution. `puzzle2.cpp` compares numbers at random points modulo 2⁶¹ − 1. `solver8.cpp` works with exact fractions, without random points; it takes about 20 minutes and visits about 8 million states. The intermediate lists agree too: of the 140 isolated edge configurations of the first program, 139 are printed by the second, and the last one lies in one of its families with two parameters.
+- **Weakest point.** Both programs come from the same author and use the same rules (Lemma 2). A program written by someone else is still needed.
 - All the programs were written by Claude. ChatGPT (OpenAI) audited an earlier version of this note. That audit led to the new proof of Lemma 2, to Lemma 3 and to the exact program. ChatGPT also checked the three solutions with its own program, but not that there are no others.
 - While writing `solver3.cpp`, a sign error made it lose the family. The error was seen for that reason, and fixed.
 - All 158 pairs with ends of at most 12 cells, with middles of 22 and 34 cells, follow the proposition: the tile divides both ends. They all satisfy the rules of the puzzle, and the six pairs with s = 0 have l multiple of 3 ([output](../computations/long_middle_tiles/conditions_output.txt)).
