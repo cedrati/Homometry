@@ -68,7 +68,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-29 | The tile of TRI-4 has the smallest possible asymmetry, 6 terms after division | `WRITTEN_PROOF` for the bound 6; `COMPUTED` for the uniqueness of the tile | note 20 |
 | TRI-30 | Twins with a long full middle and ends of at most 14 cells: only the family has 7, and the next value is 10 | `COMPUTED` | note 20 |
 | TRI-31 | The twins of TRI-4 are mirror images on a circle with n + 6 positions, and differ by the move of one tile | `WRITTEN_PROOF` | note 22 |
-| TRI-32 | Up to 7 unmatched triples, twins differ by the move of three points | up to 6: from TRI-10, so `COMPUTED`; exactly 7: `CONJECTURE`, true up to diameter 32 | note 22 |
+| TRI-32 | Up to 7 unmatched triples, twins differ by the move of three points | up to 6: from TRI-10, so `COMPUTED`; exactly 7: `CONJECTURE`, true up to diameter 32 from 10 points up, and up to 26 for smaller sets | note 22 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 
