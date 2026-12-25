@@ -64,7 +64,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-16 | With exactly 4 or 5 unmatched triples, the sets have 9 points. So from 10 points up, at least 6 triples are unmatched | `COMPUTED`: computer search, with exact certificates for the rejected cases | note 17, [small cases](computations/small_cases/README.md) |
 | TRI-17 | Identical ends: before the first asymmetry they only contain positions given by the unmatched triples; after it, A − B is fixed | `WRITTEN_PROOF` | note 17 |
 | TRI-24 | With lengths only, for every k there are different sets of 2k points on a sphere with the same k-point shapes, in dimension 2k + 1 | `WRITTEN_PROOF`, from a theorem of Spinoza and West | note 21 |
-| TRI-25 | With lengths only, on clocks up to 30 positions and in small cubes: triangles can fail, 4-point shapes never do | `COMPUTED` | note 21, [programs](computations/lengths_only/README.md) |
+| TRI-25 | With lengths only, on clocks up to 30 positions and in small cubes: triangles can fail, 4-point shapes never do. Beyond, they can: a pair on 36 positions was published in 2011 | `COMPUTED` | note 21, [programs](computations/lengths_only/README.md) |
 | TRI-26 | Two different sets of 9 points on a clock with 18 positions have the same distances and the same triangles | `LEAN_VERIFIED` | `Longueurs.horloge`, note 21 |
 | TRI-27 | Two networks can agree on all groups of k cities and have different best trips | `WRITTEN_PROOF`, from a theorem of Spinoza and West; `LEAN_VERIFIED` for 8 cities | `Longueurs.visite`, note 21 |
 | TRI-28 | Space-time grids (4 × 4 and 5 × 5) have no pair with the same triangles, unlike the plane | `COMPUTED`, up to 14 and 12 points | note 21 |

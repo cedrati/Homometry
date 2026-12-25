@@ -77,7 +77,7 @@ La plus petite confusion est 01001101 et 01101001, déjà donnée par Acharya et
 | Hypothèse | Test qui la ferait tomber |
 | --- | --- |
 | Moins de 7 triplets différents force 9 points, aussi dans le plan | Une paire du plan avec 10 points ou plus et m ≤ 6 |
-| Sur un cercle, deux ensembles de mêmes triplets non congruents ont au moins 6 quadruplets différents | Une paire de cercle avec 5 quadruplets différents ou moins |
+| Sur un cercle, deux ensembles de mêmes triplets non congruents ont au moins 6 quadruplets différents. **Réfutée le 25 décembre 2026** : une paire publiée en 2011, sur 36 positions, n’en a aucun ([note 21](21_lengths_only.md)) | Une paire de cercle avec 5 quadruplets différents ou moins |
 | La parité peut servir de contrôle d’erreur sur des triplets mesurés | Les erreurs courantes respectent la parité |
 | Sur un cercle dont le nombre de positions est premier, m ≥ 4 | Une paire avec m ≤ 3 sur un cercle premier |
 | Le périmètre du polygone de D borne m | Deux paires de même périmètre avec des m très différents |

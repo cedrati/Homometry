@@ -1,0 +1,11 @@
+Clock with 36 positions | 18 and 18 points of 36 | congruent: False
+   2-point shapes that differ: 0 of 153
+   3-point shapes that differ: 0 of 816
+   4-point shapes that differ: 0 of 3060
+   5-point shapes that differ: 512 of 8568
+   6-point shapes that differ: 3240 of 18564
+Clock with 154 positions | 54 and 54 points of 154 | congruent: False
+   2-point shapes that differ: 0 of 1431
+   3-point shapes that differ: 0 of 24804
+   4-point shapes that differ: 0 of 316251
+   5-point shapes that differ: 0 of 3162510

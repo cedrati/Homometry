@@ -10,6 +10,7 @@ For [note 21](../../notes/21_lengths_only.md). These are computations, not proof
 | `hypercube.py` ([output](hypercube_output.txt)) | Checks the construction of section 4 for k = 3, 4, 5 | seconds |
 | `network.py` ([output](network_output.txt)) | Two networks of 8 cities: groups of cities, best trips | seconds |
 | `spacetime.cpp` ([output](spacetime_output.txt)) | Square grids, in the plane and in space-time | 1 minute |
+| `rings.py` ([output](rings_output.txt)) | Two kinds of published pairs, on 36 and 154 positions, that 4-point shapes do not separate | 1 minute |
 | `clock_figure.py` | Draws the figure of the note | |
 
 ```bash
@@ -18,6 +19,7 @@ g++ -O3 -march=native cube3.cpp -o cube3 && ./cube3
 g++ -O3 -march=native cube4.cpp -o cube4 && ./cube4 4 8
 python3 hypercube.py
 python3 network.py
+python3 rings.py
 g++ -O3 -march=native spacetime.cpp -o spacetime && ./spacetime 5 1 12 && ./spacetime 5 -1 12
 ```
 

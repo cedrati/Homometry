@@ -1,7 +1,7 @@
 # When only lengths are known: circle, cube, sphere
 
 *Olivier Cedrati, with Claude (Anthropic). 24 December 2026.*
-*Status: sections 1, 4 and 5 are written proofs; sections 4 and 5 rest on a theorem of Spinoza and West. Sections 2, 3 and 6 are searches by computer. The clock, the cube example and the two networks of 8 cities are checked in Lean ([`Longueurs`](../lean/README.md)); the searches are not. Section 7 is a question. No human has reviewed this note.*
+*Status: sections 1, 4 and 5 are written proofs; sections 4 and 5 rest on a theorem of Spinoza and West. Sections 2, 3 and 6 are searches by computer. The clock, the cube example and the two networks of 8 cities are checked in Lean ([`Longueurs`](../lean/README.md)); the searches are not. Section 7 was a question; published examples answer it. No human has reviewed this note.*
 
 On the line, twins with the same distances always differ in at least 4 triples ([main note](01_main_note.md)). There, a difference keeps its direction. This note looks at points in the plane, in space or on a sphere, when we only know **lengths**.
 
@@ -30,7 +30,9 @@ One point moves. Before and after, it sees the eight others at distances 1, 2, �
 
 - pairs with the same triangles exist only for 18, 20, 21, 24, 26, 27, 28 and 30 positions;
 - they have at least 9 points, and 9 is reached for 18, 24 and 30 positions;
-- **the 4-point shapes always tell the two sets apart.**
+- **up to 30 positions, the 4-point shapes always tell the two sets apart.** With 36 positions they can fail (section 7).
+
+Such pairs were already known: Mandereau and co-authors gave another pair of 9 points on 18 positions in [2011](https://core.ac.uk/download/47721109.pdf), and their table up to 37 positions contains the same list of sizes.
 
 ## 3. In a cube
 
@@ -79,23 +81,31 @@ In the plane, the smallest pairs have 8 points. In space-time, we found none.
 
 This rests on two small grids. A square grid also has more symmetries for t² + x² than for t² − x², which may explain part of the difference.
 
-## 7. The question that remains
+## 7. How many points are enough?
 
 | Where | Points to look at together |
 | --- | --- |
 | On a line, with the directions | 3 are enough (known) |
-| On a circle or in a cube, lengths only | 3 are not enough; 4 were enough in every case we tried |
+| On a circle, lengths only | 4 are not enough, and even 7 are not (published, see below) |
+| In a small cube, lengths only | 3 are not enough; 4 were enough in every case we tried |
 | In space-time, small grids | 3 were enough in every case we tried |
 | In any dimension, or in a network of costs | no fixed number is enough |
 
-> **Question.** In our space of dimension 3, are the 4-point shapes always enough?
+> **Correction, 25 December 2026.** This note asked if the 4-point shapes are always enough in our space of dimension 3. **The answer is no, already in the plane.** The examples were published before or independently of this note, and we had missed them.
 
-We have no proof, and only small cases support it. A counterexample could be large.
+- On a clock with 36 positions, {0, 1, 2, 3, 4, 5, 7, 10, 12, 15, 19, 20, 22, 23, 24, 25, 27, 28} and {0, 1, 2, 3, 4, 5, 6, 9, 14, 17, 18, 19, 21, 22, 24, 26, 27, 29} have the same 4-point shapes and are not congruent ([Mandereau, Ghisi, Amiot, Andreatta and Agon, 2011](https://core.ac.uk/download/47721109.pdf)). Our search stopped at 30 positions.
+- Domina and Ceriotti ([2026](https://arxiv.org/abs/2607.26984)) build larger pairs. One has 54 points on 154 positions and the same shapes up to 5 points. Their largest one, on 20,790 positions, agrees up to 7 points and differs at 8.
+
+We checked again the pair on 36 positions, and a pair of 54 points on 154 positions made with the construction of 2026 ([program](../computations/lengths_only/rings.py), [output](../computations/lengths_only/rings_output.txt)). We did not check the larger ones.
+
+> **Question.** On a circle, or in our space of dimension 3, is some fixed number of points always enough?
 
 ## 8. What is known
 
 We made a short search only. We do not claim that these examples are new.
 
+- Mandereau, Ghisi, Amiot, Andreatta and Agon, *Discrete phase retrieval in musical structures* ([2011](https://core.ac.uk/download/47721109.pdf)): different sets on a clock with the same 3-point or 4-point shapes. Read in part.
+- Domina and Ceriotti, *Using large language models to probe the limits of atom-centered structural descriptors* ([2607.26984](https://arxiv.org/abs/2607.26984)): pairs that agree up to 7 points. Read in part.
 - Boutin and Kemper: most point sets are determined by their distances ([math/0304192](https://arxiv.org/abs/math/0304192)).
 - Jiao, Stillinger and Torquato study sets of points with the same pair distances ([0908.1366](https://arxiv.org/abs/0908.1366)).
 - Pozdnyakov and Ceriotti give different clouds of atoms that common machine-learning descriptions cannot separate ([2201.07136](https://arxiv.org/abs/2201.07136)). Their descriptions are not the k-point shapes used here.

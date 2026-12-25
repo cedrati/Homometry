@@ -29,6 +29,8 @@
 | --- | --- |
 | Jedrzejewski, Johnson, *The Structure of Z-related Sets* ([arXiv](https://arxiv.org/abs/1304.6608)) | Homometric sets on small circles, for music theory |
 | Erickson, Jones, *Homometric subsets of ℤₙ with cardinality 5* ([arXiv](https://arxiv.org/abs/2412.08997)) | All 5-point homometric sets on a circle |
+| Mandereau, Ghisi, Amiot, Andreatta, Agon, *Discrete phase retrieval in musical structures*, J. Math. Music 5 (2011), 99–116 ([PDF](https://core.ac.uk/download/47721109.pdf)) | Pairs on a clock with the same 3-point shapes (18 positions) and 4-point shapes (36 positions). Used in note 21 |
+| Domina, Ceriotti, *Using large language models to probe the limits of atom-centered structural descriptors* (2026) ([arXiv](https://arxiv.org/abs/2607.26984)) | Pairs on a circle that agree up to 7 points. Used in note 21 |
 
 ## Recent related work (December 2026)
 
