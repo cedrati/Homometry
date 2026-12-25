@@ -10,29 +10,29 @@ Notation as in [note 16](16_scale_lemma.md): $A$ and $B$ are homometric, not con
 For $0 \le m \lt N$, let
 
 - $S_{m}$ is the sum over $c$ from 0 to $m$ of $A_{c} A_{N-m+c} y^{-c}$,
-- $S'_{m}$ is the same sum with $y^{-(m-c)}$,
-- $R_{m}$ and $R'_{m}$ are the same for $B$.
+- $S_{m}'$ is the same sum with $y^{-(m-c)}$,
+- $R_{m}$ and $R_{m}'$ are the same for $B$.
 
 These polynomials only use points at distance at most $m$ from the ends. Taking the part of $x$-exponent $N - m$ gives
 
-> **$S_{m} A + S'_{m} A^{\ast} - R_{m} B - R'_{m} B^{\ast} = T_{m}$.**
+> **$S_{m} A + S_{m}' A^{\ast} - R_{m} B - R_{m}' B^{\ast} = T_{m}$.**
 
-**This is the key remark:** the unknowns $A$, $A^{\ast}$, $B$, $B^{\ast}$ are the same for every $m$. So all these equations must be compatible, even while most of $A$ and $B$ is unknown. If polynomials $c_{m}$ satisfy $\sum c_{m} (S_{m}, S'_{m}, R_{m}, R'_{m}) = 0$, then $\sum c_{m} T_{m} = 0$.
+**This is the key remark:** the unknowns $A$, $A^{\ast}$, $B$, $B^{\ast}$ are the same for every $m$. So all these equations must be compatible, even while most of $A$ and $B$ is unknown. If polynomials $c_{m}$ satisfy $\sum c_{m} (S_{m}, S_{m}', R_{m}, R_{m}') = 0$, then $\sum c_{m} T_{m} = 0$.
 
 ## 2. Identical ends
 
 **Proposition.** Suppose that $A$ and $B$ agree at all distances at most $L$ from both ends. Let $k \ge 1$ be the first position where $A$ is not symmetric, that is $A_{k} \ne A_{N-k}$. Write $E = A - B$.
 
 1. If $0 \lt m \le L$, $m \lt k$, and $m$ is in $A$, then $N - m$ is a side of an unmatched triple.
-2. If $k \le L$, then $\pm(y^{-k} - 1) E = T_{k} - S'_{k} T_{0}$.
+2. If $k \le L$, then $\pm(y^{-k} - 1) E = T_{k} - S_{k}' T_{0}$.
 
-**Proof.** For $m \le L$ we have $R_{m} = S_{m}$ and $R'_{m} = S'_{m}$, so $S_{m} E + S'_{m} E^{\ast} = T_{m}$. For $m = 0$ this is $E + E^{\ast} = T_{0}$. Subtracting,
+**Proof.** For $m \le L$ we have $R_{m} = S_{m}$ and $R_{m}' = S_{m}'$, so $S_{m} E + S_{m}' E^{\ast} = T_{m}$. For $m = 0$ this is $E + E^{\ast} = T_{0}$. Subtracting,
 
-$$(S_{m} - S'_{m}) E = T_{m} - S'_{m} T_{0}.$$
+$$(S_{m} - S_{m}') E = T_{m} - S_{m}' T_{0}.$$
 
-For $m \lt k$, the ends are symmetric, so $S_{m} = S'_{m}$ and $T_{m} = S_{m} T_{0}$. Here $T_{0} \ne 0$, by the mirror remark of note 16. If $m$ is in $A$, so is $N - m$, and $S_{m} \ne 0$. So $T_{m} \ne 0$, which proves 1.
+For $m \lt k$, the ends are symmetric, so $S_{m} = S_{m}'$ and $T_{m} = S_{m} T_{0}$. Here $T_{0} \ne 0$, by the mirror remark of note 16. If $m$ is in $A$, so is $N - m$, and $S_{m} \ne 0$. So $T_{m} \ne 0$, which proves 1.
 
-For $m = k$, the terms with $0 \lt c \lt k$ cancel in $S_{k} - S'_{k}$, by symmetry. What is left is $(A_{k} - A_{N-k})(y^{-k} - 1)$, which proves 2. ∎
+For $m = k$, the terms with $0 \lt c \lt k$ cancel in $S_{k} - S_{k}'$, by symmetry. What is left is $(A_{k} - A_{N-k})(y^{-k} - 1)$, which proves 2. ∎
 
 **In words.** Long identical ends are not free. Until the first asymmetry, they can only contain the few positions given by the unmatched triples. From the first asymmetry on, the whole difference $A - B$ is fixed.
 

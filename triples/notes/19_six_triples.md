@@ -18,11 +18,11 @@ Some branches of the search never end: the sets fill up with long regular blocks
 
 **Proof.** The part of $U(Q)$ with $x$-exponent $N$ is $D = Q - Q^{\ast}$. It is not 0: otherwise $Q$ would be symmetric and $U(Q) = 0$. It is the same for $Q'$, so $Z = Q' - Q$ is symmetric. Suppose $Z \ne 0$, and let $j$ be its first exponent, with coefficient $\delta$. Then $0 \lt j \le N/2$.
 
-For $i \le N$, write $S_{i}$ for the sum over $c + c' = i$ of $q_{c} q_{N-c'} y^{-c}$, and $S'_{i}$ for the same sum with $y^{-c'}$. The part of $U(Q)$ with $x$-exponent $N - i$ is $S_{i} Q - S'_{i} Q^{\ast}$. For $0 \lt i \lt j$ these sums are the same for $Q$ and $Q'$, so $(S_{i} - S'_{i}) Z = 0$ and $S_{i} = S'_{i}$. It follows by induction that $q_{i} = q_{N-i}$ for $i \lt j$. Hence $S_{j} - S'_{j} = \varepsilon (y^{-j} - 1)$, with $\varepsilon = q_{j} - q_{N-j}$.
+For $i \le N$, write $S_{i}$ for the sum over $c + c' = i$ of $q_{c} q_{N-c'} y^{-c}$, and $S_{i}'$ for the same sum with $y^{-c'}$. The part of $U(Q)$ with $x$-exponent $N - i$ is $S_{i} Q - S_{i}' Q^{\ast}$. For $0 \lt i \lt j$ these sums are the same for $Q$ and $Q'$, so $(S_{i} - S_{i}') Z = 0$ and $S_{i} = S_{i}'$. It follows by induction that $q_{i} = q_{N-i}$ for $i \lt j$. Hence $S_{j} - S_{j}' = \varepsilon (y^{-j} - 1)$, with $\varepsilon = q_{j} - q_{N-j}$.
 
-*If $2j \lt N$*, passing from $Q$ to $Q'$ adds $\sigma = \delta (1 + y^{-j})$ to both $S_{j}$ and $S'_{j}$. Comparing the parts with $x$-exponent $N - j$ gives
+*If $2j \lt N$*, passing from $Q$ to $Q'$ adds $\sigma = \delta (1 + y^{-j})$ to both $S_{j}$ and $S_{j}'$. Comparing the parts with $x$-exponent $N - j$ gives
 
-$\sigma D + (S_{j} - S'_{j}) Z = 0$, that is $\delta (1 + y^{-j}) D = \varepsilon (1 - y^{-j}) Z$.
+$\sigma D + (S_{j} - S_{j}') Z = 0$, that is $\delta (1 + y^{-j}) D = \varepsilon (1 - y^{-j}) Z$.
 
 If $\varepsilon = 0$, then $D = 0$, a contradiction. If not, $D$ starts with $\varepsilon y^{j}$ and $Z$ with $\delta y^{j}$. The lowest terms are $\delta\varepsilon$ on the left and $-\varepsilon\delta$ on the right, a contradiction.
 

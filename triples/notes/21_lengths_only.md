@@ -5,7 +5,7 @@
 
 On the line, twins with the same distances always differ in at least 4 triples ([main note](01_main_note.md)). There, a difference keeps its direction. This note looks at points in the plane, in space or on a sphere, when we only know **lengths**.
 
-The *$k$-point shapes* of a set are the shapes of all its subsets with $k$ points, up to isometry (reflections included), counted with multiplicity. For $k = 2$ these are the distances, for $k = 3$ the triangles.
+The *k-point shapes* of a set are the shapes of all its subsets with $k$ points, up to isometry (reflections included), counted with multiplicity. For $k = 2$ these are the distances, for $k = 3$ the triangles.
 
 ## 1. One differing triangle is impossible
 
@@ -21,8 +21,8 @@ Two is possible, already for 4 points in the plane ([note 08](08_dimensions_and_
 
 Take a clock with 18 positions, and
 
-- $A = \lbrace2, 5, 7, 8, 11, ^{\ast \ast}13^{\ast \ast}, 14, 16, 17\rbrace$,
-- $B = \lbrace2, 5, 7, 8, ^{\ast \ast}10^{\ast \ast}, 11, 14, 16, 17\rbrace$.
+- $A = \lbrace2, 5, 7, 8, 11, \mathbf{13}, 14, 16, 17\rbrace$,
+- $B = \lbrace2, 5, 7, 8, \mathbf{10}, 11, 14, 16, 17\rbrace$.
 
 One point moves. Before and after, it sees the eight others at distances 1, 2, …, 8 steps, once each. The two sets have **the same distances and the same triangles**, and no isometry sends one to the other: their 4-point shapes differ. This example is checked in Lean (`Longueurs.horloge`).
 

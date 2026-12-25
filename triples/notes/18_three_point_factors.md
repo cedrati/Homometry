@@ -9,7 +9,7 @@ Let $A$ and $B$ be homometric, not congruent. As in the [main note](01_main_note
 
 Then 24 $m(A, B) = \lVert UV\rVert \le \lVert U\rVert \lVert V\rVert$, so **$m \le 6 t(P) t(Q)$**. If $t(P) = t(Q) = 1$, then $m \le 6$. ChatGPT asked for the converse: does $m = 6$ force $t(P) = t(Q) = 1$? And does this give 9 points?
 
-The second question needs care. The main note proves "$t(P) = 1$ forces three points" for *sets*. Here $P$ may have other coefficients, and then the statement is **false in general**: $P = 1 + 3y + 2y^{2}$ has $t(P) = 1$. It becomes true with the condition below, which always holds here.
+The second question needs care. The main note proves “$t(P) = 1$ forces three points” for *sets*. Here $P$ may have other coefficients, and then the statement is **false in general**: $P = 1 + 3y + 2y^{2}$ has $t(P) = 1$. It becomes true with the condition below, which always holds here.
 
 ## 1. Factors with $t = 1$
 
@@ -24,13 +24,13 @@ The second question needs care. The main note proves "$t(P) = 1$ forces three po
 
 **Proof of 2.** If $\lVert U\rVert = 12$, then $P - P^{\ast} = D$ with $D = \pm(y^{a} - y^{N-a})$, $0 \lt a \lt N/2$, and $U$ vanishes inside the hexagon. Replacing $P$ by $P^{\ast}$ if needed, take the sign +.
 
-For $0 \lt j \lt N$, the part of $U$ with $x$-exponent $N - j$ is $S_{j} P - S'_{j} P^{\ast}$, where $S_{j}$ is the sum over $i + i' = j$ of $p_{i} p_{N-i'} y^{-i}$, and $S'_{j}$ the same with $y^{-i'}$. On this line only the exponents $-j$ and $N$ are on the edge of the hexagon. So
+For $0 \lt j \lt N$, the part of $U$ with $x$-exponent $N - j$ is $S_{j} P - S_{j}' P^{\ast}$, where $S_{j}$ is the sum over $i + i' = j$ of $p_{i} p_{N-i'} y^{-i}$, and $S_{j}'$ the same with $y^{-i'}$. On this line only the exponents $-j$ and $N$ are on the edge of the hexagon. So
 
-$S_{j} P - S'_{j} P^{\ast} = c y^{-j} + c' y^{N}$. (1)
+$S_{j} P - S_{j}' P^{\ast} = c y^{-j} + c' y^{N}$. (1)
 
-Let $j$ be the least positive index with $p_{j}$ or $p_{N-j}$ nonzero. Then $S_{j} = p_{N-j} + p_{j} y^{-j}$ and $S'_{j} = p_{j} + p_{N-j} y^{-j}$. Since $P^{\ast} = P - D$, (1) becomes
+Let $j$ be the least positive index with $p_{j}$ or $p_{N-j}$ nonzero. Then $S_{j} = p_{N-j} + p_{j} y^{-j}$ and $S_{j}' = p_{j} + p_{N-j} y^{-j}$. Since $P^{\ast} = P - D$, (1) becomes
 
-$(p_{j} - p_{N-j}) (y^{-j} - 1) P + S'_{j} D = c y^{-j} + c' y^{N}$. (2)
+$(p_{j} - p_{N-j}) (y^{-j} - 1) P + S_{j}' D = c y^{-j} + c' y^{N}$. (2)
 
 *If $j \ne a$*, then $p_{j} = p_{N-j} = p \ne 0$, because $j \le N/2$ and $D$ has no term $y^{j}$. The left side is $p (1 + y^{-j}) D$, which is not zero and has all its exponents strictly between $-j$ and $N$. This contradicts (2).
 

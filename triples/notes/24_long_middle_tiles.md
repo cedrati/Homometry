@@ -110,7 +110,7 @@ Lean 4.37.0, Mathlib `b19a33db`, files `LongMilieu`, `UneTuile` and `Bord` in [`
 | Lemma 1 | `milieu_plein` | Complete: sets of integers, distances as in the rest of the project |
 | Proposition, from the sets to their ends | `classification_ensembles` ([`autres/Bords`](../lean/README.md), note 11) | Two sets with a full middle have the same differences exactly when their ends satisfy the two equations. With Lemma 1, it applies here with $K = 2w + 1$ |
 | Proposition | `une_tuile_laurent` | The algebra, from the two equations on the ends to the tile $b$. It works with the real polynomials in $y$ and $1/y$; for this, Lean proves that they have unique factorization (`UniqueFactorizationMonoid ℤ[T;T⁻¹]`, which Mathlib did not have) |
-| Proposition | `cle`, `miroir_associe` | The identity $(pp^{\circ} - tt^{\circ})(qq^{\circ} - rr^{\circ})$ and the step "$xx^{\circ} = zz^{\circ}$ without common factor gives $z = \pm x^{\circ}$" |
+| Proposition | `cle`, `miroir_associe` | The identity $(pp^{\circ} - tt^{\circ})(qq^{\circ} - rr^{\circ})$ and the step “$xx^{\circ} = zz^{\circ}$ without common factor gives $z = \pm x^{\circ}$” |
 | Section 4, $l = 0$ and "doubled" solutions | `G_nul` | If $G = 0$, then $v = -u$. It holds over any domain, so also modulo 2 |
 | Section 4, $s = 0$ | `paires` | Two pairs with the same sum and product are equal |
 | Section 5, third candidate | `candidat` | The factorization of $g$ |

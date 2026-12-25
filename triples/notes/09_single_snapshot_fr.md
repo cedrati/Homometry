@@ -95,7 +95,7 @@ Pour chaque support $A$ de $[0, D]$ avec $D \le 11$, tous les $2^{D}$ champs de 
 | pgcd 1, clichés réels | 2 005 | aucun |
 | pgcd supérieur à 1 | 41 | oui, comme attendu |
 
-Le critère est que le plus petit coefficient dépasse nettement l’erreur de calcul (3,$4\cdot10^{-4}$ au minimum en complexe et 7,$9\cdot10^{-6}$ en réel, contre environ $10^{-16}$ pour les vrais trous). Ce contrôle illustre le théorème, il ne le prouve pas. Le cas réel n’est pas couvert par la preuve, car $c$ et $\mathrm{conj}(c)$ n’y sont plus indépendants.
+Le critère est que le plus petit coefficient dépasse nettement l’erreur de calcul ($3{,}4\cdot10^{-4}$ au minimum en complexe et $7{,}9\cdot10^{-6}$ en réel, contre environ $10^{-16}$ pour les vrais trous). Ce contrôle illustre le théorème, il ne le prouve pas. Le cas réel n’est pas couvert par la preuve, car $c$ et $\mathrm{conj}(c)$ n’y sont plus indépendants.
 
 **Contrôle exact de l’étape 3.** Pour les 982 supports de pgcd 1, d’au moins trois éléments, avec $D \le 10$, un calcul en arithmétique exacte a trouvé un polynôme dont 1 est la seule racine multiple, exactement double, avec des coefficients extrêmes non nuls. De même pour les 179 trinômes avec $q \le 24$.
 

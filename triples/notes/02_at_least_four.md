@@ -91,7 +91,7 @@ So, modulo 4, the left side is the same for $A$ and for $B$. The rest of the pro
 
 ## 5. What about 7?
 
-The values $m = 4$, 5 and 6 all occur at 9 points. So the goal is not to rule them out, but to show that they force $n = 9$. The conjecture "$m \ge 7$ for $n \ge 10$" says exactly this: if $m \le 6$, then $n \le 9$.
+The values $m = 4$, 5 and 6 all occur at 9 points. So the goal is not to rule them out, but to show that they force $n = 9$. The conjecture “$m \ge 7$ for $n \ge 10$” says exactly this: if $m \le 6$, then $n \le 9$.
 
 **What parity leaves** (no bound on size; the sign test was later redone [with exact certificates](../computations/m4_m5/README_fr.txt)):
 

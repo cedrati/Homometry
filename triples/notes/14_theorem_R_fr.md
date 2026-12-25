@@ -94,14 +94,14 @@ Les huit cibles des deux dernières lignes viennent toutes d’une seule paire, 
 
 ## Déficit quadratique : mission du 21 décembre
 
-Notations : $Q$ = quadriques fournies par les classes (partie de degré 2 de l’idéal du cône), Ibr = idéal des formes nulles sur toutes les branches, déficit $\delta_{d} = \dim \mathrm{Ibr}_{d} - \dim Q_{d}$. Tous les calculs de cette section sont exacts sur $Q$ : rangs entiers, branches énumérées exhaustivement.
+Notations : $Q$ = quadriques fournies par les classes (partie de degré 2 de l’idéal du cône), Ibr = idéal des formes nulles sur toutes les branches, déficit $`\delta_{d} = \dim \mathrm{Ibr}_{d} - \dim Q_{d}`$. Tous les calculs de cette section sont exacts sur $Q$ : rangs entiers, branches énumérées exhaustivement.
 
 **Preuve.** On a toujours $Q \subseteq \mathrm{Ibr}$, car $V(I)$ est la réunion des branches. Donc $\delta_{2} \gt 0$ implique que le cône n’est pas réduit, sans autre hypothèse. Réciproquement, d’après Derksen et Sidman, l’idéal de $s$ sous-espaces est engendré en degré ≤ $s$ ; le cône est donc réduit si et seulement si $\delta_{d} = 0$ pour tout $d \le s$, où $s$ est le nombre de branches. Le premier degré $\rho$ où les deux idéaux divergent vaut donc au plus $s$.
 
 **Calcul exact, cas obligatoires.**
 
-- $A = B = \lbrace0,1,2,3,4\rbrace$ : $\dim T = 6$, deux branches de dimension 4. Seules 3 classes ont une multiplicité au moins 2, d’où 3 quadriques, alors que $\mathrm{Ibr}_{2}$ est de dimension 4 : $\delta_{2} = 1$. Témoin hors de $Q$ : $(x_{0} - x_{3})(x_{0} - x_{1} - x_{2} + x_{3})$, nul sur les deux branches.
-- Paire à 12 points : $\dim T = 9$, branches de dimensions 5, 4, 3, 3, 3. Le 13 : 14 classes donnent une quadrique, liées par une seule relation, la somme alternée des classes 1 à 14. Le 16 : dimension exacte de $\mathrm{Ibr}_{2}$ (45 quadriques en 9 variables). $\delta_{2} = 3$. Témoin : $(2x_{0} + x_{1})(x_{2} + x_{4} + x_{6} + x_{8})$.
+- $A = B = \lbrace0,1,2,3,4\rbrace$ : $\dim T = 6$, deux branches de dimension 4. Seules 3 classes ont une multiplicité au moins 2, d’où 3 quadriques, alors que $`\mathrm{Ibr}_{2}`$ est de dimension 4 : $\delta_{2} = 1$. Témoin hors de $Q$ : $(x_{0} - x_{3})(x_{0} - x_{1} - x_{2} + x_{3})$, nul sur les deux branches.
+- Paire à 12 points : $\dim T = 9$, branches de dimensions 5, 4, 3, 3, 3. Le 13 : 14 classes donnent une quadrique, liées par une seule relation, la somme alternée des classes 1 à 14. Le 16 : dimension exacte de $`\mathrm{Ibr}_{2}`$ (45 quadriques en 9 variables). $\delta_{2} = 3$. Témoin : $(2x_{0} + x_{1})(x_{2} + x_{4} + x_{6} + x_{8})$.
 
 Dans les deux cas, le témoin est un produit de deux formes linéaires : chacune s’annule sur une partie des branches, et leur produit sur toutes.
 
