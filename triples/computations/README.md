@@ -24,6 +24,7 @@ This takes about 2 seconds and should accept the certificates for 2 and 3 unmatc
 | [`six_triples/`](six_triples/README.md) | Which pairs have exactly 6 unmatched triples? All have 9 points |
 | [`three_point_factors/`](three_point_factors/README.md) | Factors of the pairs, and the family with seven as a tiling with one gap |
 | [`lengths_only/`](lengths_only/README.md) | On a circle or in a cube, which sets have the same triangles? |
+| [`moved_part/`](moved_part/README.md) | Which twins differ by the move of a small part? |
 | `m4_m5/` | Exploration of 4 and 5 unmatched triples, and all pairs up to diameter 27 |
 | `circle_and_strings/` | Sets on a circle (6 to 22 positions) and binary strings |
 | `mod9/` | Quadruples modulo 9: a negative result |

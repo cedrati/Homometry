@@ -26,6 +26,7 @@ flowchart TD
 | [Identical ends](notes/17_identical_ends.md) | English | Why 4 or 5 unmatched triples force 9 points |
 | [Six triples](notes/19_six_triples.md) | English | The computer search that gives at least 7 from 10 points up |
 | [Three-point factors](notes/18_three_point_factors.md) | English | Why pairs with 4 to 6 unmatched triples are made of two factors with three points |
+| [Moving a part](notes/22_moved_part.md) | English | The family as one necklace cut at two places, or one tile that moves; what remains for the uniqueness of 7 |
 | [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere, in a network, in space-time: how many points must we look at together? |
 | [Why seven?](notes/20_why_seven.md) | English | The family is a tiling with one gap, why the 7 never moves, and some hypotheses |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
@@ -66,6 +67,8 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-28 | Space-time grids (4 × 4 and 5 × 5) have no pair with the same triangles, unlike the plane | `COMPUTED`, up to 14 and 12 points | note 21 |
 | TRI-29 | The tile of TRI-4 has the smallest possible asymmetry, 6 terms after division | `WRITTEN_PROOF` for the bound 6; `COMPUTED` for the uniqueness of the tile | note 20 |
 | TRI-30 | Twins with a long full middle and ends of at most 14 cells: only the family has 7, and the next value is 10 | `COMPUTED` | note 20 |
+| TRI-31 | The twins of TRI-4 are mirror images on a circle with n + 6 positions, and differ by the move of one tile | `WRITTEN_PROOF` | note 22 |
+| TRI-32 | Up to 7 unmatched triples, twins differ by the move of three points | up to 6: from TRI-10, so `COMPUTED`; exactly 7: `CONJECTURE`, true up to diameter 32 | note 22 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 
@@ -99,5 +102,5 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Next steps
 
 1. Have the search for 4, 5 and 6 unmatched triples checked by a program written by someone else.
-2. Settle whether the family with exactly 7 is unique. [Note 20](notes/20_why_seven.md) suggests a way.
+2. Settle whether the family with exactly 7 is unique. [Note 22](notes/22_moved_part.md) reduces it to two statements.
 3. Have the main note reviewed by a specialist.
