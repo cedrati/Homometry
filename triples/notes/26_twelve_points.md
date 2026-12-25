@@ -5,7 +5,7 @@
 
 ## 1. The question
 
-Take a clock with $n$ equally spaced positions, and choose some of them. The *shapes with $k$ points* of this set are the shapes of all its parts with $k$ points, up to a rotation or a flip, counted with multiplicity.
+Take a clock with $n$ equally spaced positions, and choose some of them. The *shapes* with $k$ points of this set are the shapes of all its parts with $k$ points, up to a rotation or a flip, counted with multiplicity.
 
 [Note 21](21_lengths_only.md) shows that shapes with 3 or 4 points are not always enough to recognize a set. Is some fixed number always enough, whatever the size of the clock?
 

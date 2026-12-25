@@ -20,13 +20,13 @@ Some branches of the search never end: the sets fill up with long regular blocks
 
 For $i \le N$, write $S_{i}$ for the sum over $c + c' = i$ of $q_{c} q_{N-c'} y^{-c}$, and $S_{i}'$ for the same sum with $y^{-c'}$. The part of $U(Q)$ with $x$-exponent $N - i$ is $S_{i} Q - S_{i}' Q^{\ast}$. For $0 \lt i \lt j$ these sums are the same for $Q$ and $Q'$, so $(S_{i} - S_{i}') Z = 0$ and $S_{i} = S_{i}'$. It follows by induction that $q_{i} = q_{N-i}$ for $i \lt j$. Hence $S_{j} - S_{j}' = \varepsilon (y^{-j} - 1)$, with $\varepsilon = q_{j} - q_{N-j}$.
 
-*If $2j \lt N$*, passing from $Q$ to $Q'$ adds $\sigma = \delta (1 + y^{-j})$ to both $S_{j}$ and $S_{j}'$. Comparing the parts with $x$-exponent $N - j$ gives
+*First case:* $2j \lt N$. Passing from $Q$ to $Q'$ adds $\sigma = \delta (1 + y^{-j})$ to both $S_{j}$ and $S_{j}'$. Comparing the parts with $x$-exponent $N - j$ gives
 
 $\sigma D + (S_{j} - S_{j}') Z = 0$, that is $\delta (1 + y^{-j}) D = \varepsilon (1 - y^{-j}) Z$.
 
 If $\varepsilon = 0$, then $D = 0$, a contradiction. If not, $D$ starts with $\varepsilon y^{j}$ and $Z$ with $\delta y^{j}$. The lowest terms are $\delta\varepsilon$ on the left and $-\varepsilon\delta$ on the right, a contradiction.
 
-*If $2j = N$*, then $Q$ is symmetric, so $D = 0$, a contradiction. ∎
+*Second case:* $2j = N$. Then $Q$ is symmetric, so $D = 0$, a contradiction. ∎
 
 **Closing rule.** Let $A = PQ$ and $B = PQ^{\circ}$ be a homometric pair, up to shifts, with $E = A - B$. Suppose that $P_{0} = 1 + y^{a} + y^{h}$ and $Q_{0} = 1 + y^{b} + y^{g}$ satisfy
 

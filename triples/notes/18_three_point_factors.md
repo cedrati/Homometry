@@ -7,9 +7,9 @@ Let $A$ and $B$ be homometric, not congruent. As in the [main note](01_main_note
 
 - $U = \langle P\rangle - \langle P^{\circ}\rangle$ and $t(P) = \lVert U\rVert/12$, and the same for $Q$.
 
-Then 24 $m(A, B) = \lVert UV\rVert \le \lVert U\rVert \lVert V\rVert$, so **$m \le 6 t(P) t(Q)$**. If $t(P) = t(Q) = 1$, then $m \le 6$. ChatGPT asked for the converse: does $m = 6$ force $t(P) = t(Q) = 1$? And does this give 9 points?
+Then $24 m(A, B) = \lVert UV\rVert \le \lVert U\rVert \lVert V\rVert$, so **$m \le 6 t(P) t(Q)$**. If $t(P) = t(Q) = 1$, then $m \le 6$. ChatGPT asked for the converse: does $m = 6$ force $t(P) = t(Q) = 1$? And does this give 9 points?
 
-The second question needs care. The main note proves “$t(P) = 1$ forces three points” for *sets*. Here $P$ may have other coefficients, and then the statement is **false in general**: $P = 1 + 3y + 2y^{2}$ has $t(P) = 1$. It becomes true with the condition below, which always holds here.
+The second question needs care. The main note proves that $t(P) = 1$ forces three points, for *sets*. Here $P$ may have other coefficients, and then the statement is **false in general**: $P = 1 + 3y + 2y^{2}$ has $t(P) = 1$. It becomes true with the condition below, which always holds here.
 
 ## 1. Factors with $t = 1$
 
@@ -32,9 +32,9 @@ Let $j$ be the least positive index with $p_{j}$ or $p_{N-j}$ nonzero. Then $S_{
 
 $(p_{j} - p_{N-j}) (y^{-j} - 1) P + S_{j}' D = c y^{-j} + c' y^{N}$. (2)
 
-*If $j \ne a$*, then $p_{j} = p_{N-j} = p \ne 0$, because $j \le N/2$ and $D$ has no term $y^{j}$. The left side is $p (1 + y^{-j}) D$, which is not zero and has all its exponents strictly between $-j$ and $N$. This contradicts (2).
+Suppose $j \ne a$. Then $p_{j} = p_{N-j} = p \ne 0$, because $j \le N/2$ and $D$ has no term $y^{j}$. The left side is $p (1 + y^{-j}) D$, which is not zero and has all its exponents strictly between $-j$ and $N$. This contradicts (2).
 
-*So $j = a$.* Put $q = p_{N-a}$, so $p_{a} = q + 1$. Comparing the coefficients of $y^{-a}$ and $y^{N}$ in (2) gives $c = 1$ and $c' = -1$. Multiplying (2) by $y^{a}$ and solving,
+Hence $j = a$. Put $q = p_{N-a}$, so $p_{a} = q + 1$. Comparing the coefficients of $y^{-a}$ and $y^{N}$ in (2) gives $c = 1$ and $c' = -1$. Multiplying (2) by $y^{a}$ and solving,
 
 $$(1 - y^{a}) P = (1 - y^{a})(1 + y^{a} + y^{N}) - q (1 + y^{a})(y^{a} - y^{N-a}).$$
 

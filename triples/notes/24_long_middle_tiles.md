@@ -44,7 +44,7 @@ An unmatched triple is *short* (three sides near 0) or *long* (one side near 0, 
 
 $g(x, y) = W\cdot G$, with $G = v(xy)u(x)u(y) + u(xy)v(x)v(y)$.
 
-A long triple with long sides $N - i$ and $N - j$ is an **edge** $i$–$j$, red if it comes from $A$ and blue if it comes from $B$. It gives $\pm(x^{i} y^{j} + x^{j} y^{i})$ in $g$.
+A long triple with long sides $N - i$ and $N - j$ is an **edge** $i$ – $j$, red if it comes from $A$ and blue if it comes from $B$. It gives $\pm(x^{i} y^{j} + x^{j} y^{i})$ in $g$.
 
 **Lemma 2 (rules of the puzzle).**
 
@@ -58,7 +58,7 @@ A long triple with long sides $N - i$ and $N - j$ is an **edge** $i$–$j$, red 
 - **Balance.** The sides of the unmatched triples of $A$ and those of $B$ are the same, with multiplicity. This follows from `cotes_dist` (Lean, file `Parite`): the sides of all triples are determined by the distances.
 - **Parity.** For each $v \ne 0$, the values $2p + q$, $p + 2q$ and $q - p$ of all unmatched triples $(p, q)$ of $A$ and $B$, taken together, contain $v$ an even number of times. This is `Trois.parite_h` (Lean).
 
-A long triple with edge $i$–$j$, $i \lt j$, has sides $j - i$, $N - j$ and $N - i$. Its three values are $N - (2j - i)$, $N - (2i - j)$ and $2N - (i + j)$. The values of the short triples are at most $2S$ in size. Since $N \gt 4S$, the values near 0, near $N$ and near $2N$ do not mix. The balance of the sides near $N$ gives (1), and that of the sides near 0 gives (3). Parity near $2N$ and near $N$ gives (2), and parity near 0 gives (4). ∎
+A long triple with edge $i$ – $j$, $i \lt j$, has sides $j - i$, $N - j$ and $N - i$. Its three values are $N - (2j - i)$, $N - (2i - j)$ and $2N - (i + j)$. The values of the short triples are at most $2S$ in size. Since $N \gt 4S$, the values near 0, near $N$ and near $2N$ do not mix. The balance of the sides near $N$ gives (1), and that of the sides near 0 gives (3). Parity near $2N$ and near $N$ gives (2), and parity near 0 gives (4). ∎
 
 ## 4. Three cases without a computer
 
@@ -110,7 +110,7 @@ Lean 4.37.0, Mathlib `b19a33db`, files `LongMilieu`, `UneTuile` and `Bord` in [`
 | Lemma 1 | `milieu_plein` | Complete: sets of integers, distances as in the rest of the project |
 | Proposition, from the sets to their ends | `classification_ensembles` ([`autres/Bords`](../lean/README.md), note 11) | Two sets with a full middle have the same differences exactly when their ends satisfy the two equations. With Lemma 1, it applies here with $K = 2w + 1$ |
 | Proposition | `une_tuile_laurent` | The algebra, from the two equations on the ends to the tile $b$. It works with the real polynomials in $y$ and $1/y$; for this, Lean proves that they have unique factorization (`UniqueFactorizationMonoid ℤ[T;T⁻¹]`, which Mathlib did not have) |
-| Proposition | `cle`, `miroir_associe` | The identity $(pp^{\circ} - tt^{\circ})(qq^{\circ} - rr^{\circ})$ and the step “$xx^{\circ} = zz^{\circ}$ without common factor gives $z = \pm x^{\circ}$” |
+| Proposition | `cle`, `miroir_associe` | The identity $(pp^{\circ} - tt^{\circ})(qq^{\circ} - rr^{\circ})$ and the step: $xx^{\circ} = zz^{\circ}$ without common factor gives $z = \pm x^{\circ}$ |
 | Section 4, $l = 0$ and "doubled" solutions | `G_nul` | If $G = 0$, then $v = -u$. It holds over any domain, so also modulo 2 |
 | Section 4, $s = 0$ | `paires` | Two pairs with the same sum and product are equal |
 | Section 5, third candidate | `candidat` | The factorization of $g$ |

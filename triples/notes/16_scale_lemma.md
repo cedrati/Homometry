@@ -43,7 +43,7 @@ The proof uses that coefficients are 0 or 1 in steps 4 and 5. This is necessary:
 
 ## 3. A stronger form
 
-The same argument, with “$g \nmid N - j$” replaced by “$N - j$ is not a side of an unmatched triple”, gives:
+The same argument, with the condition $g \nmid N - j$ replaced by the condition that $N - j$ is not a side of an unmatched triple, gives:
 
 **Ends lemma.** Let $0 \lt j \lt N$, and suppose that $j$ or $N - j$ belongs to $A$ or to $B$. Then either $N - j$ is a side of an unmatched triple, or $j = i + i'$ with $0 \lt i$, $i' \lt j$, where $i$ and $N - i'$ both belong to $A$, or both belong to $B$.
 

@@ -162,7 +162,7 @@ The hypothesis on coefficients 0 and 1 is needed: the statement fails for genera
 
 **Ends lemma.** Let $A$ and $B$ be as in Theorem 5, with greatest element $N$, and let $0 \lt j \lt N$. If $j$ or $N - j$ belongs to $A$ or to $B$, then $N - j$ is a side of an unmatched triple, or $j = i + i'$ with $i$, $i' \gt 0$, where $i$ and $N - i'$ both belong to $A$ or both belong to $B$.
 
-The proof is that of Theorem 5, with “$g$ does not divide $N - j$” replaced by “$N - j$ is not a side of an unmatched triple”.
+The proof is that of Theorem 5, with the condition that $g$ does not divide $N - j$ replaced by the condition that $N - j$ is not a side of an unmatched triple.
 
 **Third search: 4, 5 or 6 unmatched triples.** This search has no bound on the diameter. The parity lemma and the equality of sides leave 5 families of configurations for 4 triples, 22 for 5 and 3,131 for 6, with 1 to 4 parameters. Every rejected configuration has an exact integer certificate. For each remaining one, all pairs were searched from the two ends, with the ends lemma. Every family was searched to the end, and every pair has 9 points.
 
