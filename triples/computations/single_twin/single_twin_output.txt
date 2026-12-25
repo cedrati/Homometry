@@ -1,0 +1,2 @@
+identity and 4-point step: ok for n = 10..200
+non-reciprocal irreducible factors of A_n, n = 10..40: {2: 31}

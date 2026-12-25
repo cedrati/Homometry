@@ -53,3 +53,5 @@ The [main note](triples/notes/01_main_note.md) lists its own references, includi
 | BIB-0007 | Beukers, Smyth, *Cyclotomic points on curves* (2002) | [PDF](https://webhomes.maths.ed.ac.uk/~chris/preprints/beukers_smyth.pdf) | Method for finding cyclotomic points (§3.4) |
 | BIB-0008 | Miller, *Real cyclotomic fields of prime conductor and their class numbers*, Math. Comp. 84 (2015), 2459–2469 | [DOI](https://doi.org/10.1090/S0025-5718-2015-02924-X) · [arXiv](https://arxiv.org/abs/1407.2373) | The "plus" class number is 1 for every prime up to 151 |
 | BIB-0009 | LMFDB, number field 3.1.23.1 | [Page](https://www.lmfdb.org/NumberField/3.1.23.1) | Unit group of the cubic field of discriminant −23 |
+| BIB-0012 | Filaseta, Finch, Nicol, *On three questions concerning 0,1-polynomials*, J. Théor. Nombres Bordeaux (2006) | [PDF](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.549.pdf) | Lemma 2.1: twins and factors of 0,1-polynomials (note 23). Read in part |
+| BIB-0013 | Filaseta, *On the factorization of lacunary polynomials* (2022) | [arXiv](https://arxiv.org/abs/2207.11648) | Factors of polynomials with long gaps (note 23). Read in part |

@@ -18,7 +18,7 @@ For n ≥ 10, let
 
 So the twins are the same necklace, cut at two places and laid flat.
 
-**A mirror case in the literature.** Grigoriadis and Kolountzakis ([math/0603415](https://arxiv.org/abs/math/0603415), Theorem 2.22) give E = {0} ∪ {3, …, k − 1} ∪ {k + 1, k + 2} and F = {0, 1} ∪ {3, …, k − 1} ∪ {k + 2} on a circle with 2k positions: they have the same 3-deck and are not translates. On the line, F is the mirror image of E. In our family it is the opposite: mirror images on a circle, but not on the line.
+**A mirror case in the literature.** Keleti and Kolountzakis ([math/0603415](https://arxiv.org/abs/math/0603415), Theorem 2.22) give E = {0} ∪ {3, …, k − 1} ∪ {k + 1, k + 2} and F = {0, 1} ∪ {3, …, k − 1} ∪ {k + 2} on a circle with 2k positions: they have the same 3-deck and are not translates. On the line, F is the mirror image of E. In our family it is the opposite: mirror images on a circle, but not on the line.
 
 ## 2. Moving a part
 

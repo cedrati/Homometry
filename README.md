@@ -62,6 +62,7 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | If the unmatched triples are all multiples of one number, so are the twins ([scale lemma](triples/notes/16_scale_lemma.md)) | ✅ Proved in Lean |
 | From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, not a proof yet.** No one else has reproduced it |
 | This family is a tiling with one gap, for every size | ✅ Proved in Lean |
+| In this family, each set has exactly one twin ([how](triples/notes/23_single_twin.md)) | ✅ Proved in Lean |
 | From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
 
 **Want a challenge?** Check the search with your own program, or prove the last line. Or break them.
@@ -77,6 +78,8 @@ From 10 points up, there are twins of every size that differ in **exactly 7** tr
 ```
 
 Its twin uses the mirror tile {0, 4, 5}. The copies fit together and fill the middle, so only the ends can tell the twins apart. When the size is not a multiple of 3, the same tile is there, but hidden. [Read why it gives 7](triples/notes/20_why_seven.md).
+
+**And each set has only one twin.** Whatever the size, no third set has the same distances. The proof brings the whole question down to placing four points. [Read the proof](triples/notes/23_single_twin.md).
 
 ## What twins can do: two quasicrystals, one X-ray picture
 

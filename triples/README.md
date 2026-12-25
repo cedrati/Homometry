@@ -27,6 +27,7 @@ flowchart TD
 | [Six triples](notes/19_six_triples.md) | English | The computer search that gives at least 7 from 10 points up |
 | [Three-point factors](notes/18_three_point_factors.md) | English | Why pairs with 4 to 6 unmatched triples are made of two factors with three points |
 | [Moving a part](notes/22_moved_part.md) | English | The family as one necklace cut at two places, or one tile that moves; what remains for the uniqueness of 7 |
+| [Only one twin](notes/23_single_twin.md) | English | Each member of the family with seven has exactly one twin, for every size |
 | [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere, in a network, in space-time: how many points must we look at together? |
 | [Why seven?](notes/20_why_seven.md) | English | The family is a tiling with one gap, why the 7 never moves, and some hypotheses |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
@@ -69,6 +70,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-30 | Twins with a long full middle and ends of at most 14 cells: only the family has 7, and the next value is 10 | `COMPUTED` | note 20 |
 | TRI-31 | The twins of TRI-4 are mirror images on a circle with n + 6 positions, and differ by the move of one tile | `WRITTEN_PROOF` | note 22 |
 | TRI-32 | Up to 7 unmatched triples, twins differ by the move of three points | up to 6: from TRI-10, so `COMPUTED`; exactly 7: `CONJECTURE`, true up to diameter 32 from 10 points up, and up to 26 for smaller sets | note 22 |
+| TRI-33 | For every n ≥ 10, a set with the size and the distances of A (TRI-4) is A or B, up to a shift or a flip | `LEAN_VERIFIED` | `UnJumeau.un_seul_jumeau`, note 23 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 

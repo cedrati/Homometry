@@ -27,6 +27,8 @@ A triple is described by its two successive gaps {p, q}, in either order.
 | {4, n−2} | {7, n−2} |
 | {4, n+1} | {8, n−4} |
 
+**No other twin.** For n ≥ 10, B is the only twin of A, up to a shift or a flip ([note 23](23_single_twin.md), checked in Lean).
+
 **Consequence.** Even with all the distances and n(n−1)(n−2)/6 − 7 badly chosen triples of A, you cannot rule out B. On the other hand, the single triple {2, n+2} is enough: in B, the only points at distance n+4 are 0 and n+4, and neither 2 nor n+2 belongs to B. The triple {1, 7} also appears in B from n = 11 on, but twice less often. This consequence is not formalized in Lean.
 
 ## Proof
