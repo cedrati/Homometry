@@ -64,6 +64,8 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-26 | Two different sets of 9 points on a clock with 18 positions have the same distances and the same triangles | `LEAN_VERIFIED` | `Longueurs.horloge`, note 21 |
 | TRI-27 | Two networks can agree on all groups of k cities and have different best trips | `WRITTEN_PROOF`, from a theorem of Spinoza and West; `LEAN_VERIFIED` for 8 cities | `Longueurs.visite`, note 21 |
 | TRI-28 | Space-time grids (4 × 4 and 5 × 5) have no pair with the same triangles, unlike the plane | `COMPUTED`, up to 14 and 12 points | note 21 |
+| TRI-29 | The tile of TRI-4 has the smallest possible asymmetry, 6 terms after division | `WRITTEN_PROOF` for the bound 6; `COMPUTED` for the uniqueness of the tile | note 20 |
+| TRI-30 | Twins with a long full middle and ends of at most 14 cells: only the family has 7, and the next value is 10 | `COMPUTED` | note 20 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 

@@ -1,7 +1,7 @@
 # Why seven? Some hypotheses
 
 *Olivier Cedrati, with Claude (Anthropic). December 2026.*
-*Status: the identity of section 1 is checked in Lean. Section 2 is a written proof. Section 3 is a computation. Section 4 contains hypotheses only.*
+*Status: the identity of section 1 is checked in Lean. Section 2 and the statement of section 3 are written proofs. The rest of section 3 and sections 4 and 5 are computations. Section 6 contains hypotheses only.*
 
 The [family with seven triples](04_seven_triples_family.md) has twins A and B of every size n ≥ 10. This note looks for the reason behind the number 7.
 
@@ -33,7 +33,7 @@ Write D = (1 − x)(1 − y)(1 − z), with xyz = 1, and ⟨P⟩ = P(x)P(y)P(z).
 
 ⟨Q⟩ − ⟨Q°⟩ = (⟨N⟩ + ⟨N°⟩) / D.
 
-The tile is remarkable: its own asymmetry is divisible by D, and the quotient has **only six terms**, all with coefficient −1:
+The asymmetry of the tile is also divisible by D. The quotient has **only six terms**, all with coefficient −1:
 
 ⟨P⟩ − ⟨P°⟩ = −W D, with W = x²y + xy² + x/y + y/x + 1/(xy²) + 1/(x²y).
 
@@ -47,16 +47,45 @@ N has four terms, whatever n. This is why the long middle leaves no trace.
 
 This is a second proof, independent of the one in Lean, that the family has exactly 7 unmatched triples.
 
-## 3. Other tiles do worse
+> **Correction, 25 December 2026.** An earlier version presented the division by D as a special property of this tile. It holds for every P: for x = 1 we have z = 1/y, so ⟨P⟩ = P(1)P(y)P(1/y) = ⟨P°⟩, and the same for y = 1 and z = 1. What is special is that the quotient is so small, as the next section shows.
 
-We tried every non-symmetric tile {0, a, b} with b ≤ 14, placed at 5 to 8 regular places with one inner place empty, and steps 1 to 7. The value 7 occurs only for {0, 1, 5}, its mirror {0, 4, 5} and their doubles, with the gap next to one end. The best other tile, {0, 2, 7}, gives 8 ([program](../computations/three_point_factors/defect_tilings.py), [output](../computations/three_point_factors/defect_tilings_output.txt)).
+## 3. The tile is the smallest possible
 
-## 4. Hypotheses
+For a polynomial P with integer coefficients and first and last coefficients equal to 1, write ⟨P⟩ − ⟨P°⟩ = −W_P D. Let ‖W_P‖ be the sum of the absolute values of the coefficients of W_P.
+
+**Statement.** If P is not symmetric, then ‖W_P‖ ≥ 6. The tile P = 1 − y² + y³ reaches 6.
+
+**Proof.** W_P does not change when x, y, z are permuted, nor when all three are inverted. These operations split the exponents into groups of 6 or 12, and the exponent 0 alone. So if ‖W_P‖ < 6, then W_P is a constant c. It is not 0, because P is not symmetric. The exponents of x in cD lie between −1 and 1. But the part of ⟨P⟩ − ⟨P°⟩ with x-exponent N = deg P is P(y) − y^N P(1/y), which is not 0, and N ≥ 2 because 1 + y is symmetric. This is a contradiction. ∎
+
+**Computation.** Among 1,883 non-symmetric polynomials of degree at most 8 with small coefficients, only 1 − y² + y³ and its mirror reach 6. The next value is 12. A search aimed at the value 6 up to degree 31 finds no other ([programs](../computations/three_point_factors/README.md)).
+
+**The gap is small too.** N vanishes at y = 1. With two terms, N = 1 − y^c, and ⟨N⟩ + ⟨N°⟩ = 0: a tiling without a gap gives no twins. N has four terms here.
+
+## 4. Other tiles do worse
+
+We tried every non-symmetric tile {0, a, b} with b ≤ 14, placed at 5 to 8 regular places with one inner place empty, and steps 1 to 7. The value 7 occurs only for {0, 1, 5}, its mirror {0, 4, 5} and their doubles, with the gap next to one end. The best other tile, {0, 2, 7}, gives 8, but only for the shortest tilings: with the same gap, longer ones give 13 ([program](../computations/three_point_factors/defect_tilings.py), [output](../computations/three_point_factors/defect_tilings_output.txt)).
+
+## 5. All twins with a long full middle
+
+We searched all sets made of a full middle and two arbitrary ends of at most 14 cells ([program](../computations/three_point_factors/long_middle.cpp), [output](../computations/three_point_factors/long_middle_output.txt)).
+
+| Unmatched triples | Pairs found |
+| --- | --- |
+| **7** | **1: the family** |
+| 8, 9 | none |
+| 10 | 1: the tile {0, 1, 8} |
+| 11 | none |
+| 12 | 16 |
+
+The middle has 22 cells here. Longer ends, or a middle with regular holes, are not covered. For middles of period 2, 3 or 4 and ends of at most 9 cells, no pair has fewer than 41.
+
+## 6. Hypotheses
 
 1. **Tilings with a defect.** From 10 points up, every pair with exactly 7 unmatched triples is a tiling with one gap, possibly divided by a symmetric factor.
 2. **The smallest tile wins.** Among tiles that cover all remainders modulo 3, {0, 1, 2} and {0, 2, 4} are symmetric and give no twins. The next ones are {0, 1, 5} and its mirror. This would be why the family is alone.
 3. **7 is the price of one defect.** A perfect tiling has a regular middle. One gap costs at least 7 triples near the ends, whatever the length.
-4. **Two separate worlds.** Up to 6 unmatched triples, the twins are products of two three-point sets, with 9 points ([note 19](19_six_triples.md), computer search). From 7 on, tilings with a defect appear, and they can grow without limit.
+4. **Both pieces are minimal.** The family combines the smallest tile and a smallest gap. This would be why 7 is the lowest price for twins that can grow without limit. What is missing for a proof: larger pieces could cancel more when they are multiplied.
+5. **Two separate worlds.** Up to 6 unmatched triples, the twins are products of two three-point sets, with 9 points ([note 19](19_six_triples.md), computer search). From 7 on, tilings with a defect appear, and they can grow without limit.
 
 **How to refute them.** One pair with 10 points or more, 7 unmatched triples and no such tile would refute the first hypothesis. The [exhaustive search](../computations/extended_search/README.md) up to diameter 32 finds no pair outside the family.
 
