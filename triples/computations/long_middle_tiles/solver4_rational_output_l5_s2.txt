@@ -1,0 +1,24 @@
+# ./solver4 (compiled with -DRAT) 5 2
+cycles 10: 26789 nodes, 10 edge solutions (doubled 0), dimensions 1:10, 26s
+  completing red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+  6912 spaces after the matchings (53435 nodes)
+  completing red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+  15936 spaces after the matchings (167764 nodes)
+  completing red 0-13 1-12 3-16 4-15 7-9 | blue 0-7 1-15 3-4 9-16 12-13
+  6912 spaces after the matchings (53383 nodes)
+   COMPLETE red 0-4 1-3 3-7 6-10 7-9 (1,7) (1,7) | blue 0-7 1-9 3-4 3-10 6-7 (2,2) (4,4)
+   COMPLETE red 0-13 1-12 3-16 4-15 7-9 (1,1) (7,7) | blue 0-7 1-15 3-4 9-16 12-13 (2,11) (2,11)
+   stage 2: 34656 nodes, 53s
+cycles 6+4: 7588 nodes, 10 edge solutions (doubled 0), dimensions 1:10, 63s
+  completing red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+  6912 spaces after the matchings (53435 nodes)
+  completing red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+  15936 spaces after the matchings (218212 nodes)
+  completing red 0-3 1-8 2-4 5-7 6-9 | blue 0-6 1-2 3-9 4-5 7-8
+  0 spaces after the matchings (764 nodes)
+  completing red 0-3 1-2 4-5 6-9 7-8 | blue 0-6 1-8 2-4 3-9 5-7
+  0 spaces after the matchings (764 nodes)
+   stage 2: 27824 nodes, 88s
+l=5 s=2: complete solutions 2
+STATUS: search finished, no overflow (an overflow stops the run with ABORT and exit code 2)
+# exit code 0

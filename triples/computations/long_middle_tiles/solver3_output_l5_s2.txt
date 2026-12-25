@@ -1,0 +1,7 @@
+cycles 10: 26467 nodes, 10 edge solutions (doubled 0), dimensions 1:10, 16s
+   COMPLETE red 0-4 1-3 3-7 6-10 7-9 (1,7) (1,7) | blue 0-7 1-9 3-4 3-10 6-7 (2,2) (4,4)
+   COMPLETE red 0-13 1-12 3-16 4-15 7-9 (1,1) (7,7) | blue 0-7 1-15 3-4 9-16 12-13 (2,11) (2,11)
+   stage 2: 34432 nodes, 33s
+cycles 6+4: 7707 nodes, 10 edge solutions (doubled 0), dimensions 1:10, 42s
+   stage 2: 27872 nodes, 58s
+l=5 s=2: complete solutions 2

@@ -1,0 +1,5 @@
+'Prix.prix_jumeau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prix.prix_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prix.minimum_atteint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prix.racine_plastique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prix.passe_tout' depends on axioms: [propext, Classical.choice, Quot.sound]

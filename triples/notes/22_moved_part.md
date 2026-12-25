@@ -64,6 +64,6 @@ The 128 pairs with 7 to 9 unmatched triples found by the program were checked ag
 The uniqueness of the family would follow from two statements.
 
 1. Among twins that differ by the move of three points, with 10 points or more, only the family has 7 unmatched triples or fewer. *Computed within the limits above, not proved.*
-2. **From 10 points up, exactly 7 unmatched triples force the move of three points.** *True for every pair up to diameter 32 ([search](../computations/extended_search/README.md)). We have no idea of a proof.*
+2. **From 10 points up, exactly 7 unmatched triples force the move of three points.** *True for every pair up to diameter 32 ([search](../computations/extended_search/README.md)). We have no idea of a proof in general. For sets with a long full middle, [note 24](24_long_middle_tiles.md) gives the uniqueness directly, with a computer search.*
 
 Programs: [`moved_part`](../computations/moved_part/README.md).

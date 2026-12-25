@@ -1,0 +1,43 @@
+l=5 s=2, the family 1
+    1 y - 1 | norm 2
+       invariant under swap, x<->z type, inversion: [False, False, True]
+    1 y**2 + y + 1 | norm 3
+       invariant under swap, x<->z type, inversion: [False, False, True]
+    1 x - 1 | norm 2
+       invariant under swap, x<->z type, inversion: [False, True, True]
+    1 x + y | norm 2
+       invariant under swap, x<->z type, inversion: [True, False, True]
+    1 x**2 - x*y + y**2 | norm 3
+       invariant under swap, x<->z type, inversion: [True, False, True]
+    1 x**2 + x + 1 | norm 3
+       invariant under swap, x<->z type, inversion: [False, True, True]
+    1 x**4*y**3 + x**3*y**4 + x**3*y + x*y**3 + x + y | norm 6
+       invariant under swap, x<->z type, inversion: [True, True, True]
+l=5 s=2, other -1
+    1 y - 1 | norm 2
+       invariant under swap, x<->z type, inversion: [False, False, True]
+    1 y**2 + y + 1 | norm 3
+       invariant under swap, x<->z type, inversion: [False, False, True]
+    1 x - 1 | norm 2
+       invariant under swap, x<->z type, inversion: [False, True, True]
+    1 x + y | norm 2
+       invariant under swap, x<->z type, inversion: [True, False, True]
+    1 x**2 + x + 1 | norm 3
+       invariant under swap, x<->z type, inversion: [False, True, True]
+    1 x**4 + y**4 | norm 2
+       invariant under swap, x<->z type, inversion: [True, False, True]
+    1 x**8*y**6 + x**8*y**3 - x**7*y**7 - x**7*y**4 - x**7*y + x**6*y**8 + x**6*y**5 + x**6*y**2 + x**5*y**6 + x**5*y**3 + x**5 - x**4*y**7 - x**4*y + x**3*y**8 + x**3*y**5 + x**3*y**2 + x**2*y**6 + x**2*y**3 + x**2 - x*y**7 - x*y**4 - x*y + y**5 + y**2 | norm 24
+       invariant under swap, x<->z type, inversion: [True, False, True]
+l=6 s=1 -1
+    1 y - 1 | norm 2
+       invariant under swap, x<->z type, inversion: [False, False, True]
+    1 y**2 + y + 1 | norm 3
+       invariant under swap, x<->z type, inversion: [False, False, True]
+    1 x - 1 | norm 2
+       invariant under swap, x<->z type, inversion: [False, True, True]
+    1 x + y | norm 2
+       invariant under swap, x<->z type, inversion: [True, False, True]
+    1 x**2 + x + 1 | norm 3
+       invariant under swap, x<->z type, inversion: [False, True, True]
+    1 x**12*y**6 + x**12*y**3 - x**11*y**7 - x**11*y**4 - x**11*y + x**10*y**8 + x**10*y**5 + x**10*y**2 - 2*x**9*y**9 - x**9*y**6 - x**9*y**3 - x**9 + x**8*y**10 - x**8*y - x**7*y**11 + x**7*y**2 + x**6*y**12 - x**6*y**9 - x**6*y**3 - x**6 + x**5*y**10 - x**5*y - x**4*y**11 + x**4*y**2 + x**3*y**12 - x**3*y**9 - x**3*y**6 - 2*x**3*y**3 - 2*x**3 + x**2*y**10 + x**2*y**7 + x**2*y**4 - x*y**11 - x*y**8 - x*y**5 - y**9 - y**6 - 2*y**3 - 2 | norm 44
+       invariant under swap, x<->z type, inversion: [True, False, False]

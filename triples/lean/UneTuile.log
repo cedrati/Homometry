@@ -1,0 +1,3 @@
+'LongMilieu.miroir_associe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.une_tuile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.une_tuile_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]

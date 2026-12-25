@@ -1,0 +1,2 @@
+norm W: {(1, 0, -1, 1): 6, (1, -1, -2, 1): 18}
+{'l same both sides': 158, 'conditions hold': 158, 'pairs': 158, 's=0': 6, 's=0, l mult of 3': 6}

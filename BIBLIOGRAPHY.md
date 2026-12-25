@@ -7,7 +7,7 @@
 | ID | Reference | Link | Our reading |
 | --- | --- | --- | --- |
 | BIB-0001 | Rosenblatt, Seymour, *The Structure of Homometric Sets* (1982) | [DOI](https://doi.org/10.1137/0603035) | To check |
-| BIB-0002 | Skiena, Smith, Lemke, *Reconstructing Sets From Interpoint Distances* (1990; long version 2003) | [1990](https://doi.org/10.1145/98524.98598) · [2003](https://doi.org/10.1007/978-3-642-55566-4_27) · [DIMACS report](https://archive.dimacs.rutgers.edu/TechnicalReports/abstracts/2002/2002-37.html) | Versions checked; details to check |
+| BIB-0002 | Skiena, Smith, Lemke, *Reconstructing Sets From Interpoint Distances* (1990; long version 2003) | [1990](https://doi.org/10.1145/98524.98598) · [2003](https://doi.org/10.1007/978-3-642-55566-4_27) · [DIMACS report](https://archive.dimacs.rutgers.edu/TechnicalReports/abstracts/2002/2002-37.html) | Versions checked; details to check. Their bound on the number of twins is compared with ours in note 25 |
 | BIB-0003 | Elder, Marçais, Kingsford, *Turnpike with Uncertain Measurements* (WABI 2026) | [DOI](https://doi.org/10.4230/LIPIcs.WABI.2026.20) · [arXiv](https://arxiv.org/abs/2603.18283) | To check |
 | BIB-0004 | Buhai, *The Exact Turnpike Problem in Polynomial Time* (2026) | [Text](https://hexagonmath.org/2612.00321v1) | Introduction and definitions read; proof not checked |
 | BIB-0005 | Grimm, Baake, *Homometric Point Sets and Inverse Problems* | [PDF](https://oro.open.ac.uk/14992/1/hps.pdf) | To check |
@@ -21,7 +21,6 @@
 | --- | --- |
 | Rautenbach, Triesch, *Reconstruction up to isometries*, Discrete Mathematics 259 (2002), 331–336 | Unoriented triples determine a finite set on the line, up to a shift or a flip |
 | Radcliffe, Scott (1999) | Oriented triples determine a set on the line, up to a shift |
-
 | Keleti, Kolountzakis, *On the determination of sets by their triple correlation in finite cyclic groups* ([arXiv](https://arxiv.org/abs/math/0603415)) | When oriented triples do, or do not, determine a set on a circle |
 
 ## Lists of homometric sets made by others
@@ -55,3 +54,5 @@ The [main note](triples/notes/01_main_note.md) lists its own references, includi
 | BIB-0009 | LMFDB, number field 3.1.23.1 | [Page](https://www.lmfdb.org/NumberField/3.1.23.1) | Unit group of the cubic field of discriminant −23 |
 | BIB-0012 | Filaseta, Finch, Nicol, *On three questions concerning 0,1-polynomials*, J. Théor. Nombres Bordeaux (2006) | [PDF](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.549.pdf) | Lemma 2.1: twins and factors of 0,1-polynomials (note 23). Read in part |
 | BIB-0013 | Filaseta, *On the factorization of lacunary polynomials* (2022) | [arXiv](https://arxiv.org/abs/2207.11648) | Factors of polynomials with long gaps (note 23). Read in part |
+| BIB-0014 | Sawin, Shusterman, Stoll, *Irreducibility of polynomials with a large gap*, Acta Arith. 192 (2020) | [arXiv](https://arxiv.org/abs/1803.10811) | Theorem 1.2 (Schinzel), related to note 24, not used in its proof. Read in part |
+| BIB-0015 | Smyth, *On the product of the conjugates outside the unit circle of an algebraic integer*, Bull. London Math. Soc. 3 (1971), 169–175 | Statement read in the author's [survey](https://arxiv.org/abs/math/0701397) | Lowest price of a polynomial different from its flip (note 25). Original not read |

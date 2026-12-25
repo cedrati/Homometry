@@ -77,7 +77,7 @@ We searched all sets made of a full middle and two arbitrary ends of at most 14 
 | 11 | none |
 | 12 | 16 |
 
-The middle has 22 cells here. Longer ends, or a middle with regular holes, are not covered. For middles of period 2, 3 or 4, with 21 to 25 cells and ends of at most 9 cells, no pair has fewer than 18.
+The middle has 22 cells here. Longer ends, or a middle with regular holes, are not covered. (*Update, 25 December 2026:* for exactly 7 unmatched triples, [note 24](24_long_middle_tiles.md) covers ends of any size, with a computer search.) For middles of period 2, 3 or 4, with 21 to 25 cells and ends of at most 9 cells, no pair has fewer than 18.
 
 ## 6. Hypotheses
 

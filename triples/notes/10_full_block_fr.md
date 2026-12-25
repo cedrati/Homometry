@@ -118,8 +118,8 @@ Chaque distance d’un ensemble à n points appartient à n−2 triplets. Les tr
 
 ## Questions ouvertes
 
-1. Sept est-il le minimum pour toutes les largeurs de bord ?
-2. L’écart 3 est-il atteint ? Le plancher démontré est 3, le minimum observé est 4.
+1. Sept est-il le minimum pour toutes les largeurs de bord ? *Mise à jour, 25 décembre 2026 : oui dès 10 points, selon la recherche par ordinateur de la [note 19](19_six_triples.md). La [note 24](24_long_middle_tiles.md) ajoute que seule la famille atteint 7 si le bloc est assez long ; cela repose aussi sur une recherche par ordinateur.*
+2. L’écart 3 est-il atteint ? *Mise à jour : non. Le plancher démontré est maintenant 4, en Lean ([note 02](02_at_least_four.md)).*
 3. Pour un milieu périodique, quelles conditions sur les bords rendent l’écart constant ?
 
 ## Vérification en Lean

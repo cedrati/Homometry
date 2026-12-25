@@ -81,6 +81,8 @@ In the notation of Corollary 2, U = 1, V = z³ − z² + 1 and W = z⁶ − z³ 
 
 **Lower bound.** Non-congruent homometric sets differ in at least three triples on each side. Finite sets on the line are determined up to isometry by their triples (Rautenbach–Triesch 2002), so some triple differs. The differing triples on both sides use the same distances. A direct check excludes one or two triples.
 
+**Update, 23 December 2026.** The bound is now 4, checked in Lean ([note 02](02_at_least_four.md)).
+
 **Computation.** Theorem 1 makes the search fast. Among all pairs with edges of width K ≤ 20 (about 80,000 families), the smallest number of differing triples is 7, reached by the family above only.
 
 ## Periodic middle
@@ -103,7 +105,7 @@ The ambiguities of one-dimensional phase retrieval, and ways to remove them with
 ## Questions
 
 1. Do Theorems 1 and 3 follow from known results on phase retrieval, in particular those of Beinert and Plonka?
-2. Is 7 the minimum for all edge widths?
+2. Is 7 the minimum for all edge widths? *Update, 25 December 2026: yes from 10 points up, according to the computer search of [note 19](19_six_triples.md). [Note 24](24_long_middle_tiles.md) adds that only the family above reaches 7 when the middle is long enough; this also rests on a computer search.*
 3. How many pairwise non-congruent homometric sets can share a long full block? We found at most two for K ≤ 13.
 
 ## References

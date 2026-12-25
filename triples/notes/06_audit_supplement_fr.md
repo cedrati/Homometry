@@ -239,3 +239,5 @@ Elle s’obtient en lisant le coefficient de z^k dans `q₂(yz) q₁(y) q₁(z) 
 3. traiter les jumeaux sans long bloc plein.
 
 La conjecture m ≥ 7 n’est donc pas démontrée.
+
+> **Mise à jour, 25 décembre 2026.** Pour un écart de 7 exactement et un long bloc plein, la [note 24](24_long_middle_tiles.md) ne borne plus l’envergure : elle résout la boucle avec des positions inconnues. Elle repose sur une recherche par ordinateur. Le point 3 reste ouvert.

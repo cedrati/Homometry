@@ -1,0 +1,2 @@
+pairs_middle22.txt {'pairs': 158, 'tile divides both ends': 158, 'c = +-d': 6, 'maybe Capellian': 6, 'of which F has 2 terms': 6, 'of which F has 2 terms (C)': 6}
+pairs_middle34.txt {'pairs': 158, 'tile divides both ends': 158, 'c = +-d': 6, 'maybe Capellian': 6, 'of which F has 2 terms': 6, 'of which F has 2 terms (C)': 6}

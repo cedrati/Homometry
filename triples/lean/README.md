@@ -21,13 +21,15 @@ In words: two finite sets of integers with the same size and the same distances 
 | `Longueurs` | Four examples with lengths only (note 21): the clock, the cube, two networks, and the best trips. No library needed |
 | `Brique` | `Brique.pavage`: the family with seven is a tiling with one gap (note 20) |
 | `UnJumeau` | `UnJumeau.un_seul_jumeau`: each set of the family with seven has exactly one twin (note 23); `B_jumeau`, `B_different` |
+| `LongMilieu`, `UneTuile`, `Bord` | Note 24: `milieu_plein` (the twin also has a full middle), `une_tuile_laurent` (twins with a long full middle come from one tile), `milieu_famille` (the last step); also `G_nul`, `cle`, `candidat` |
+| `Prix`, `Minimum` | Note 25: `prix_jumeau` (a set with a twin costs at least θ², with Smyth's theorem as an explicit assumption), `minimum_atteint` (a pair at price ρ²), `prix_minimal` |
 | `TroisTriplets` | `TroisTriplets.un`, `deux`: 1 or 2 unmatched triples are impossible |
 | `Trois0` to `Trois3`, `Trois` | `Trois.trois_impossible`: 3 unmatched triples are impossible |
 | `Echelle1`, `Echelle2` | `Echelle.echelle`: the scale lemma |
 | `Echelle3` | `Echelle.bouts`: the ends lemma (note 16, section 3), for sets placed with ends 0 and N |
 | `Parite`, `Quatre` | `Trois.parite_h` (parity rule) and `Trois.au_moins_quatre` (main statement) |
 
-All 24 files (this folder and `autres/`) were recompiled from scratch on 25 December 2026: no error, no `sorry`.
+The first 24 files (this folder and `autres/`) were recompiled from scratch on 25 December 2026: no error, no `sorry`. The three files of note 24 and the two files of note 25 were added and compiled the same day. The proof of note 24 also uses `classification_ensembles`, in `autres/Bords`.
 
 ## Build
 
@@ -37,6 +39,8 @@ Run `gunzip -k trois.json.gz`, keep `trois.json` next to the files, then compile
 2. `Trois0`, `Trois1`, `Trois2`, `Trois3`, `Trois`
 3. `TroisTriplets`, `Parite`, `Quatre`
 4. `Echelle1`, `Echelle2`, `Echelle3`, `UnJumeau`
+5. `LongMilieu`, then `UneTuile` and `Bord`
+6. `Prix`, then `Minimum`
 
 `Trois2` makes the Lean kernel walk through the certificate for 3 triples. It takes about 17 minutes; set a memory limit with `lean -M`.
 

@@ -6,6 +6,8 @@ Auteur principal et responsable scientifique : Olivier CEDRATI. Co-contributeurs
 
 **Résultat.** Entre deux jumeaux homométriques, l’écart des triplets est le produit de deux défauts de symétrie. On en tire que trois triplets au moins diffèrent toujours. Une recherche exhaustive suggère que, dès 10 points, le minimum est exactement sept.
 
+> **Mise à jour, 25 décembre 2026.** Cette note est une étape. Le minimum démontré en Lean est maintenant 4, et non 3 ([note 02](02_at_least_four.md)). Une recherche par ordinateur donne au moins 7 dès 10 points ([note 19](19_six_triples.md)). Le cas des longs blocs pleins est repris dans la [note 24](24_long_middle_tiles.md).
+
 **Statut.** Théorèmes 1 à 6 démontrés, à la main ou en Lean selon le tableau de la section Vérifications, sans relecture humaine. **La conjecture (m ≥ 7) n’est pas démontrée.** Les recherches bibliographiques n’ont pas trouvé d’équivalent, ce qui n’établit pas la nouveauté.
 
 ## Le cadre

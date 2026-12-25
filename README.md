@@ -63,6 +63,8 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, not a proof yet.** No one else has reproduced it |
 | This family is a tiling with one gap, for every size | ✅ Proved in Lean |
 | In this family, each set has exactly one twin ([how](triples/notes/23_single_twin.md)) | ✅ Proved in Lean |
+| It is the only one with exactly 7 when the middle is full and long ([how](triples/notes/24_long_middle_tiles.md)) | 💻 **Written proof that rests on a computer search.** Its largest case was run with one program only |
+| A number read from the distances can tell that a set has no twin ([how](triples/notes/25_price_of_a_twin.md)) | ✅ Proved in Lean, assuming a theorem of Smyth (1971) |
 | From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
 
 **Want a challenge?** Check the search with your own program, or prove the last line. Or break them.

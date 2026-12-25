@@ -1,0 +1,14 @@
+cycles 10: group 20, nodes 20885, long parts 5 (doubled 0), dimensions 1:5, 4s
+   long part red 0-4 1-3 3-10 6-7 7-9 | blue 0-7 1-9 3-4 3-7 6-10
+   long part red 0-4 1-3 3-7 6-10 7-9 | blue 0-7 1-9 3-4 3-10 6-7
+   long part red 0-13 1-12 3-16 4-15 7-9 | blue 0-7 1-15 3-4 9-16 12-13
+   COMPLETE red 0-4 1-3 3-7 6-10 7-9 (1,7) (1,7) | blue 0-7 1-9 3-4 3-10 6-7 (2,2) (4,4)
+   COMPLETE red -10--3 -9--1 -7--6 -7-0 -4--3 (2,2) (4,4) | blue -10--6 -9--7 -7--3 -4-0 -3--1 (1,7) (1,7)
+   COMPLETE red -16--3 -15--4 -13-0 -12--1 -9--7 (1,1) (7,7) | blue -16--9 -15--1 -13--12 -7-0 -4--3 (2,11) (2,11)
+   COMPLETE red 0-13 1-12 3-16 4-15 7-9 (1,1) (7,7) | blue 0-7 1-15 3-4 9-16 12-13 (2,11) (2,11)
+   completions: 2735945 nodes, 855s
+cycles 6+4: group 48, nodes 6324, long parts 5 (doubled 0), dimensions 1:5, 857s
+   long part red 0-3 1-2 4-5 6-9 7-8 | blue 0-6 1-8 2-4 3-9 5-7
+   long part red 0-3 1-8 2-4 5-7 6-9 | blue 0-6 1-2 3-9 4-5 7-8
+   completions: 5338066 nodes, 1468s
+l=5 s=2 mode 0: complete solutions 4

@@ -57,4 +57,4 @@ The programs, outputs and controls are in [`six_triples`](../computations/six_tr
 ## 3. What remains
 
 - **Checks by others.** Every program was written by Claude. An independent program is needed before this can be called a computer-assisted proof.
-- **Uniqueness for 7.** Is the family of note 04 the only one with exactly 7 unmatched triples, up to scaling? This part of the conjecture is still open. The known searches found no other pair with 7 from 10 points up.
+- **Uniqueness for 7.** Is the family of note 04 the only one with exactly 7 unmatched triples, up to scaling? This part of the conjecture is still open. The known searches found no other pair with 7 from 10 points up. *Update, 25 December 2026:* [note 24](24_long_middle_tiles.md) treats the sets with a long full middle, also with a computer search.

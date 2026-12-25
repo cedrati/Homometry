@@ -61,7 +61,7 @@ Putting together the ends and the terms of point 3, everything cancels except th
 
 ## Limits
 
-- Seven is not proved to be minimal. At n = 9 the number already drops to four.
+- Seven is not proved to be minimal. At n = 9 the number already drops to four. From 10 points up, a computer search gives at least 7 ([note 19](19_six_triples.md)).
 - The theorem is about sets of integers and unoriented triples.
 - Radcliffe and Scott (1999) showed that all triples up to translation, hence with their orientation, determine a set on the line. For the unoriented triples used here, this is a theorem of Rautenbach and Triesch (*Reconstruction up to isometries*, Discrete Mathematics 259, 2002, 331–336): any finite set on the line with at least 3 points is determined up to isometry. Here we measure how small the difference can be.
 

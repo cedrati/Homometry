@@ -1,0 +1,12 @@
+t**3 - t**2 + 1 | W_P norm 6 | smallest m 7
+t**6 - t**5 + t**3 - t**2 + 1 | W_P norm 30 | smallest m 10
+t**6 - t**4 + 1 | W_P norm 48 | smallest m 12
+t**5 - t**4 + t**2 - t + 1 | W_P norm 12 | smallest m 12
+t**5 - t**3 + 1 | W_P norm 18 | smallest m 18
+t**4 - t**3 + 1 | W_P norm 18 | smallest m 21
+t**7 - t**6 + t**5 - t**4 + t**2 - t + 1 | W_P norm 24 | smallest m 22
+t**8 - t**6 + 1 | W_P norm 144 | smallest m 24
+t**7 - t**6 + t**5 - t**4 + 1 | W_P norm 72 | smallest m 24
+t**8 - t**7 + t**6 - t**5 + 1 | W_P norm 120 | smallest m 28
+t**7 - t**5 + 1 | W_P norm 90 | smallest m 28
+t**7 - t**4 + 1 | W_P norm 36 | smallest m 30

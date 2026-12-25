@@ -59,7 +59,7 @@ Two programs agree with it ([`single_twin`](../computations/single_twin/README.m
 
 - **It does not prove that 7 is unique.** The theorem speaks of the twins of A. Another pair of sets, far from this family, could still differ in exactly 7 triples. The two statements of [note 22](22_moved_part.md) remain open.
 - **The method is old.** Counting squares to limit the factors of a polynomial goes back to Ljunggren (1960). Filaseta, Finch and Nicol (2006, Lemma 2.1) state the link used here: a polynomial with coefficients 0 and 1 has a nontrivial twin exactly when its non-reciprocal part can be factored. We claim no novelty.
-- **A possible next step.** The size n never matters in step 3: only four points move. The same idea may work for other sets with a long full middle. This is not checked.
+- **A possible next step.** The size n never matters in step 3: only four points move. For other sets with a long full middle, [note 24](24_long_middle_tiles.md) describes the twins in another way.
 
 ## 5. Sources
 
