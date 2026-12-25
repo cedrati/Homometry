@@ -210,7 +210,9 @@ Après multiplication par $y^{2}z^{2}$, il reste 20 monômes, tous de coefficien
 
 **Rappel de la formule (F).** Soit $d = q_{1} - q_{2} = E(y, 0)$, supposé non nul, $k$ son premier exposant et $d[k]$ le coefficient correspondant. Notons Ek le coefficient de $z^{k}$ dans $E$, et $S(y)$ la somme des $q_{2}[i] q_{2}[k-i] y^{i}$ pour $i$ de 1 à $k - 1$. Alors
 
-$E[k](y) = d[k] (1 - y^{k}) q_{2}(y) + d(y) \cdot (q_{2}[k] + d[k] + S(y) + q_{2}[k] y^{k})$.   (F)
+```math
+E[k](y) = d[k] (1 - y^{k}) q_{2}(y) + d(y) \cdot (q_{2}[k] + d[k] + S(y) + q_{2}[k] y^{k}). \qquad \text{(F)}
+```
 
 Elle s’obtient en lisant le coefficient de $z^{k}$ dans $q_{2}(yz) q_{1}(y) q_{1}(z) - q_{1}(yz) q_{2}(y) q_{2}(z)$, sachant que $q_{1}[i] = q_{2}[i]$ pour $i \lt k$ et $q_{1}[k] = q_{2}[k] + d[k]$. Le coefficient de $y^{j}$ donne $q_{2}[j] = e_{j} / d[k]$ pour $j \lt k$, et celui de $y^{k}$ donne $q_{2}[k] = (e_{k} + d[k] - d[k]^{2}) / (2 d[k])$, où $e_{j}$ est le coefficient de $y^{j}$ dans $E[k]$.
 

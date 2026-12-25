@@ -135,7 +135,9 @@ Les longs triplets communs à $A$ et à $B$ se simplifient. Le groupe central $r
 
 La différence est
 
-$E[k](y) = d[k] (1 - y^{k}) q(y) + d(y) \cdot (q[k] + d[k] + S(y) + q[k] y^{k})$.   (F)
+```math
+E[k](y) = d[k] (1 - y^{k}) q(y) + d(y) \cdot (q[k] + d[k] + S(y) + q[k] y^{k}). \qquad \text{(F)}
+```
 
 **Récurrence.** Notons $e_{j}$ le coefficient de $y^{j}$ dans $E[k]$.
 
