@@ -13,7 +13,28 @@ period 1, sets 33558528, pairs by m (smallest): 7:1 10:1 12:16 13:2 15:2 17:2 18
    m=7  ##.######################################..###...#  ##...###.######################################..#
    m=10  ##.##.################################..####.....#  ##....#####.################################..#..#
    m=12  ##.#################################..#.....##...#  ##...#.....##.#################################..#
+middle of 21 cells, periods 1 to 4, ends of at most 9 cells
+period 1, sets 32896, pairs by m (smallest): 7:1 18:2 28:1 30:1
+period 2, sets 65792, pairs by m (smallest):
+period 3, sets 196864, pairs by m (smallest):
+period 4, sets 393728, pairs by m (smallest): 42:1 76:2 78:1 87:1 91:1 92:1
+middle of 22 cells, periods 1 to 4, ends of at most 9 cells
 period 1, sets 32896, pairs by m (smallest): 7:1 18:2 28:1 30:1
 period 2, sets 65536, pairs by m (smallest):
 period 3, sets 196864, pairs by m (smallest): 18:1
 period 4, sets 393472, pairs by m (smallest): 30:1 55:1 78:2 84:1 88:1 89:1
+middle of 23 cells, periods 1 to 4, ends of at most 9 cells
+period 1, sets 32896, pairs by m (smallest): 7:1 18:2 28:1 30:1
+period 2, sets 65792, pairs by m (smallest):
+period 3, sets 196864, pairs by m (smallest):
+period 4, sets 393728, pairs by m (smallest): 42:1 48:1 62:1 66:1 72:1 78:2 79:1 89:1 121:1
+middle of 24 cells, periods 1 to 4, ends of at most 9 cells
+period 1, sets 32896, pairs by m (smallest): 7:1 18:2 28:1 30:1
+period 2, sets 65536, pairs by m (smallest):
+period 3, sets 196864, pairs by m (smallest):
+period 4, sets 393472, pairs by m (smallest): 41:1 42:1 46:1 48:1 58:1 81:1
+middle of 25 cells, periods 1 to 4, ends of at most 9 cells
+period 1, sets 32896, pairs by m (smallest): 7:1 18:2 28:1 30:1
+period 2, sets 65792, pairs by m (smallest):
+period 3, sets 196864, pairs by m (smallest): 18:1
+period 4, sets 393728, pairs by m (smallest): 48:1 88:1 90:1 92:1 103:1 105:1 110:1
