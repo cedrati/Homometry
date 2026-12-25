@@ -43,40 +43,40 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 | ID | Statement | Status | Where |
 | --- | --- | --- | --- |
-| TRI-1 | The difference in triples factors: (⟨A⟩+⟨A°⟩)−(⟨B⟩+⟨B°⟩) = (⟨P⟩−⟨P°⟩)(⟨Q⟩−⟨Q°⟩) | `LEAN_VERIFIED` for the algebra; `WRITTEN_PROOF` for its link with sets | `Factorisation.ecart` |
+| TRI-1 | The difference in triples factors: $(\langle A\rangle+\langle A^{\circ}\rangle)-(\langle B\rangle+\langle B^{\circ}\rangle) = (\langle P\rangle-\langle P^{\circ}\rangle)(\langle Q\rangle-\langle Q^{\circ}\rangle)$ | `LEAN_VERIFIED` for the algebra; `WRITTEN_PROOF` for its link with sets | `Factorisation.ecart` |
 | TRI-2 | Parity rule over the integers | `LEAN_VERIFIED` | `Trois.parite_h` |
-| TRI-3 | Same size, same distances: same triples, or at least 4 triples of A missing from B | `LEAN_VERIFIED` | `Trois.au_moins_quatre` |
-| TRI-4 | A family with exactly 7 unmatched triples, for every n ≥ 10 | `LEAN_VERIFIED` | `SeptTriplets.sept_triplets` |
+| TRI-3 | Same size, same distances: same triples, or at least 4 triples of $A$ missing from $B$ | `LEAN_VERIFIED` | `Trois.au_moins_quatre` |
+| TRI-4 | A family with exactly 7 unmatched triples, for every $n \ge 10$ | `LEAN_VERIFIED` | `SeptTriplets.sept_triplets` |
 | TRI-5 | The value 4 is reached at 9 points | `COMPUTED`: explicit example | [`demo.py`](../demo.py) |
 | TRI-6 | Same triples ⇒ same set, up to a shift or a flip | `KNOWN` (Rautenbach–Triesch) | main note |
 | TRI-7 | TRI-3 holds in any dimension when the difference *vectors* agree | `WRITTEN_PROOF` | note 08 |
-| TRI-8 | If m triples are unmatched, at least m(n−3)/4 quadruples are too | `WRITTEN_PROOF` | note 08 |
+| TRI-8 | If $m$ triples are unmatched, at least $m(n-3)/4$ quadruples are too | `WRITTEN_PROOF` | note 08 |
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
 | TRI-10 | From 10 points up, at least 7 triples are unmatched. Pairs with 4 to 6 have 9 points | `COMPUTED`: search with no bound on the size, exact certificates; not checked by others | note 19, [programs](computations/six_triples/README.md) |
-| TRI-23 | The family of TRI-4 is a tiling by {0, 1, 5} with one gap, for every n ≥ 10 | `LEAN_VERIFIED` for the identity | `Brique.pavage`, note 20 |
+| TRI-23 | The family of TRI-4 is a tiling by $\lbrace0, 1, 5\rbrace$ with one gap, for every $n \ge 10$ | `LEAN_VERIFIED` for the identity | `Brique.pavage`, note 20 |
 | TRI-21 | From 10 points up, the family of TRI-4 is the only one with exactly 7, up to scaling | `CONJECTURE`; no exception known | main note |
-| TRI-11 | Scale lemma: if all unmatched sides are multiples of g, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
+| TRI-11 | Scale lemma: if all unmatched sides are multiples of $g$, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
 | TRI-18 | Ends lemma: the sides of the unmatched triples generate all positions, starting from the two ends | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 30](computations/extended_search/README.md) | `Echelle.bouts`, note 16 |
-| TRI-19 | If t(P) = t(Q) = 1, both factors have three points, so n = 9 and m ≤ 6 | `WRITTEN_PROOF` | note 18 |
-| TRI-20 | Rigidity: m ≤ 6 forces t(P) = t(Q) = 1 | `COMPUTED`, same search as TRI-10 | notes 18 and 19 |
+| TRI-19 | If $t(P) = t(Q) = 1$, both factors have three points, so $n = 9$ and $m \le 6$ | `WRITTEN_PROOF` | note 18 |
+| TRI-20 | Rigidity: $m \le 6$ forces $t(P) = t(Q) = 1$ | `COMPUTED`, same search as TRI-10 | notes 18 and 19 |
 | TRI-22 | Closing rule: two three-point factors with the right ratio and the right unmatched triples determine the pair | `WRITTEN_PROOF` | note 19 |
-| TRI-14 | The conjecture on 7 holds for "separated scales": A = P + MQ, B = P − MQ with M > 2·diam(P). There m = 6 with 9 points, and m ≥ 12 otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
+| TRI-14 | The conjecture on 7 holds for "separated scales": $A = P + MQ$, $B = P - MQ$ with $M \gt 2\cdot\mathrm{diam}(P)$. There $m = 6$ with 9 points, and $m \ge 12$ otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |
 | TRI-16 | With exactly 4 or 5 unmatched triples, the sets have 9 points. So from 10 points up, at least 6 triples are unmatched | `COMPUTED`: computer search, with exact certificates for the rejected cases | note 17, [small cases](computations/small_cases/README.md) |
-| TRI-17 | Identical ends: before the first asymmetry they only contain positions given by the unmatched triples; after it, A − B is fixed | `WRITTEN_PROOF` | note 17 |
-| TRI-24 | With lengths only, for every k there are different sets of 2k points on a sphere with the same k-point shapes, in dimension 2k + 1 | `WRITTEN_PROOF`, from a theorem of Spinoza and West | note 21 |
+| TRI-17 | Identical ends: before the first asymmetry they only contain positions given by the unmatched triples; after it, $A - B$ is fixed | `WRITTEN_PROOF` | note 17 |
+| TRI-24 | With lengths only, for every $k$ there are different sets of $2k$ points on a sphere with the same $k$-point shapes, in dimension $2k + 1$ | `WRITTEN_PROOF`, from a theorem of Spinoza and West | note 21 |
 | TRI-25 | With lengths only, on clocks up to 30 positions and in small cubes: triangles can fail, 4-point shapes never do. Beyond, they can: a pair on 36 positions was published in 2011 | `COMPUTED` | note 21, [programs](computations/lengths_only/README.md) |
 | TRI-26 | Two different sets of 9 points on a clock with 18 positions have the same distances and the same triangles | `LEAN_VERIFIED` | `Longueurs.horloge`, note 21 |
-| TRI-27 | Two networks can agree on all groups of k cities and have different best trips | `WRITTEN_PROOF`, from a theorem of Spinoza and West; `LEAN_VERIFIED` for 8 cities | `Longueurs.visite`, note 21 |
-| TRI-28 | Space-time grids (4 × 4 and 5 × 5) have no pair with the same triangles, unlike the plane | `COMPUTED`, up to 14 and 12 points | note 21 |
+| TRI-27 | Two networks can agree on all groups of $k$ cities and have different best trips | `WRITTEN_PROOF`, from a theorem of Spinoza and West; `LEAN_VERIFIED` for 8 cities | `Longueurs.visite`, note 21 |
+| TRI-28 | Space-time grids ($4 \times 4$ and $5 \times 5$) have no pair with the same triangles, unlike the plane | `COMPUTED`, up to 14 and 12 points | note 21 |
 | TRI-29 | The tile of TRI-4 has the smallest possible asymmetry, 6 terms after division | `WRITTEN_PROOF` for the bound 6; `COMPUTED` for the uniqueness of the tile | note 20 |
 | TRI-30 | Twins with a long full middle and ends of at most 14 cells: only the family has 7, and the next value is 10 | `COMPUTED` | note 20 |
-| TRI-31 | The twins of TRI-4 are mirror images on a circle with n + 6 positions, and differ by the move of one tile | `WRITTEN_PROOF` | note 22 |
+| TRI-31 | The twins of TRI-4 are mirror images on a circle with $n + 6$ positions, and differ by the move of one tile | `WRITTEN_PROOF` | note 22 |
 | TRI-32 | Up to 7 unmatched triples, twins differ by the move of three points | up to 6: from TRI-10, so `COMPUTED`; exactly 7: `CONJECTURE`, true up to diameter 32 from 10 points up, and up to 26 for smaller sets | note 22 |
-| TRI-33 | For every n ≥ 10, a set with the size and the distances of A (TRI-4) is A or B, up to a shift or a flip | `LEAN_VERIFIED` | `UnJumeau.un_seul_jumeau`, note 23 |
-| TRI-34 | If A has a long full middle, its twins are A = bM and B = b°M, up to a flip, where b divides both ends | `LEAN_VERIFIED` for each step (`milieu_plein`, `Bords.classification_ensembles`, `une_tuile_laurent`); `WRITTEN_PROOF` for their assembly | note 24 |
-| TRI-35 | If A has a full middle from w to N − w, with N ≥ 10w + 10, exactly 7 unmatched triples force the family, whatever the ends | `WRITTEN_PROOF` that rests on a finite search (`COMPUTED`), done with exact fractions and with a second program; not reproduced by others | note 24 |
-| TRI-36 | A set with a twin has Mahler measure at least ρ² = 1.7548…, where ρ³ = ρ + 1, and this bound is reached | `LEAN_VERIFIED`, with Smyth's theorem (1971) as an assumption for the bound; none for the equality case | `Prix.prix_minimal`, note 25 |
+| TRI-33 | For every $n \ge 10$, a set with the size and the distances of $A$ (TRI-4) is $A$ or $B$, up to a shift or a flip | `LEAN_VERIFIED` | `UnJumeau.un_seul_jumeau`, note 23 |
+| TRI-34 | If $A$ has a long full middle, its twins are $A = bM$ and $B = b^{\circ}M$, up to a flip, where $b$ divides both ends | `LEAN_VERIFIED` for each step (`milieu_plein`, `Bords.classification_ensembles`, `une_tuile_laurent`); `WRITTEN_PROOF` for their assembly | note 24 |
+| TRI-35 | If $A$ has a full middle from $w$ to $N - w$, with $N \ge 10w + 10$, exactly 7 unmatched triples force the family, whatever the ends | `WRITTEN_PROOF` that rests on a finite search (`COMPUTED`), done with exact fractions and with a second program; not reproduced by others | note 24 |
+| TRI-36 | A set with a twin has Mahler measure at least $\rho^{2} = 1.7548\ldots$, where $\rho^{3} = \rho + 1$, and this bound is reached | `LEAN_VERIFIED`, with Smyth's theorem (1971) as an assumption for the bound; none for the equality case | `Prix.prix_minimal`, note 25 |
 | TRI-37 | On a clock of any size, the shapes with at most 12 points determine a set, up to a rotation or a flip | `LEAN_VERIFIED`, with Pebody's theorem (2004) as an assumption. `KNOWN`: it follows from Radcliffe and Scott | `Douze.douze`, note 26 |
 | TRI-38 | On a clock with 15,120 positions, two different sets have the same shapes up to 7 points | `LEAN_VERIFIED`; construction of Domina and Ceriotti, with other patterns | `Douze.huit`, note 26 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |

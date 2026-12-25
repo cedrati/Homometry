@@ -7,48 +7,48 @@ The [family with seven triples](04_seven_triples_family.md) has a third descript
 
 ## 1. One necklace, two cuts
 
-For n ≥ 10, let
+For $n \ge 10$, let
 
-- A = {0, 1} ∪ {3, …, n − 4} ∪ {n − 1, n, n + 1, n + 5},
-- B = {0} ∪ {3, …, n − 4} ∪ {n − 2, n − 1, n, n + 4, n + 5}.
+- $A = \lbrace0, 1\rbrace \cup \lbrace3, \ldots, n - 4\rbrace \cup \lbrace n - 1, n, n + 1, n + 5\rbrace$,
+- $B = \lbrace0\rbrace \cup \lbrace3, \ldots, n - 4\rbrace \cup \lbrace n - 2, n - 1, n, n + 4, n + 5\rbrace$.
 
-**Statement.** On a circle with n + 6 positions, B is the mirror image of A: B = (n − 1) − A modulo n + 6.
+**Statement.** On a circle with $n + 6$ positions, $B$ is the mirror image of $A$: $B = (n - 1) - A$ modulo $n + 6$.
 
-**Proof.** The map x ↦ n − 1 − x sends 0, 1 to n − 1, n − 2, keeps {3, …, n − 4}, and sends n − 1, n, n + 1, n + 5 to 0, −1, −2, −6. Modulo n + 6 the last three are n + 5, n + 4, n. ∎
+**Proof.** The map $x \mapsto n - 1 - x$ sends 0, 1 to $n - 1$, $n - 2$, keeps $\lbrace3, \ldots, n - 4\rbrace$, and sends $n - 1$, $n$, $n + 1$, $n + 5$ to 0, $-1$, $-2$, $-6$. Modulo $n + 6$ the last three are $n + 5$, $n + 4$, $n$. ∎
 
 So the twins are the same necklace, cut at two places and laid flat.
 
-**A mirror case in the literature.** Keleti and Kolountzakis ([math/0603415](https://arxiv.org/abs/math/0603415), Theorem 2.22) give E = {0} ∪ {3, …, k − 1} ∪ {k + 1, k + 2} and F = {0, 1} ∪ {3, …, k − 1} ∪ {k + 2} on a circle with 2k positions: they have the same 3-deck and are not translates. On the line, F is the mirror image of E. In our family it is the opposite: mirror images on a circle, but not on the line.
+**A mirror case in the literature.** Keleti and Kolountzakis ([math/0603415](https://arxiv.org/abs/math/0603415), Theorem 2.22) give $E = \lbrace0\rbrace \cup \lbrace3, \ldots, k - 1\rbrace \cup \lbrace k + 1, k + 2\rbrace$ and $F = \lbrace0, 1\rbrace \cup \lbrace3, \ldots, k - 1\rbrace \cup \lbrace k + 2\rbrace$ on a circle with $2k$ positions: they have the same 3-deck and are not translates. On the line, $F$ is the mirror image of $E$. In our family it is the opposite: mirror images on a circle, but not on the line.
 
 ## 2. Moving a part
 
-Write X(z) for the sum of z^x over x in X.
+Write $X(z)$ for the sum of $z^{x}$ over $x$ in $X$.
 
-**Lemma.** Let A = X ∪ Y and B = (X + s) ∪ Y, both disjoint unions, with s ≠ 0. Then A and B have the same distances if and only if
+**Lemma.** Let $A = X \cup Y$ and $B = (X + s) \cup Y$, both disjoint unions, with $s \ne 0$. Then $A$ and $B$ have the same distances if and only if
 
-X(z) Y(1/z) = z^(−s) X(1/z) Y(z),
+$$X(z) Y(1/z) = z^{-s} X(1/z) Y(z),$$
 
-that is, if the differences x − y, counted with multiplicity, are symmetric around −s/2.
+that is, if the differences $x - y$, counted with multiplicity, are symmetric around $-s/2$.
 
-**Proof.** Remove the common terms X(z)X(1/z) and Y(z)Y(1/z). The condition becomes (z^s − 1) X(z)Y(1/z) = (1 − z^(−s)) X(1/z)Y(z). Divide by z^s − 1. ∎
+**Proof.** Remove the common terms $X(z)X(1/z)$ and $Y(z)Y(1/z)$. The condition becomes $(z^{s} - 1) X(z)Y(1/z) = (1 - z^{-s}) X(1/z)Y(z)$. Divide by $z^{s} - 1$. ∎
 
 This way of building twins is simple, and probably known.
 
-**The family.** Take X = {n, n + 1, n + 5}, a copy of the tile {0, 1, 5}, and move it by −(n + 6). The result is the mirror image of B. So **one tile goes from one end to the other**.
+**The family.** Take $X = \lbrace n, n + 1, n + 5\rbrace$, a copy of the tile $\lbrace0, 1, 5\rbrace$, and move it by $-(n + 6)$. The result is the mirror image of $B$. So **one tile goes from one end to the other**.
 
 ## 3. Up to 6 unmatched triples
 
-**Statement.** Let P be a set, Q = {0, q, r} with 0 < q < r, and suppose that A = P + Q and B = P° + Q have all their sums distinct (up to shifts). Then, up to a mirror image, B is A with one copy of P moved.
+**Statement.** Let $P$ be a set, $Q = \lbrace0, q, r\rbrace$ with $0 \lt q \lt r$, and suppose that $A = P + Q$ and $B = P^{\circ} + Q$ have all their sums distinct (up to shifts). Then, up to a mirror image, $B$ is $A$ with one copy of $P$ moved.
 
-**Proof.** Up to a shift, the mirror image of B is P + {0, r − q, r}. It has the copies P and P + r in common with A. The middle copy P + q has moved to P + (r − q). ∎
+**Proof.** Up to a shift, the mirror image of $B$ is $P + \lbrace0, r - q, r\rbrace$. It has the copies $P$ and $P + r$ in common with $A$. The middle copy $P + q$ has moved to $P + (r - q)$. ∎
 
-By [note 19](19_six_triples.md), twins with at most 6 unmatched triples are of this form, with |P| = 3. So **up to 6 unmatched triples, twins always differ by the move of a part of three points**.
+By [note 19](19_six_triples.md), twins with at most 6 unmatched triples are of this form, with $\lvert P\rvert = 3$. So **up to 6 unmatched triples, twins always differ by the move of a part of three points**.
 
 ## 4. Computations
 
 **Known pairs.** Among all pairs with at most 7 unmatched triples and diameter 10 to 26, and part of diameter 27, all 985 come from moving three points. With 8 or 9 unmatched triples, some need a part of 4 or 5 points. From 10 on, some pairs do not come from moving a part at all.
 
-**All moves of three points, within limits.** For X = {0, a, b} the lemma gives linear equations for Y, which can be solved directly. We took b ≤ 12 and Y of diameter at most 46 when a and b have no common divisor, and b ≤ 14 and diameter at most 42 otherwise. This gives about 3.5 million pairs, with up to 47 points. From 10 points up:
+**All moves of three points, within limits.** For $X = \lbrace0, a, b\rbrace$ the lemma gives linear equations for $Y$, which can be solved directly. We took $b \le 12$ and $Y$ of diameter at most 46 when a and $b$ have no common divisor, and $b \le 14$ and diameter at most 42 otherwise. This gives about 3.5 million pairs, with up to 47 points. From 10 points up:
 
 | Unmatched triples | Pairs |
 | --- | --- |
