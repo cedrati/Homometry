@@ -1,0 +1,4 @@
+'Douze.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Douze.douze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Douze.orienter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Douze.plus_fin' depends on axioms: [propext, Classical.choice, Quot.sound]

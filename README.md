@@ -95,7 +95,7 @@ On a line, three points at a time always tell twins apart. In the plane or in sp
   <img src="assets/clock.svg" alt="Two clocks with 18 positions and 9 points each. One point moves, and it sees the others at the same distances, 1 to 8." width="640">
 </p>
 
-One point moves, and it still sees the others at 1, 2, …, 8 steps. The two figures have the same distances **and the same triangles**, yet they are different. Four points at a time tell these two apart, but not always: on a clock with 36 positions, two different sets share all their groups of four ([published in 2011](https://core.ac.uk/download/47721109.pdf)). Larger pairs need eight points at a time ([2026](https://arxiv.org/abs/2607.26984)). On spheres of high dimension, no fixed number of points is enough. The example of the clock is checked in Lean. [Read the note](triples/notes/21_lengths_only.md).
+One point moves, and it still sees the others at 1, 2, …, 8 steps. The two figures have the same distances **and the same triangles**, yet they are different. Four points at a time tell these two apart, but not always: on a clock with 36 positions, two different sets share all their groups of four ([published in 2011](https://core.ac.uk/download/47721109.pdf)). Larger pairs need eight points at a time ([2026](https://arxiv.org/abs/2607.26984)), and twelve are always enough on a clock ([why](triples/notes/26_twelve_points.md)). When the dimension grows, the number of points needed grows too: no fixed number works for all dimensions. The example of the clock is checked in Lean. [Read the note](triples/notes/21_lengths_only.md).
 
 ## How the proof works
 

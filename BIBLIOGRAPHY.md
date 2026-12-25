@@ -22,6 +22,9 @@
 | Rautenbach, Triesch, *Reconstruction up to isometries*, Discrete Mathematics 259 (2002), 331–336 | Unoriented triples determine a finite set on the line, up to a shift or a flip |
 | Radcliffe, Scott (1999) | Oriented triples determine a set on the line, up to a shift |
 | Keleti, Kolountzakis, *On the determination of sets by their triple correlation in finite cyclic groups* ([arXiv](https://arxiv.org/abs/math/0603415)) | When oriented triples do, or do not, determine a set on a circle |
+| Pebody, *The reconstructibility of finite abelian groups* (2004) ([abstract](https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/reconstructibility-of-finite-abelian-groups/AC34CE37E4EADC905C023A24E93C9951)) | Oriented groups of 6 points determine a set on any circle (note 26). Abstract only |
+| Pebody, Radcliffe, Scott, *Finite subsets of the plane are 18-reconstructible* (2003) ([PDF](https://people.maths.ox.ac.uk/scott/Papers/plane.pdf)) | Oriented groups of 18 points determine a finite set of the plane (note 26). Read in part |
+| Radcliffe, Scott, *Reconstructing under group actions* ([PDF](https://people.maths.ox.ac.uk/scott/Papers/actions.pdf)) | The general theorem behind note 26. Read in part |
 
 ## Lists of homometric sets made by others
 

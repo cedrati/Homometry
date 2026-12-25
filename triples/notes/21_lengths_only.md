@@ -44,7 +44,7 @@ Such pairs were already known: Mandereau and co-authors gave another pair of 9 p
 
 A smallest example in the 3 × 3 × 3 grid: the points 011, 021, 102, 120, 201, and a sixth point that is either 110 or 112. It moves from the centre of a face to the centre of the opposite face (Lean: `Longueurs.cube`).
 
-## 4. In high dimension, no number of points is enough
+## 4. No number of points is enough for all dimensions
 
 **Theorem.** For every k ≥ 3 there are two sets of 2k vertices of the hypercube of dimension 2k + 1 that have the same k-point shapes and are not congruent. All these points lie on one sphere.
 
@@ -86,10 +86,11 @@ This rests on two small grids. A square grid also has more symmetries for t² + 
 | Where | Points to look at together |
 | --- | --- |
 | On a line, with the directions | 3 are enough (known) |
-| On a circle, lengths only | 4 are not enough, and even 7 are not (published, see below) |
+| On a circle, lengths only | 12 are always enough ([note 26](26_twelve_points.md)); 4 are not, and even 7 are not (published, see below) |
+| In the plane, lengths only | 36 are always enough (known, [note 26](26_twelve_points.md)) |
 | In a small cube, lengths only | 3 are not enough; 4 were enough in every case we tried |
 | In space-time, small grids | 3 were enough in every case we tried |
-| In any dimension, or in a network of costs | no fixed number is enough |
+| In all dimensions at once, or in a network of costs | no fixed number is enough |
 
 > **Correction, 25 December 2026.** This note asked if the 4-point shapes are always enough in our space of dimension 3. **The answer is no, already in the plane.** The examples were published before or independently of this note, and we had missed them.
 
@@ -98,7 +99,7 @@ This rests on two small grids. A square grid also has more symmetries for t² + 
 
 We checked again the pair on 36 positions, and a pair of 54 points on 154 positions made with the construction of 2026 ([program](../computations/lengths_only/rings.py), [output](../computations/lengths_only/rings_output.txt)). We did not check the larger ones.
 
-> **Question.** On a circle, or in our space of dimension 3, is some fixed number of points always enough?
+> **Question.** In our space of dimension 3, is some fixed number of points always enough? Pebody, Radcliffe and Scott conjecture it (2003). On a circle and in the plane, the answer is yes ([note 26](26_twelve_points.md)).
 
 ## 8. What is known
 
