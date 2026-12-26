@@ -27,7 +27,7 @@ If the block is its own mirror image, the second stack is the first one turned o
 
 $$D\cdot(X Z_1 X Z_2 \cdots X) = (X \cdots Z_2 X Z_1 X)^{T}\cdot D.$$
 
-The first diagonal entries of the two sides give $r\cdot M_{11} = r\cdot M'_{11}$. The transmitted wave is $1/M_{11}$, so it is the same. If $r = 0$, all matrices are triangular, and $M_{11}$ is a product of numbers whose order does not matter. $\square$
+The first diagonal entries of the two sides give $r\cdot M_{11} = r\cdot N_{11}$, where $M$ and $N$ are the matrices of the two stacks. The transmitted wave is $1/M_{11}$, so it is the same. If $r = 0$, all matrices are triangular, and $M_{11}$ is a product of numbers whose order does not matter. $\square$
 
 This is `DeepTwins.same_transmission` in Lean, for any field, any block and any host stretches.
 
