@@ -1,0 +1,10 @@
+diameter up to 23 - 4586 pairs of twins
+  n multiple of 3, not of 9: 2190 pairs, 0 exceptions, smallest non-zero |Delta|: 18
+  n multiple of 9: 664 pairs, 0 exceptions, smallest non-zero |Delta|: 6
+  n not multiple of 3: 1732 pairs, 0 exceptions, smallest non-zero |Delta|: None
+  fewer than 18 unmatched triples, Delta not 0, n not a multiple of 9: 0 pairs
+  pairs with at most 6 unmatched triples (points, unmatched, |Delta|: number):
+    9 4 0 : 11
+    9 5 0 : 3
+    9 6 0 : 188
+    9 6 6 : 227

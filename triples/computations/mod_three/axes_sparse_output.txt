@@ -1,0 +1,23 @@
+mode 14: 470 x 46339
+ m=7 w=12 (1 1 0 0 0 1 )(1 0 0 1 0 0 1 0 0 0 0 0 1 )
+ m=7 w=15 (1 1 0 0 0 1 )(1 0 0 1 0 0 1 0 0 1 0 0 0 0 0 1 )
+mode 14 part 0: P done 235/235 products 10889665 cubes-ok 6109753 empty axes 161034 (of which |coef|>=2: 760) m<=6 weight9 1140, bad 0 (unit ends 0), m=7 2, min m (w!=9) 7.00
+mode 14: 470 x 46339
+ m=7 w=12 (1 0 1 0 0 0 0 0 0 0 1 )(1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 )
+mode 14 part 1: P done 235/235 products 10889665 cubes-ok 6020963 empty axes 163136 (of which |coef|>=2: 643) m<=6 weight9 1146, bad 0 (unit ends 0), m=7 1, min m (w!=9) 7.00
+mode 4: 100 x 25067
+ m=7 w=7 (1 0 -1 1 )(1 1 1 1 0 0 0 1 1 1 )
+ m=7 w=8 (1 0 -1 1 )(1 1 1 1 1 0 0 0 1 1 1 )
+mode 4 part 0: P done 50/50 products 1253350 cubes-ok 960019 empty axes 39352 (of which |coef|>=2: 8491) m<=6 weight9 432, bad 0 (unit ends 0), m=7 30, min m (w!=9) 7.00
+mode 4: 100 x 25067
+ m=7 w=12 (1 1 0 0 0 1 )(1 0 0 1 0 0 1 0 0 0 0 0 1 )
+ m=7 w=12 (1 1 0 0 0 1 )(1 0 0 1 0 0 1 0 0 0 0 0 1 )
+mode 4 part 1: P done 50/50 products 1253350 cubes-ok 964623 empty axes 32047 (of which |coef|>=2: 6267) m<=6 weight9 127, bad 0 (unit ends 0), m=7 17, min m (w!=9) 7.00
+mode 6: 324 x 505331
+ m=7 w=12 (1 1 0 0 0 1 )(1 0 0 1 0 0 1 0 0 0 0 0 1 )
+ m=7 w=12 (1 1 0 0 0 1 )(1 0 0 1 0 0 1 0 0 0 0 0 1 )
+mode 6 part 0: P done 162/162 products 81863622 cubes-ok 26032421 empty axes 88393 (of which |coef|>=2: 22795) m<=6 weight9 841, bad 0 (unit ends 0), m=7 7, min m (w!=9) 7.00
+mode 6: 324 x 505331
+ m=7 w=7 (1 0 -1 1 )(1 1 1 1 0 0 0 1 1 1 )
+ m=7 w=8 (1 0 -1 1 )(1 1 1 1 1 0 0 0 1 1 1 )
+mode 6 part 1: P done 162/162 products 81863622 cubes-ok 25746191 empty axes 117067 (of which |coef|>=2: 34427) m<=6 weight9 1700, bad 0 (unit ends 0), m=7 19, min m (w!=9) 7.00

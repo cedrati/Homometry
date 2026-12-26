@@ -1,4 +1,5 @@
 import Homometry.AtLeastFour.Factorisation
+import Homometry.AtLeastFour.ModThree
 import Homometry.AtLeastFour.Parite
 import Homometry.AtLeastFour.Quatre
 import Homometry.AtLeastFour.Trois

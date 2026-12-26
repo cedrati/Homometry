@@ -30,6 +30,7 @@ flowchart TD
 | [Only one twin](notes/23_single_twin.md) | English | Each member of the family with seven has exactly one twin, for every size |
 | ⭐ [Long middle](notes/24_long_middle_tiles.md) | English | With a long full middle and ends of any size, only the family has exactly 7 (rests on a computer search) |
 | [Why at least 7](notes/29_at_least_seven.md) | English | With a long full middle: the hexagon, the short triples and the long ones that pay for them |
+| [Counting by three](notes/30_counting_by_three.md) | English | Why 9? A proof for about half of the pairs with 6 unmatched triples, and a conjecture for the others |
 | [The price of a twin](notes/25_price_of_a_twin.md) | English | A number read from the distances: below 1.7548…, a set has no twin |
 | [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere, in a network, in space-time: how many points must we look at together? |
 | [Twelve points](notes/26_twelve_points.md) | English | On a clock of any size, groups of at most 12 points are always enough, and 7 are not. Checked in Lean; the first part assumes a theorem of Pebody (2004) |
@@ -89,6 +90,8 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-46 | In a word, two blocks of size 2 with the same trace and the same determinant can be exchanged everywhere: $W(U,V)\thinspace S = S\thinspace W(V,U)$ with $S = U + V - t$ | `LEAN_VERIFIED`; the equality of traces assumes $S$ invertible | `Loops.exchange`, note 27 |
 | TRI-47 | For all integer polynomials $b$, $u$, the sum of the absolute values of the coefficients of $W_{b}(\langle u\rangle - \langle u^{\circ}\rangle)$ is a multiple of 24 | `LEAN_VERIFIED` | `Six.multiple_of_24`, note 29 |
 | TRI-48 | Twins with a long full middle leave at least 7 unmatched triples; with no short triple, a multiple of 6 and at least 12 | `WRITTEN_PROOF` for the second part; the bound 7 also uses a small exact search | note 29 |
+| TRI-49 | If two sets with the same distances have fewer than 18 unmatched triples and different numbers of balanced triples (two gaps congruent modulo 3), their size is a multiple of 9 | `LEAN_VERIFIED` | `ModThree.nine_divides`, note 30 |
+| TRI-50 | If the map of the differences is empty on its axes, $m \le 6$ and the first and last coefficients of $P$ and $Q$ are 1, the size is 9 | `CONJECTURE`; no exception among about 600,000 products with empty axes. Without the condition on the ends: `REFUTED` | note 30, Conjecture 3 |
 | TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
 | TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |

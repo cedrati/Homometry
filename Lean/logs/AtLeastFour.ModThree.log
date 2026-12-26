@@ -1,0 +1,6 @@
+'ModThree.two_equalities_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.T_eq_triplets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.mod_three'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.nine_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.main_list' depends on axioms: [propext, Classical.choice, Quot.sound]

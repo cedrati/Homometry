@@ -1,0 +1,20 @@
+degree <= 11, coefficients 0 to 1: 1922 polynomials, 1848003 products
+  axes empty: products with m <= 6, by weight: 9 (384 times); smallest m when the weight is not 9: 8
+  axes not empty: products with m <= 6, by weight: 9 (891 times) 12 (8 times) 15 (8 times); smallest m when the weight is not 9: 5
+  weight 12, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 0 1)
+  weight 15, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 1 1)
+degree <= 7, coefficients -1 to 1: 1014 polynomials, 514605 products
+  axes empty: products with m <= 6, by weight: 9 (12 times); smallest m when the weight is not 9: 10
+  axes not empty: products with m <= 6, by weight: 9 (159 times) 12 (4 times) 15 (4 times); smallest m when the weight is not 9: 5
+  weight 12, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 0 1)
+  weight 15, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 1 1)
+degree <= 6, coefficients -1 to 2: 1260 polynomials, 794430 products
+  axes empty: products with m <= 6, by weight: 9 (4 times); smallest m when the weight is not 9: 10
+  axes not empty: products with m <= 6, by weight: 9 (98 times) 12 (8 times) 15 (4 times); smallest m when the weight is not 9: 5
+  weight 12, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 0 1)
+  weight 15, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 1 1)
+degree <= 6, coefficients 0 to 3: 1260 polynomials, 794430 products
+  axes empty: products with m <= 6, by weight: none; smallest m when the weight is not 9: 96
+  axes not empty: products with m <= 6, by weight: 9 (78 times) 12 (4 times) 15 (4 times); smallest m when the weight is not 9: 5
+  weight 12, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 0 1)
+  weight 15, axes not empty, m <= 6: P = (1 1 0 1), Q = (1 1 1 0 1 1)

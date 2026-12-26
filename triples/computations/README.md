@@ -28,6 +28,7 @@ This takes about 2 seconds and should accept the certificates for 2 and 3 unmatc
 | [`single_twin/`](single_twin/README.md) | Does a set of the family with seven have a second twin? No |
 | [`long_middle_tiles/`](long_middle_tiles/README.md) | Long full middle: the puzzle with red and blue edges, and all pairs with short ends |
 | [`price/`](price/README.md) | The lowest price of a twin, and why it does not explain 7 |
+| [`mod_three/`](mod_three/README.md) | Counting triples modulo 3, and products with empty axes |
 | [`deep_twins/`](deep_twins/README.md) | Which pairs can light not tell apart? The rules, their tests up to 29 layers, and the counterexamples to the first conjecture |
 | `m4_m5/` | Exploration of 4 and 5 unmatched triples, and all pairs up to diameter 27 |
 | `circle_and_strings/` | Sets on a circle (6 to 22 positions) and binary strings |
