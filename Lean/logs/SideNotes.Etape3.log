@@ -1,0 +1,4 @@
+'Reflexions.nilpotent_of_graphes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reflexions.graphe_antisym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reflexions.antisym_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reflexions.not_isReduced' depends on axioms: [propext, Classical.choice, Quot.sound]

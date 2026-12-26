@@ -36,4 +36,4 @@ When one gap is tiny, A and B can share long identical ends, and the number of c
 
 These programs stop at 5 unmatched triples. The case of 6 has [its own programs](../six_triples/README.md).
 
-Both programs were written by the same author (Claude) and rely on the ends lemma, which is [checked in Lean](../../lean/README.md). ChatGPT reviewed the proofs of note 17 and `famsearch.cpp`, found no error, and reports that its own enumeration confirms five special directions of family 1. No human has checked this work.
+Both programs were written by the same author (Claude) and rely on the ends lemma, which is [checked in Lean](../../../Lean/README.md). ChatGPT reviewed the proofs of note 17 and `famsearch.cpp`, found no error, and reports that its own enumeration confirms five special directions of family 1. No human has checked this work.

@@ -1,7 +1,7 @@
 # Each member of the family has only one twin
 
 *Olivier Cedrati, with Claude (Anthropic). 25 December 2026.*
-*Status: the theorem is checked by Lean ([`UnJumeau.un_seul_jumeau`](../lean/UnJumeau.lean)). The text below is the same proof in words. No human has reviewed it.*
+*Status: the theorem is checked by Lean ([`UnJumeau.un_seul_jumeau`](../../Lean/Homometry/SevenTriples/UnJumeau.lean)). The text below is the same proof in words. No human has reviewed it.*
 
 ## 1. Statement
 
@@ -47,7 +47,7 @@ These distances are all different because $n \ge 10$. A positive coefficient can
 
 ## 3. What Lean checks
 
-[`UnJumeau.lean`](../lean/UnJumeau.lean) contains three statements, for every $n \ge 10$:
+[`UnJumeau.lean`](../../Lean/Homometry/SevenTriples/UnJumeau.lean) contains three statements, for every $n \ge 10$:
 
 - `un_seul_jumeau`: the theorem above;
 - `B_jumeau`: $A$ and $B$ have the same distances $(A\cdot A^{\circ} = B\cdot B^{\circ})$;

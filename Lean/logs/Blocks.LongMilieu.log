@@ -1,0 +1,15 @@
+Lean/Homometry/Blocks/LongMilieu.lean:21:73: warning: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Lean/Homometry/Blocks/LongMilieu.lean:30:29: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'LongMilieu.milieu_plein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.cle' depends on axioms: [propext, Quot.sound]
+'LongMilieu.paires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.candidat' depends on axioms: [propext, Quot.sound]
+'LongMilieu.pas_de_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.u_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

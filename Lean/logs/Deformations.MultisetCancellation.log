@@ -1,0 +1,55 @@
+Lean/Homometry/Deformations/MultisetCancellation.lean:18:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.residual_card_eq`:
+  [DecidableEq α]
+  [AddCancelCommMonoid α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [AddCancelCommMonoid α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:25:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.residual_sum_eq`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:32:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.singleton_residual_impossible`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:93:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.maximalCommonPart_le_left`:
+  [AddCancelCommMonoid α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCancelCommMonoid α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:98:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.maximalCommonPart_le_right`:
+  [AddCancelCommMonoid α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCancelCommMonoid α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:105:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.le_maximalCommonPart`:
+  [AddCancelCommMonoid α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCancelCommMonoid α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:111:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.maximalCommonPart_add_leftResidual`:
+  [AddCancelCommMonoid α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCancelCommMonoid α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:119:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.maximalCommonPart_add_rightResidual`:
+  [AddCancelCommMonoid α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCancelCommMonoid α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Lean/Homometry/Deformations/MultisetCancellation.lean:129:0: warning: automatically included section variable(s) unused in theorem `CedratiMaths.Homometry.MultisetCancellation.residuals_disjoint`:
+  [AddCancelCommMonoid α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCancelCommMonoid α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

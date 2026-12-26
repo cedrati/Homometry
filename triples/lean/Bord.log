@@ -1,4 +1,0 @@
-'LongMilieu.G_bas' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LongMilieu.G_haut' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LongMilieu.G_nul' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LongMilieu.milieu_famille' depends on axioms: [propext, Classical.choice, Quot.sound]

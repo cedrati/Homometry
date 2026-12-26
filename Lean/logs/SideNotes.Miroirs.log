@@ -1,0 +1,4 @@
+'CedratiMaths.Homometry.Miroirs.termes_croises_nuls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CedratiMaths.Homometry.Miroirs.quadrique_de_classe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CedratiMaths.Homometry.Miroirs.antisymetrique_hors_du_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CedratiMaths.Homometry.Miroirs.intersection_nulle' depends on axioms: [propext, Classical.choice, Quot.sound]

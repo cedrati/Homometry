@@ -79,14 +79,14 @@ We do not know how to prove the conjecture. It is close to a known open subject:
 
 ### The same question on a loop
 
-Close a word in two general matrices $A, B$ of determinant 1 into a loop, and compare traces. This is the setting of Horowitz and Anderson. The general rule applies: cut the loop into pieces that share one symmetric form, and reverse their order. But here it is **not** complete, even up to a mirror image.
+Close a word in two general matrices $A, B$ of determinant 1 into a loop, and compare traces. This is the setting of Horowitz and Anderson. The number of these loops was already computed up to 28 letters at George Mason University; our counts agree at 14 and 19 letters. The general rule applies: cut the loop into pieces that share one symmetric form, and reverse their order. But here it is **not** complete, even up to a mirror image.
 
 | Length of the loop | pairs with the same trace, beyond the mirror image | not explained by one use of the rule |
 |---|---|---|
 | 12 to 17 | 63 | 0 |
 | 18 to 27 | 10,920 | 1,164 |
 
-Some of the missing pairs come from a second mechanism, the **exchange**. The trace of a word in $U, V$ depends only on the traces of $U$, $V$ and $UV$ (Fricke). So if $U$ and $V$ have the same trace, exchanging them everywhere keeps the trace. Example with 18 letters: $U$ = `aababb`, $V$ = `baabba`, and the loops $UUV$ and $VVU$. We did not sort all the missing pairs. At least one, with 24 letters, resists both mechanisms in our search.
+Some of the missing pairs come from a second mechanism, the **exchange**. The trace of a word in $U, V$ depends only on the traces of $U$, $V$ and $UV$ (Fricke). So if $U$ and $V$ have the same trace $t$, exchanging them everywhere keeps the trace. One matrix does the whole exchange: with $S = U + V - t$, one has $US = SV$ and $VS = SU$ (`Loops.exchange` in Lean, for every word). Example with 18 letters: $U$ = `aababb`, $V$ = `baabba`, and the loops $UUV$ and $VVU$. We did not sort all the missing pairs. At least one, with 24 letters, resists both mechanisms in our search.
 
 **A link with one qubit.** In November 2026 Arnous gave two words of 14 letters, `abbabaabbababa` and `bababaabbabaab`, that one qubit cannot separate with certainty. This refutes a conjecture of Belovs, Montoya and Yakaryılmaz. As loops, these two words have the same trace, and the general rule with a mirror image explains it. We do not know if this is a general cause.
 
@@ -100,9 +100,9 @@ $$M_{11} = \kappa\cdot e^{-ikN}\cdot G(k), \qquad G(k) = \sum_{A} \kappa_A\cdot 
 
 where $k$ is the frequency, $N$ the total thickness, $A$ runs over the sets of layers, $\sigma_A$ is the total thickness of $A$, and $m$ is the number of runs of consecutive layers in $A$.
 
-1. *The intensity gives $G$.* The transmitted intensity gives $\lvert G\rvert$ for real $k$. By causality, the transmitted wave is bounded for $k$ in the upper half-plane, and there $G$ has no zero and tends to 1. So $\log\lvert G\rvert$ is the Poisson integral of its values on the real line, and $G$ is determined.
-2. *$G$ gives the thicknesses.* Without relations, all the $\sigma_A$ are different, so $G$ gives the list of pairs $(\sigma_A, \kappa_A)$. The $a_i$ are the $\sigma_A$ that are not a sum of two others.
-3. *$G$ gives the order.* For two layers, $\kappa_A$ is $\rho^2$ if they touch, and $\rho^4$ otherwise. So we know which layers touch, and this gives the order, up to a mirror image. $\square$
+1. *From the intensity to* $G$. The transmitted intensity gives $\lvert G\rvert$ for real $k$. By causality, the transmitted wave is bounded for $k$ in the upper half-plane, and there $G$ has no zero and tends to 1. So $\log\lvert G\rvert$ is the Poisson integral of its values on the real line, and $G$ is determined.
+2. *The thicknesses.* Without relations, all the $\sigma_A$ are different, so $G$ gives the list of pairs $(\sigma_A, \kappa_A)$. The $a_i$ are the $\sigma_A$ that are not a sum of two others.
+3. *The order.* For two layers, $\kappa_A$ is $\rho^2$ if they touch, and $\rho^4$ otherwise. So we know which layers touch, and this gives the order, up to a mirror image. $\square$
 
 So deep twins are exceptions: they need thicknesses that repeat or add up.
 
@@ -168,8 +168,9 @@ So triangles and pairs give all the loops, unless a coefficient is zero (`Arrow.
 - **The count for quarks**: Rosner, [*Present and future aspects of CP violation*](https://arxiv.org/abs/hep-ph/9506364) (1995), read in part.
 - **Words with the same trace**: Anderson, *Variations on a theme of Horowitz* (2003), known through [this paper](https://arxiv.org/abs/1312.1261), read in part. A theorem of the same shape, "reverse some of the factors", is known for ribbon Schur functions: [Billera, Thomas and van Willigenburg](https://arxiv.org/abs/math/0405434) (2006), abstract only.
 - **One qubit and words**: Belovs, Montoya and Yakaryılmaz made the conjecture ([arXiv:1602.07967](https://arxiv.org/abs/1602.07967)), and Arnous gave the counterexample ([Zenodo](https://zenodo.org/records/24601703), 27 November 2026, not peer reviewed). Read in part. We found the same minimum of the trace, 47/64, by a numerical search.
+- **Loops with the same trace**: counts up to 28 letters and a proved family, in a [student project at George Mason University](https://megl.science.gmu.edu/wp-content/uploads/2021/03/Special-Words-Final-Presentation-Widescreen.pdf) (2021), read in part. The exchange uses only classical identities.
 - **Not found:** the rule for blocks at opposite distances, the rule of faces, the general rule, Theorem 4, and their link with homometric sets. Our search was short. The proof is easy, so a specialist may know it.
 
 ## 7. Reproduce
 
-[`deep_twins.py`](../computations/deep_twins/README.md) tests Theorem 1, the first rule and the comparison of two and three states. It also checks Theorem 6 on the pair of 9 points of [`demo.py`](../../demo.py) and finds the clock with 12 positions. In the same folder, `all_stacks.c` lists all the stacks with the same light, and `general_rule.py` tests the general rule and shows the counterexamples. `closed_words.c` makes the table for loops. The Lean files are [`Profonds`](../lean/Profonds.lean) and [`Fleche`](../lean/Fleche.lean).
+[`deep_twins.py`](../computations/deep_twins/README.md) tests Theorem 1, the first rule and the comparison of two and three states. It also checks Theorem 6 on the pair of 9 points of [`demo.py`](../../demo.py) and finds the clock with 12 positions. In the same folder, `all_stacks.c` lists all the stacks with the same light, and `general_rule.py` tests the general rule and shows the counterexamples. `closed_words.c` makes the table for loops. The Lean files are [`Profonds`](../../Lean/Homometry/Light/Profonds.lean), [`Fleche`](../../Lean/Homometry/Light/Fleche.lean) and [`Exchange`](../../Lean/Homometry/Loops/Exchange.lean).

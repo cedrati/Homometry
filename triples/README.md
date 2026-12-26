@@ -85,6 +85,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-43 | Pieces with the same imbalance, put in the opposite order, give the same light | `LEAN_VERIFIED` for the principle; `WRITTEN_PROOF` for stacks | `Arrow.same_weights`, note 27 |
 | TRI-44 | Repeated use of the rule of TRI-43 gives all the pairs that light cannot tell apart, in the setting of TRI-40 | `CONJECTURE`; no exception among all stacks up to 29 layers. One use is not always enough (40 layers). On loops, the same statement for one use is false | note 27 |
 | TRI-45 | If no whole-number relation links the optical thicknesses, the transmitted intensity determines a stack of two materials, up to a mirror image | `WRITTEN_PROOF` | note 27, Theorem 4 |
+| TRI-46 | In a word, two blocks of size 2 with the same trace and the same determinant can be exchanged everywhere: $W(U,V)\thinspace S = S\thinspace W(V,U)$ with $S = U + V - t$ | `LEAN_VERIFIED`; the equality of traces assumes $S$ invertible | `Loops.exchange`, note 27 |
 | TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
 | TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
@@ -93,7 +94,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Check it yourself
 
 - [Certificates and programs](computations/README.md): a few seconds with Python
-- [Lean proofs](lean/README.md): about 17 minutes for the longest file
+- [Lean proofs](../Lean/README.md): sorted by theme; 11 to 17 minutes for the longest file
 - File integrity: `sha256sum -c SHA256SUMS`
 
 ## Neighbouring notes

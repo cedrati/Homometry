@@ -1,0 +1,54 @@
+Lean/Homometry/Blocks/Bord.lean:84:13: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Lean/Homometry/Blocks/Bord.lean:84:95: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Lean/Homometry/Blocks/Bord.lean:103:65: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Lean/Homometry/Blocks/Bord.lean:107:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Lean/Homometry/Blocks/Bord.lean:108:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Lean/Homometry/Blocks/Bord.lean:133:73: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Lean/Homometry/Blocks/Bord.lean:133:83: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Lean/Homometry/Blocks/Bord.lean:84:13: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true, show (0 : ℕ) ≠ 3 by norm_num, show (0 : ℕ) ≠ 6 by norm_num, if_false, add_zero,
+    sub_zero] at bas
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Lean/Homometry/Blocks/Bord.lean:129:61: warning: This simp argument is unused:
+  coeff_C_mul_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [coeff_C_mul, coeff_add, coeff_sub, coeff_C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Lean/Homometry/Blocks/Bord.lean:133:83: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (6 : ℕ) ≠ 0 by norm_num, show (6 : ℕ) ≠ 3 by norm_num, if_false, ite_true, zero_add] at haut
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LongMilieu.G_bas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.G_haut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.G_nul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongMilieu.milieu_famille' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,7 +1,7 @@
 # When only lengths are known: circle, cube, sphere
 
 *Olivier Cedrati, with Claude (Anthropic). 24 December 2026.*
-*Status: sections 1, 4 and 5 are written proofs; sections 4 and 5 rest on a theorem of Spinoza and West. Sections 2, 3 and 6 are searches by computer. The clock, the cube example and the two networks of 8 cities are checked in Lean ([`Longueurs`](../lean/README.md)); the searches are not. Section 7 was a question; published examples answer it. No human has reviewed this note.*
+*Status: sections 1, 4 and 5 are written proofs; sections 4 and 5 rest on a theorem of Spinoza and West. Sections 2, 3 and 6 are searches by computer. The clock, the cube example and the two networks of 8 cities are checked in Lean ([`Longueurs`](../../Lean/README.md)); the searches are not. Section 7 was a question; published examples answer it. No human has reviewed this note.*
 
 On the line, twins with the same distances always differ in at least 4 triples ([main note](01_main_note.md)). There, a difference keeps its direction. This note looks at points in the plane, in space or on a sphere, when we only know **lengths**.
 

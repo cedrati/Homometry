@@ -13,7 +13,7 @@ Write $A(y)$ for the sum of $y^{a}$ over $a$ in $A$. For every $n \ge 10$,
 >
 > $(1 - y^{3}) B(y) = (1 + y^{4} + y^{5}) (1 - y^{n-3} + y^{n} - y^{n+3})$.
 
-This is `Brique.pavage`, checked in [Lean](../lean/README.md).
+This is `Brique.pavage`, checked in [Lean](../../Lean/README.md).
 
 **When $n$ is a multiple of 3**, this says that $A$ is made of copies of the tile $\lbrace0, 1, 5\rbrace$, placed at 0, 3, 6, …, $n - 6$ and $n$: **the place $n - 3$ is left empty**. For $n = 12$:
 

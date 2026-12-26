@@ -1,7 +1,7 @@
 # The price of a twin
 
 *Olivier Cedrati, with Claude (Anthropic). 25 December 2026.*
-*Status: the theorem and its equality case are checked by Lean ([`Prix`](../lean/Prix.lean), [`Minimum`](../lean/Minimum.lean)). They use a theorem of Smyth (1971) as an explicit assumption: that theorem is not in the Lean library. No human has reviewed this note.*
+*Status: the theorem and its equality case are checked by Lean ([`Prix`](../../Lean/Homometry/Price/Prix.lean), [`Minimum`](../../Lean/Homometry/Price/Minimum.lean)). They use a theorem of Smyth (1971) as an explicit assumption: that theorem is not in the Lean library. No human has reviewed this note.*
 
 ## 1. In words
 

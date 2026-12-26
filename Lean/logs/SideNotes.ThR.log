@@ -1,0 +1,2 @@
+'CedratiMaths.Homometry.TheoremR.block_factor_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CedratiMaths.Homometry.TheoremR.blocks_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

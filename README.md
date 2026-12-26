@@ -9,7 +9,7 @@
 <p align="center">
   <a href="triples/README.md">The main result</a> ·
   <a href="triples/notes/01_main_note.pdf">Read the paper (PDF)</a> ·
-  <a href="triples/lean/README.md">Lean proofs</a> ·
+  <a href="Lean/README.md">Lean proofs</a> ·
   <a href="#try-it-in-10-seconds">Try it</a>
 </p>
 
@@ -135,10 +135,10 @@ The case of 3 leftover triples splits into 7,560 systems of equations. A certifi
 
 | Folder | What's inside |
 | --- | --- |
-| ⭐ [`triples/`](triples/README.md) | **Start here.** The main result: notes, Lean proofs, certificates |
+| ⭐ [`triples/`](triples/README.md) | **Start here.** The main result: notes and certificates |
 | 🕐 [`contributions/`](contributions/README.md) | Twins on a circle, 7-point sets and other studies |
 | 🔬 [`consolidation/`](consolidation/README.md) | How twins bend and deform: a study of 90 pairs |
-| 📐 [`Lean/`](Lean/README.md) | More formal proofs |
+| 📐 [`Lean/`](Lean/README.md) | All the Lean proofs, sorted by theme, with an index |
 | 📎 [`appendix/`](appendix/README.md) | Side topics: finite fields, semifields |
 | 📖 [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md) | Sources |
 

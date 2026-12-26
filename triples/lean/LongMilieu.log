@@ -1,6 +1,0 @@
-'LongMilieu.milieu_plein' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LongMilieu.cle' depends on axioms: [propext, Quot.sound]
-'LongMilieu.paires' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LongMilieu.candidat' depends on axioms: [propext, Quot.sound]
-'LongMilieu.pas_de_u' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LongMilieu.u_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

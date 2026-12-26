@@ -1,7 +1,7 @@
 # On a clock, twelve points are enough
 
 *Olivier Cedrati, with Claude (Anthropic). 25 December 2026.*
-*Status: two theorems, both checked by Lean. "Twelve points are enough" ([`Douze`](../lean/Douze.lean)) uses a theorem of Pebody (2004) as an explicit assumption. **It is not new:** it follows from a general theorem of Radcliffe and Scott (section 4). "Seven points are not enough" ([`Huit`](../lean/Huit.lean)) uses no assumption; it follows the construction of Domina and Ceriotti (2026), with other patterns. No human has reviewed this note.*
+*Status: two theorems, both checked by Lean. "Twelve points are enough" ([`Douze`](../../Lean/Homometry/Clocks/Douze.lean)) uses a theorem of Pebody (2004) as an explicit assumption. **It is not new:** it follows from a general theorem of Radcliffe and Scott (section 4). "Seven points are not enough" ([`Huit`](../../Lean/Homometry/Clocks/Huit.lean)) uses no assumption; it follows the construction of Domina and Ceriotti (2026), with other patterns. No human has reviewed this note.*
 
 ## 1. The question
 

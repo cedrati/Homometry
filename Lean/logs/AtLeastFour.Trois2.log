@@ -1,0 +1,13 @@
+0/158 3200 ms
+1/158 8148 ms
+2/158 12424 ms
+3/158 18138 ms
+4/158 22905 ms
+20/158 97056 ms
+40/158 184254 ms
+60/158 281490 ms
+80/158 357749 ms
+100/158 429462 ms
+120/158 509076 ms
+140/158 584579 ms
+'Trois.c157' depends on axioms: [propext, Classical.choice, Quot.sound]
