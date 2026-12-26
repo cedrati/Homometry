@@ -1,7 +1,8 @@
 # Deep twins: what light cannot see, and why three states are needed
 
 *Olivier Cedrati, with Claude (Anthropic). 26 December 2026.*
-*Status: Theorem 1 (for the transmission) and Theorem 3 are checked by Lean. The step from faces to layers and the equality of the reflections are short written proofs. The completeness of the rule is a **conjecture**, true for all pairs up to 24 layers. Theorem 4 and the other ingredients are classical (section 6). No human has reviewed this note.*
+*Status: Theorem 1 (for the transmission), the principle of Theorem 3 and Theorem 5 are checked by Lean. The step from faces to layers, the equality of the reflections and Theorem 4 are written proofs. The completeness of the general rule for stacks is a **conjecture**, true up to 29 layers. The table for loops is a computation. Theorem 6 and the other ingredients are classical (section 6). No human has reviewed this note.*
+*Correction: a first conjecture, published here on 26 December 2026, was wrong. Section 3 gives the counterexamples.*
 
 <p align="center">
   <img src="../../assets/deep_twins.svg" alt="Top: the same block of layers repeated at distances 1, 4, 2 and at distances 2, 4, 1. Bottom: two states joined by a trip there and back, and three states in a loop." width="820">
@@ -35,9 +36,9 @@ This is `DeepTwins.same_transmission` in Lean, for any field, any block and any 
 
 **Example.** With the block $X$ = `1101`, the stacks $X\thinspace X\thinspace0\thinspace X$ and $X\thinspace0\thinspace X\thinspace X$ are `1101110101101` and `1101011011101`: 13 layers. It is the smallest pair found.
 
-## 3. All the twins, when the layers take the same time to cross
+## 3. When the layers take the same time to cross
 
-Now suppose that every layer takes the same time to cross. More pairs become invisible, for example the twins of [Cedra](https://github.com/cedrati/cedra). One rule explains them all, if we look at the **faces** between materials instead of the layers.
+Now suppose that every layer takes the same time to cross. More pairs become invisible, for example the twins of [Cedra](https://github.com/cedrati/cedra). They appear if we look at the **faces** between materials instead of the layers.
 
 Let $E$ be the matrix of a face, combined with a change of sign of the backward wave. It satisfies $E^2 = 1$ (`DeepTwins.face_sq`), and a layer of the second material is $E Z E$, with the same $Z$ as the host. So a stack is only a sequence of faces at some distances, and Theorem 1 applies with a new kind of block.
 
@@ -49,22 +50,67 @@ After an odd number of faces the two materials are exchanged, so a copy of the c
 
 **The twins of Cedra**, with 16 layers, are made of 4 copies of one cluster of 3 faces, with inner distances 2 and 1. The distances between the copies are $4, 0, 0$ for one twin, and $0, 0, 4$ for the other.
 
-> **Conjecture.** With two materials and layers of equal crossing time, the rule of faces gives all the pairs that light cannot tell apart, up to a mirror image.
+**This rule is not complete.** The first version of this note, published on 26 December 2026, conjectured that it was. It was true for all homometric pairs up to 24 layers. A larger search the same day found pairs that it misses, for two reasons.
 
-**Evidence.** Two such sets must have the same distances: this is what light sees when the materials are almost the same. So it is enough to test the homometric pairs. We tested all of them up to 24 layers:
+- *Several levels.* A block can itself be made of blocks, and each level can be reversed alone. The first rule must then be used several times. An example has 40 layers.
+- *Two different blocks.* The smallest pair found that starts and ends in the host has **26 layers**. Its distances between faces are $1,2,3,2,2,3,3,1,4,3,2$ and $1,3,2,2,3,2,3,3,4,1,2$. No repetition of the first rule explains it.
 
-| Layers | Pairs with the same distances | Invisible to light | of these, for any thickness | Errors of the rule |
-|---|---|---|---|---|
-| up to 20 | 682 | 152 | 63 | 0 |
-| 21 to 24 | 3,904 | 713 | 277 | 0 |
+### The general rule
 
-The rule was fixed on the first line, and the second line was computed after. There was no false alarm and no miss. "Invisible" is decided with floating-point numbers, at five random settings.
+Call *imbalance* of a piece the ratio $X_{12}/X_{21}$ of its matrix. It depends on the colour.
+
+> **Theorem 3 (the general rule).** Cut a stack into pieces that all have the same imbalance at every colour, with any distances between them, 0 included. Put the pieces and the distances in the opposite order, without turning the pieces over. The light is the same.
+
+*Proof.* The proof of Theorem 1 only uses $DX = X^{T}D$ for each piece, with the same $D$. $\square$ (`Arrow.same_weights` in Lean, for any number of states.)
+
+Copies of one block have the same imbalance, so this contains the rule of faces. The new pairs use a surprise: the pieces with distances $(1,2,3,1)$ and $(2,1,4,3,2)$ have the same imbalance, although neither is made from the other. At distance 0 they give the smallest new pair, with 19 layers. It starts in the host and ends in the other material.
+
+> **Conjecture.** With two materials and layers of equal crossing time, repeated use of the general rule gives all the pairs that light cannot tell apart, up to a mirror image.
+
+**Evidence.** This time we did not start from homometric pairs. We compared **all** the stacks with at most 29 layers, whatever the material at the end: about 268 million.
+
+| | Number | not explained by the first rule | not explained by the general rule |
+|---|---|---|---|
+| families of stacks with the same light | 10,801 | 25 | 0 |
+
+Up to 29 layers, one use is always enough, and each family has exactly two members up to a mirror image. **One use is not always enough:** the example with 40 layers belongs to a family of four, and two of its pairs need two uses. "Same light" is tested with whole numbers modulo $2^{61} - 1$, at five random settings.
+
+We do not know how to prove the conjecture. It is close to a known open subject: which words in two matrices always have the same trace? Anderson (2003) gave a conjectural answer.
+
+### The same question on a loop
+
+Close a word in two general matrices $A, B$ of determinant 1 into a loop, and compare traces. This is the setting of Horowitz and Anderson. The general rule applies: cut the loop into pieces that share one symmetric form, and reverse their order. But here it is **not** complete, even up to a mirror image.
+
+| Length of the loop | pairs with the same trace, beyond the mirror image | not explained by one use of the rule |
+|---|---|---|
+| 12 to 17 | 63 | 0 |
+| 18 to 27 | 10,920 | 1,164 |
+
+Some of the missing pairs come from a second mechanism, the **exchange**. The trace of a word in $U, V$ depends only on the traces of $U$, $V$ and $UV$ (Fricke). So if $U$ and $V$ have the same trace, exchanging them everywhere keeps the trace. Example with 18 letters: $U$ = `aababb`, $V$ = `baabba`, and the loops $UUV$ and $VVU$. We did not sort all the missing pairs. At least one, with 24 letters, resists both mechanisms in our search.
+
+**A link with one qubit.** In November 2026 Arnous gave two words of 14 letters, `abbabaabbababa` and `bababaabbabaab`, that one qubit cannot separate with certainty. This refutes a conjecture of Belovs, Montoya and Yakaryılmaz. As loops, these two words have the same trace, and the general rule with a mirror image explains it. We do not know if this is a general cause.
+
+### Most stacks have no twin
+
+> **Theorem 4.** Take a stack of two materials in a host made of the first one, without absorption, with fixed indices. Suppose that no whole-number relation links the optical thicknesses $a_1, \ldots, a_n$ of its layers, the layers of the host between them included. Then the intensity transmitted at all colours determines the stack, up to a mirror image.
+
+*Proof.* Let $\rho$ be the reflection of one face, $0 < \rho^2 < 1$. Adding all the paths of light, one gets
+
+$$M_{11} = \kappa\cdot e^{-ikN}\cdot G(k), \qquad G(k) = \sum_{A} \kappa_A\cdot e^{2ik\sigma_A}, \qquad \kappa_A = (-1)^{\lvert A\rvert}\rho^{2m},$$
+
+where $k$ is the frequency, $N$ the total thickness, $A$ runs over the sets of layers, $\sigma_A$ is the total thickness of $A$, and $m$ is the number of runs of consecutive layers in $A$.
+
+1. *The intensity gives $G$.* The transmitted intensity gives $\lvert G\rvert$ for real $k$. By causality, the transmitted wave is bounded for $k$ in the upper half-plane, and there $G$ has no zero and tends to 1. So $\log\lvert G\rvert$ is the Poisson integral of its values on the real line, and $G$ is determined.
+2. *$G$ gives the thicknesses.* Without relations, all the $\sigma_A$ are different, so $G$ gives the list of pairs $(\sigma_A, \kappa_A)$. The $a_i$ are the $\sigma_A$ that are not a sum of two others.
+3. *$G$ gives the order.* For two layers, $\kappa_A$ is $\rho^2$ if they touch, and $\rho^4$ otherwise. So we know which layers touch, and this gives the order, up to a mirror image. $\square$
+
+So deep twins are exceptions: they need thicknesses that repeat or add up.
 
 ## 4. The law behind it: two states, three states
 
 The proof of Theorem 1 says nothing about light. It works for anything with two states: here, the two directions of a wave.
 
-> **Theorem 3.** Consider a system with states $1, \ldots, n$. A block of evolution $X$ alternates with waits that act on each state separately. Suppose that $X$ is *balanced*: there are nonzero weights with $d_i X_{ij} = X_{ji} d_j$. Then a history, and the history with its waits in the opposite order, give each state the same amplitude to come back to itself.
+> **Theorem 5.** Consider a system with states $1, \ldots, n$. A block of evolution $X$ alternates with waits that act on each state separately. Suppose that $X$ is *balanced*: there are nonzero weights with $d_i X_{ij} = X_{ji} d_j$. Then a history, and the history with its waits in the opposite order, give each state the same amplitude to come back to itself.
 
 *Proof.* The same: move the diagonal matrix of the weights through the product (`Arrow.no_arrow`). $\square$
 
@@ -91,7 +137,7 @@ $$M_{ij} = F(\theta_i - \theta_j).$$
 
 In a crystal made with $S$, this matrix couples $n$ beams: $M_{ij}$ sends light from beam $j$ to beam $i$. Its *loops* are the products around a cycle, the quantities of Kolmogorov's criterion.
 
-> **Theorem 4.**
+> **Theorem 6.**
 > 1. Two sets have the same distances if and only if all their loops with **two** steps are equal.
 > 2. Two sets have the same oriented triples if and only if all their loops with **three** steps are equal.
 > 3. Flipping the set changes each loop into its complex conjugate. So loops with two steps never see a flip, and loops with three steps see it in their imaginary part.
@@ -114,14 +160,16 @@ So triangles and pairs give all the loops, unless a coefficient is zero (`Arrow.
 
 ## 6. What was known
 
-- **Kolmogorov's criterion** says that a random process is reversible when the products around all loops agree in both directions. So two states are always reversible ([arXiv:1806.10154](https://arxiv.org/abs/1806.10154), read in part). The condition of Theorem 3 is the same one.
+- **Kolmogorov's criterion** says that a random process is reversible when the products around all loops agree in both directions. So two states are always reversible ([arXiv:1806.10154](https://arxiv.org/abs/1806.10154), read in part). The condition of Theorem 5 is the same one.
 - **For a two-level quantum system**, the final populations do not change when the pulse is reversed in time ([arXiv:1106.3501](https://arxiv.org/abs/1106.3501), read in part). With three levels in a closed loop, a symmetry of this kind can fail ([arXiv:2603.16512](https://arxiv.org/abs/2603.16512), read in part).
 - **Reflectivity does not determine a stack**: this is the phase problem of reflectometry ([arXiv:2010.07634](https://arxiv.org/abs/2010.07634), read in part).
 - **Products of two matrices** whose trace does not change in the opposite order go back to Fricke and Horowitz ([exposition by Goldman](https://arxiv.org/abs/math/0402103), read in part).
-- **Theorem 4 is classical**: the products $F(a)F(b)F(-a-b)$ are the *triplet invariants* of crystallography, or the bispectrum. They can be measured with three beams ([arXiv:cond-mat/0409487](https://arxiv.org/abs/cond-mat/0409487), read in part). The role of the zeros is known too ([Jaming and Kolountzakis](https://arxiv.org/abs/math/0207051), abstract only).
+- **Theorem 6 is classical**: the products $F(a)F(b)F(-a-b)$ are the *triplet invariants* of crystallography, or the bispectrum. They can be measured with three beams ([arXiv:cond-mat/0409487](https://arxiv.org/abs/cond-mat/0409487), read in part). The role of the zeros is known too ([Jaming and Kolountzakis](https://arxiv.org/abs/math/0207051), abstract only).
 - **The count for quarks**: Rosner, [*Present and future aspects of CP violation*](https://arxiv.org/abs/hep-ph/9506364) (1995), read in part.
-- **Not found:** the rule for blocks at opposite distances, the rule of faces, and their link with homometric sets. Our search was short. The proof is easy, so a specialist may know it.
+- **Words with the same trace**: Anderson, *Variations on a theme of Horowitz* (2003), known through [this paper](https://arxiv.org/abs/1312.1261), read in part. A theorem of the same shape, "reverse some of the factors", is known for ribbon Schur functions: [Billera, Thomas and van Willigenburg](https://arxiv.org/abs/math/0405434) (2006), abstract only.
+- **One qubit and words**: Belovs, Montoya and Yakaryılmaz made the conjecture ([arXiv:1602.07967](https://arxiv.org/abs/1602.07967)), and Arnous gave the counterexample ([Zenodo](https://zenodo.org/records/24601703), 27 November 2026, not peer reviewed). Read in part. We found the same minimum of the trace, 47/64, by a numerical search.
+- **Not found:** the rule for blocks at opposite distances, the rule of faces, the general rule, Theorem 4, and their link with homometric sets. Our search was short. The proof is easy, so a specialist may know it.
 
 ## 7. Reproduce
 
-[`deep_twins.py`](../computations/deep_twins/README.md) tests the theorem, the rule and the comparison of two and three states. It also checks Theorem 4 on the pair of 9 points of [`demo.py`](../../demo.py) and finds the clock with 12 positions. The Lean files are [`Profonds`](../lean/Profonds.lean) and [`Fleche`](../lean/Fleche.lean).
+[`deep_twins.py`](../computations/deep_twins/README.md) tests Theorem 1, the first rule and the comparison of two and three states. It also checks Theorem 6 on the pair of 9 points of [`demo.py`](../../demo.py) and finds the clock with 12 positions. In the same folder, `all_stacks.c` lists all the stacks with the same light, and `general_rule.py` tests the general rule and shows the counterexamples. `closed_words.c` makes the table for loops. The Lean files are [`Profonds`](../lean/Profonds.lean) and [`Fleche`](../lean/Fleche.lean).

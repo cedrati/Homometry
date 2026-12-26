@@ -1,0 +1,14 @@
+Three levels, 40 layers: same light True
+   (1, 1, 3, 1, 2, 1, 1, 1, 3, 1, 3, 1, 2, 1, 1, 1, 2, 1, 1, 1, 3, 1, 2, 1, 1, 1, 2) 
+   (1, 1, 2, 1, 1, 1, 3, 1, 3, 1, 2, 1, 1, 1, 3, 1, 2, 1, 1, 1, 2, 1, 1, 1, 3, 1, 2)
+Two blocks, 26 layers: same light True; found by repeating the block rule False; found by the general rule True
+The blocks (1, 2, 3, 1) and (2, 1, 4, 3, 2) have the same imbalance: True
+
+The family of 40 layers. 1 = joined by one use of the general rule:
+   [1, 1, 0, 1]
+   [1, 1, 1, 0]
+   [0, 1, 1, 1]
+   [1, 0, 1, 1]
+
+All families up to 29 layers, checked in three parts:
+families 10801, not explained by blocks 25, not explained by the general rule 0

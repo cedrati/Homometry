@@ -81,7 +81,10 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-37 | On a clock of any size, the shapes with at most 12 points determine a set, up to a rotation or a flip | `LEAN_VERIFIED`, with Pebody's theorem (2004) as an assumption. `KNOWN`: it follows from Radcliffe and Scott | `Douze.douze`, note 26 |
 | TRI-38 | On a clock with 15,120 positions, two different sets have the same shapes up to 7 points | `LEAN_VERIFIED`; construction of Domina and Ceriotti, with other patterns | `Douze.huit`, note 26 |
 | TRI-39 | The same block at distances $g_1, \ldots, g_k$ and at the opposite distances transmits the same light | `LEAN_VERIFIED`; the equality of the reflections, without absorption, is a `WRITTEN_PROOF` | `DeepTwins.same_transmission`, note 27 |
-| TRI-40 | With two materials and layers of equal crossing time, the rule of faces gives all the pairs that light cannot tell apart | `CONJECTURE`; no exception among the 4,586 pairs up to 24 layers. The other direction is a `WRITTEN_PROOF` | note 27, [program](computations/deep_twins/README.md) |
+| TRI-40 | With two materials and layers of equal crossing time, the rule of faces (one block) gives all the pairs that light cannot tell apart | `REFUTED`: true up to 24 layers, false at 26 | note 27, [program](computations/deep_twins/README.md) |
+| TRI-43 | Pieces with the same imbalance, put in the opposite order, give the same light | `LEAN_VERIFIED` for the principle; `WRITTEN_PROOF` for stacks | `Arrow.same_weights`, note 27 |
+| TRI-44 | Repeated use of the rule of TRI-43 gives all the pairs that light cannot tell apart, in the setting of TRI-40 | `CONJECTURE`; no exception among all stacks up to 29 layers. One use is not always enough (40 layers). On loops, the same statement for one use is false | note 27 |
+| TRI-45 | If no whole-number relation links the optical thicknesses, the transmitted intensity determines a stack of two materials, up to a mirror image | `WRITTEN_PROOF` | note 27, Theorem 4 |
 | TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
 | TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
@@ -111,6 +114,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 - The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
 - An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
 - A proposed coprimality lemma for the scale problem was refuted.
+- A first conjecture on deep twins, published on 26 December 2026, was refuted the same day by a larger search (TRI-40).
 - Building the pairs from their ends without a list of configurations is [too slow](computations/six_triples/first_attempt/README.md) for 6 unmatched triples.
 - Two approaches lead nowhere so far: one-variable derivatives, and quadruples modulo 9.
 

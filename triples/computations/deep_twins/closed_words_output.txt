@@ -1,0 +1,79 @@
+  ex aababbaabbab aababbabaabb 
+n=12 loops=352 families=129 beyond_mirror=1 largest=2 pairs=1 unexplained=0
+n=13 loops=632 families=252 beyond_mirror=0 largest=2 pairs=0 unexplained=0
+  ex aabababbaabbab aabababbabaabb aababbaabbabab aababbababaabb 
+n=14 loops=1182 families=494 beyond_mirror=1 largest=4 pairs=4 unexplained=0
+  ex aaabaabbaaabbab aaabaabbabaaabb aaababbaaabbaab aaababbaabaaabb 
+n=15 loops=2192 families=964 beyond_mirror=4 largest=4 pairs=16 unexplained=0
+  ex aaabaababaabbbab aaabaabbbabaabab aaababaababbbaab aaababbbaababaab 
+n=16 loops=4116 families=1864 beyond_mirror=6 largest=4 pairs=18 unexplained=0
+  ex aaababbaababbbabb aaababbbabbaababb aaabbabaabbabbbab aaabbabbbabaabbab 
+n=17 loops=7712 families=3594 beyond_mirror=6 largest=4 pairs=24 unexplained=0
+  ex aababababbaababbab aababababbabaababb aababbabaabbababab aababbabababaabbab 
+  BAD aaababbaababbbaabb aaababbbaabbabaabb
+  BAD aaababbaababbbaabb aaabbaababbaabbbab
+  BAD aaababbbaabbabaabb aaabbaabbbabaabbab
+  BAD aaabbaababbaabbbab aaabbaabbbabaabbab
+  BAD aaabaabbabaabbbabb aaabaabbbabbaababb
+  BAD aaabaabbabaabbbabb aaabbabaabbabbbaab
+n=18 loops=14602 families=6895 beyond_mirror=30 largest=4 pairs=108 unexplained=8
+  ex aababababbbaabbbabb aababababbbabbaabbb aabbabbbaabbbababab aabbabbbabababaabbb 
+n=19 loops=27596 families=13268 beyond_mirror=18 largest=4 pairs=72 unexplained=0
+  ex aabababbaababbaabbab aabababbabaabbaababb aababbaabbabaabbabab aababbababaabbabaabb 
+  BAD aababbababbbaabbbabb aababbbabbababbaabbb
+  BAD aababbababbbaabbbabb aabbababbabbbabaabbb
+  BAD aababbbabbababbaabbb aabbabbbaabbbababbab
+  BAD aabbababbabbbabaabbb aabbabbbaabbbababbab
+  BAD aaabaababaabbabaaabb aaabaabbaaabbabaabab
+  BAD aaabaababaabbabaaabb aaababaababbaaabbaab
+n=20 loops=52488 families=25429 beyond_mirror=59 largest=4 pairs=218 unexplained=32
+  BAD aaabaababbaaababbabab aaabaababbababaaabbab
+  BAD aaabaababbaaababbabab aaabababbabaabaaababb
+  BAD aaabaababbababaaabbab aaabababbabaaabbabaab
+  BAD aaabababbabaaabbabaab aaabababbabaabaaababb
+  ex aaabaababbaaababbabab aaabaababbababaaabbab aaabababbabaaabbabaab aaabababbabaabaaababb 
+  BAD aabababbaabbabaabbbab aabababbabaabbaababbb
+  BAD aabababbaabbabaabbbab aababbababaabbbabaabb
+n=21 loops=99880 families=48816 beyond_mirror=100 largest=4 pairs=400 unexplained=48
+  ex aababababbaabababbabab aababababbababaabababb aabababbababaabbababab aabababbabababaabbabab 
+n=22 loops=190746 families=93733 beyond_mirror=104 largest=4 pairs=416 unexplained=0
+  ex aabababababbbaababbbabb aabababababbbabbaababbb aabbabbbabaabbbabababab aabbabbbababababaabbbab 
+  BAD aaababbaababbbaaabbabbb aaababbbaaabbabaabbabbb
+  BAD aaababbaababbbaaabbabbb aaabbbabaaabbbabbaababb
+  BAD aaababbbaaabbabaabbabbb aaabbbabaabbabaaabbbabb
+  BAD aaabbbabaaabbbabbaababb aaabbbabaabbabaaabbbabb
+  BAD aabaababbaabbabaabababb aabaababbababaabbaababb
+  BAD aabaababbaabbabaabababb aabaabbabaabbaabababbab
+n=23 loops=364724 families=180190 beyond_mirror=124 largest=4 pairs=496 unexplained=24
+  BAD aababbbbaabbbababbbbabbb aababbbbabbbaabbbbababbb
+  BAD aababbbbaabbbababbbbabbb aabbbababbbbaabbbabbbbab
+  BAD aababbbbabbbaabbbbababbb aabbbabbbbababbbaabbbbab
+  BAD aabbbababbbbaabbbabbbbab aabbbabbbbababbbaabbbbab
+  ex aababbbbaabbbababbbbabbb aababbbbabbbaabbbbababbb aabbbababbbbaabbbabbbbab aabbbabbbbababbbaabbbbab 
+  BAD aababbbabbbbaababbbbabbb aababbbabbbbabaabbbabbbb
+  BAD aababbbabbbbaababbbbabbb aababbbbabbbabaabbbbabbb
+n=24 loops=699252 families=346174 beyond_mirror=440 largest=4 pairs=1670 unexplained=240
+  ex aaabababbbabababbbbababbb aaabababbbbababbbabababbb aaabbbabababbbababbbbabab aaabbbababbbbabababbbabab 
+  BAD aaabaabbaaababbaaabaabbab aaabaabbaaababbaabaaababb
+  BAD aaabaabbaaababbaaabaabbab aaabaabbabaaabbaabaaabbab
+  BAD aaabaabbaaababbaabaaababb aaababbaabaaabbabaaabbaab
+  BAD aaabaabbabaaabbaabaaabbab aaababbaabaaabbabaaabbaab
+  BAD aababbbaabbbaabbababbbabb aababbbabbaabbbaabbbababb
+  BAD aababbbaabbbaabbababbbabb aabbababbbaabbbaabbabbbab
+n=25 loops=1342184 families=666654 beyond_mirror=342 largest=4 pairs=1368 unexplained=144
+  BAD aababbaabbbaababbbaabbabbb aababbaabbbabaabbbabbaabbb
+  BAD aababbaabbbaababbbaabbabbb aababbbaabbabaabbbaabbabbb
+  BAD aababbaabbbabaabbbabbaabbb aabbabaabbbabbaabbbabaabbb
+  BAD aababbbaabbabaabbbaabbabbb aabbabaabbbabbaabbbabaabbb
+  ex aababbaabbbaababbbaabbabbb aababbaabbbabaabbbabbaabbb aababbbaabbabaabbbaabbabbb aabbabaabbbabbaabbbabaabbb 
+  BAD aaabaabababbaaababbaababab aaabaabababbaabababaaabbab
+  BAD aaabaabababbaaababbaababab aaabababaabbababaabaaababb
+n=26 loops=2581428 families=1284058 beyond_mirror=511 largest=6 pairs=2052 unexplained=36
+  ex aaaaababbaaababbababbaababb aaaaababbaababbababbaaababb aaaaabbabaaabbababbabaabbab aaaaabbabaabbababbabaaabbab 
+  BAD aaaabaabbbabaaaabbbabaaabbb aaaabaabbbabaaabbbaaaababbb
+  BAD aaaabaabbbabaaaabbbabaaabbb aaaabbbaaababbbaabaaaabbbab
+  BAD aaaabaabbbabaaabbbaaaababbb aaaababbbaabaaaabbbaaababbb
+  BAD aaaababbbaabaaaabbbaaababbb aaaabbbaaababbbaabaaaabbbab
+  BAD aabbabbbaabbbbabbaabbbbabbb aabbabbbaabbbbabbbaabbabbbb
+  BAD aabbabbbaabbbbabbaabbbbabbb aabbbabbaabbbbabbaabbbabbbb
+n=27 loops=4971068 families=2476312 beyond_mirror=1030 largest=4 pairs=4120 unexplained=632

@@ -2,3 +2,4 @@
 'Arrow.two_states' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Arrow.three_states' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Arrow.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arrow.same_weights' depends on axioms: [propext, Classical.choice, Quot.sound]

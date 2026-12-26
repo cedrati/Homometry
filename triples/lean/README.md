@@ -26,7 +26,7 @@ In words: two finite sets of integers with the same size and the same distances 
 | `Douze` | Note 26: `double` (2r points without the direction, if r are enough with it), `douze` (12 points are enough on a clock, with Pebody's theorem as an explicit assumption) |
 | `Huit` | Note 26: `huit` (two different sets on a clock with 15,120 positions, with the same shapes up to 7 points) |
 | `Profonds` | Note 27: `DeepTwins.same_transmission` (the same block at opposite distances), `same_product`, `face_sq` |
-| `Fleche` | Note 27: `Arrow.no_arrow` (the general law), `two_states`, `three_states`, `square` |
+| `Fleche` | Note 27: `Arrow.no_arrow` (the general law), `two_states`, `three_states`, `square`, `same_weights` (several blocks) |
 | `TroisTriplets` | `TroisTriplets.un`, `deux`: 1 or 2 unmatched triples are impossible |
 | `Trois0` to `Trois3`, `Trois` | `Trois.trois_impossible`: 3 unmatched triples are impossible |
 | `Echelle1`, `Echelle2` | `Echelle.echelle`: the scale lemma |
