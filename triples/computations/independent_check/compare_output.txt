@@ -1,0 +1,6 @@
+4 triples: 5 families in the first list, 3 in the second
+  first in second: 2000 points, 0 not covered
+  second in first: 1200 points, 0 not covered
+5 triples: 22 families in the first list, 19 in the second
+  first in second: 8800 points, 0 not covered
+  second in first: 7600 points, 0 not covered

@@ -1,7 +1,7 @@
 # Counting by three: why 9?
 
 *Olivier Cedrati, with Claude (Anthropic). 26 December 2026.*
-*Status: Theorem 1 and its corollary are checked by Lean. Lemma 2 is a written proof. Conjecture 3 is supported by computation only. A second instance of Claude read this note with its own programs: it confirmed the proofs, and refuted the first form of the conjecture, which is corrected here. No human has reviewed this note.*
+*Status: Theorem 1 and its corollary are checked by Lean. Lemma 2 and section 5 are written proofs. Conjecture 3 is supported by computation only. A second instance of Claude read this note with its own programs: it confirmed the proofs, and refuted the first form of the conjecture, which is corrected here. No human has reviewed this note.*
 
 Two sets of integers with the same distances are *homometric*. If their shapes are different, we call them twins. Let $n$ be their number of points, and $m$ the number of triples of one that are missing from the other.
 
@@ -112,14 +112,34 @@ Very few of these products have empty axes, so this is a weak test. A second pro
 | degree $\le 5$ | quotient, degree $\le 40$ | 2,506,700 | 71,399 | 0 |
 | degree 3 to 6 | quotient, degree $\le 26$ | 163,727,244 | 205,460 | 0 |
 
-In these three searches, the smallest $m$ with empty axes and a weight other than 9 is exactly 7.
+In these three searches, the smallest $m$ with empty axes and a weight other than 9 is exactly 7. A [further search](../computations/mod_three/more_search/README.md), with products built on purpose and a guided random search, found no exception either.
 
-## 5. Two paths that led nowhere new
+## 5. Tools for a proof
+
+These statements are checked on random products by [`rings.py`](../computations/mod_three/rings.py). They are not in Lean, and nobody else has reviewed them. $P$ and $Q$ are as in Conjecture 3, with degrees $N$ and $M$.
+
+**Rings.** Write a monomial of $F$ as $x^{i}y^{j}$, with $z = 1/(xy)$. Its ring is the largest of $\lvert i\rvert$, $\lvert j\rvert$, $\lvert i - j\rvert$. For sets, this is the longest side of the triple. The rotations of the hexagon permute the coefficients of $F$, and only the centre is fixed. So $F$ is made of six equal sectors, one of them being $0 \le j \lt i$, plus the centre. If the axes are empty, $m \le 6$ means that **the absolute values in one sector have a sum of at most 24**.
+
+**The border.** On the last ring, $N + M$, one sector carries $G = (P - P^{\ast})(Q - Q^{\ast})$, up to sign. Its sum $e$ of absolute values is a multiple of 4, and at least 4. Indeed $G \ne 0$ is symmetric and $G(1) = 0$, so its middle coefficient $g$ is even, and twice the sum of the coefficients before the middle is $-g$. Modulo 4, this gives $e \equiv \lvert g\rvert - g \equiv 0$.
+
+**Moving a symmetric factor.** If $S$ is its own mirror image, then replacing $(PS, Q)$ by $(P, QS)$ does not change $F$, because $\langle S\rangle = \langle S^{\circ}\rangle$. So "both factors have three terms" can only be true *for a good choice* of the factors. For example $P = 1 - y + y^{3}$ and $Q = 1 + y + y^{2} + y^{6} + \ldots + y^{11}$ give twins with 9 points and $m = 4$. Here $1 + y + y^{2}$ divides $Q$, and moving it gives $1 + y^{4} + y^{5}$ in place of $P$.
+
+**A number that factors.** For a triple with sides $p$, $q$, $p + q$, take the square of the product of the sides. Let $J$ be the sum over the triples of $A$, minus the sum over those of $B$. Let $M_{r} = \sum p_{i}i^{r}$ and $K(P) = M_{0}^{2}M_{3} - 3M_{0}M_{1}M_{2} + 2M_{1}^{3}$. If $A$ and $B$ are sets, then
+
+$$J = -4\thinspace K(P)\thinspace K(Q).$$
+
+*Proof.* Put $x = e^{u}$, $y = e^{v}$, $z = e^{w}$ with $u + v + w = 0$. Expanding $\log P$, the first term of $\langle P\rangle - \langle P^{\circ}\rangle$ is $K(P)uvw$. So the part of degree 6 of $F$ is $K(P)K(Q)(uvw)^{2}$. Take $(u, v, w) = (t, t, -2t)$: this is $4K(P)K(Q)t^{6}$. On the other side, a triple gives $4\left(\alpha^{6} + \beta^{6} + \gamma^{6}\right)t^{6}/720$, with $\alpha = 2p + q$, $\beta = -(p + 2q)$, $\gamma = q - p$. The "triples" with two equal points cancel by Lemma 2. Let $n_{2} = p^{2} + pq + q^{2}$ and $D = (pq(p + q))^{2}$. Then $\alpha^{6} + \beta^{6} + \gamma^{6} = 66n_{2}^{3} - 81D$ and $p^{6} + q^{6} + (p + q)^{6} = 2n_{2}^{3} + 3D$. The sides of the triples are the same in $A$ and $B$, so the sum of the second numbers, with signs, is 0. Then the sum of the first ones is $-180J$, and $4K(P)K(Q) = -J$. ∎
+
+$K(P)$ is always even, because $M_{1} \equiv M_{2} \equiv M_{3}$ modulo 2. So **$J$ is a multiple of 16**. If 3 does not divide $n$, a shift modulo 3 makes $M_{1} \equiv 0$, so $M_{3} \equiv 0$ and $K(P) \equiv 0$ modulo 3, and $J$ is a multiple of 144. Up to diameter 21, it is then even a multiple of 432 (723 pairs): observed, not proved.
+
+## 6. Paths that led nowhere new
 
 - **The symmetry of quarks, SU(3).** The hexagon and its centre are the weights of a representation of this group. The dictionary is correct, but it only says again what we knew. It did suggest looking at the point where $x = y = z$ is a cube root of 1, which led to Theorem 1.
 - **Tomography.** Reading $F$ along lines, like a scanner, gives again the balance of the sides ([note 24](24_long_middle_tiles.md)), and less than the parity rule. This is an observation, not a theorem.
+- **The border alone.** With $Q = 1 + y + y^{3}$ and $P = 1 + y^{2} + y^{3} + y^{4} + y^{5} + y^{12}$, we have $e = 4$, the smallest value, but $m = 35$ (the axes are not empty here). The border does not control the inside: a proof must enter the inner rings.
+- **Large sets, large norms.** One could hope that some size of $F$ grows with $n$. It does not: in the family with seven, the sum of the absolute values is 168 for every $n$.
 
-## 6. What is open
+## 7. What is open
 
 - The pairs with $T(A) = T(B)$: about half of the known pairs with $m = 6$, and all pairs with 4 or 5.
 - Why 18, 27… points are impossible with $m \le 6$, without the computer search.
@@ -127,6 +147,6 @@ In these three searches, the smallest $m$ with empty axes and a weight other tha
 
 **Related work.** We found no earlier statement of Theorem 1, but the search was short. The proof is elementary, so it may be known. The reconstruction of sets from their triples is studied by Jaming and Kolountzakis, [*Reconstruction of functions from their triple correlations*](https://nyjm.albany.edu/j/2003/9-12.html), New York J. Math. 9 (2003), 149–164 (abstract read).
 
-## 7. Reproduce
+## 8. Reproduce
 
 Programs in [`mod_three`](../computations/mod_three/README.md).

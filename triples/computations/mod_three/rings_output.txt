@@ -1,0 +1,6 @@
+1500 random products: rings, border, moved factor and leading term checked
+P = (1, -1, 0, 1) Q = (1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1) -> m, axes not empty, weight: 4 False 9
+border 4 P = [1, 1, 1, 0, 0, 0, 1] Q = (1, 1, 0, 1) -> sum of absolute values 216
+border 4 P = [1, 1, 1, 1, 0, 0, 0, 0, 1] Q = (1, 1, 0, 1) -> sum of absolute values 312
+border 4 P = [1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1] Q = (1, 1, 0, 1) -> sum of absolute values 840
+twins up to diameter 21: 1846 pairs, J not a multiple of 16: 0; 723 pairs with n not a multiple of 3, J not a multiple of 432: 0

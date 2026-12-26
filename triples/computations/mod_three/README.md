@@ -6,6 +6,8 @@ For [note 30](../../notes/30_counting_by_three.md).
 - `axes.c`: products of two polynomials with at most 6 unmatched triples, with empty axes or not ([output](axes_output.txt)).
 - `axes_check.py`: the same counts from the definition, up to degree 8 ([output](axes_check_output.txt)). They agree with `axes.c`. Also the counterexamples to the first form of the conjecture.
 - `axes_sparse.c`: a second search, among sparse polynomials of larger degree ([output](axes_sparse_output.txt)).
+- `rings.py`: the statements of section 5 on random products, and the number $J$ on all pairs of twins up to diameter 21 ([output](rings_output.txt)).
+- [`more_search/`](more_search/README.md): a further search for exceptions to Conjecture 3.
 
 ```bash
 python3 mod_three.py 23        # about 30 seconds

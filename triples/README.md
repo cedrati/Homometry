@@ -61,11 +61,11 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-11 | Scale lemma: if all unmatched sides are multiples of $g$, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
 | TRI-18 | Ends lemma: the sides of the unmatched triples generate all positions, starting from the two ends | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 30](computations/extended_search/README.md) | `Echelle.bouts`, note 16 |
 | TRI-19 | If $t(P) = t(Q) = 1$, both factors have three points, so $n = 9$ and $m \le 6$ | `WRITTEN_PROOF` | note 18 |
-| TRI-20 | Rigidity: $m \le 6$ forces $t(P) = t(Q) = 1$ | `COMPUTED`, same search as TRI-10 | notes 18 and 19 |
+| TRI-20 | Rigidity: if $m \le 6$, then $A$ and $B$ have a factorization with $t(P) = t(Q) = 1$, that is with three points in each factor. Other factorizations of the same sets can have more | `COMPUTED`, same search as TRI-10 | notes 18 and 19 |
 | TRI-22 | Closing rule: two three-point factors with the right ratio and the right unmatched triples determine the pair | `WRITTEN_PROOF` | note 19 |
 | TRI-14 | The conjecture on 7 holds for "separated scales": $A = P + MQ$, $B = P - MQ$ with $M \gt 2\cdot\mathrm{diam}(P)$. There $m = 6$ with 9 points, and $m \ge 12$ otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |
-| TRI-16 | With exactly 4 or 5 unmatched triples, the sets have 9 points. So from 10 points up, at least 6 triples are unmatched | `COMPUTED`: computer search, with exact certificates for the rejected cases | note 17, [small cases](computations/small_cases/README.md) |
+| TRI-16 | With exactly 4 or 5 unmatched triples, the sets have 9 points. So from 10 points up, at least 6 triples are unmatched | `COMPUTED`: computer search, with exact certificates for the rejected cases. A [second search](computations/independent_check/README.md), written separately, gives the same lists and the same result | note 17, [small cases](computations/small_cases/README.md) |
 | TRI-17 | Identical ends: before the first asymmetry they only contain positions given by the unmatched triples; after it, $A - B$ is fixed | `WRITTEN_PROOF` | note 17 |
 | TRI-24 | With lengths only, for every $k$ there are different sets of $2k$ points on a sphere with the same $k$-point shapes, in dimension $2k + 1$ | `WRITTEN_PROOF`, from a theorem of Spinoza and West | note 21 |
 | TRI-25 | With lengths only, on clocks up to 30 positions and in small cubes: triangles can fail, 4-point shapes never do. Beyond, they can: a pair on 36 positions was published in 2011 | `COMPUTED` | note 21, [programs](computations/lengths_only/README.md) |
@@ -92,6 +92,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-48 | Twins with a long full middle leave at least 7 unmatched triples; with no short triple, a multiple of 6 and at least 12 | `WRITTEN_PROOF` for the second part; the bound 7 also uses a small exact search | note 29 |
 | TRI-49 | If two sets with the same distances have fewer than 18 unmatched triples and different numbers of balanced triples (two gaps congruent modulo 3), their size is a multiple of 9 | `LEAN_VERIFIED` | `ModThree.nine_divides`, note 30 |
 | TRI-50 | If the map of the differences is empty on its axes, $m \le 6$ and the first and last coefficients of $P$ and $Q$ are 1, the size is 9 | `CONJECTURE`; no exception among about 600,000 products with empty axes. Without the condition on the ends: `REFUTED` | note 30, Conjecture 3 |
+| TRI-51 | For twins $A = PQ$, $B = PQ^{\circ}$, the sum of the squares of the products of the three sides, over the triples of $A$ minus those of $B$, is $-4\thinspace K(P)\thinspace K(Q)$. It is a multiple of 16 | `WRITTEN_PROOF`, tested on random products | note 30, section 5 |
 | TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
 | TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
@@ -117,7 +118,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Limits, dead ends and corrections
 
 - The bound 7 rests on programs written by Claude. The uniqueness of the family with 7 is open in general. For sets with a long full middle it rests on a search that no one else has reproduced (note 24).
-- The result for 4 and 5 unmatched triples depends on programs. Two of them agree, but both were written by Claude.
+- The result for 4 and 5 unmatched triples depends on programs. Separately written ones [agree](computations/independent_check/README.md), but all were written by Claude. For 6, the second search is not finished.
 - The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
 - An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
 - A proposed coprimality lemma for the scale problem was refuted.

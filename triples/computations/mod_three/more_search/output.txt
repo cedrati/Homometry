@@ -1,0 +1,36 @@
+seed 11: 41280000 steps, 688 restarts, best energy 168, 4 reports, 90s
+seed 12: 28260000 steps, 471 restarts, best energy 168, 6 reports, 60s
+seed 13: 24300000 steps, 405 restarts, best energy 168, 14 reports, 60s
+seed 14: 30960000 steps, 516 restarts, best energy 168, 6 reports, 60s
+seed 15: 26820000 steps, 447 restarts, best energy 96, 13 reports, 61s
+seed 16: 23880000 steps, 398 restarts, best energy 144, 10 reports, 60s
+seed 17: 30300000 steps, 505 restarts, best energy 168, 2 reports, 60s
+done
+seed 21: 22260000 steps, 371 restarts, best energy 168, 5 reports, 60s
+seed 22: 25320000 steps, 422 restarts, best energy 168, 5 reports, 60s
+seed 23: 11760000 steps, 196 restarts, best energy 96, 9 reports, 60s
+T 132 R 470 Dn 360 S 144
+T*S x T: 6564 x 132, products 866448, empty axes 54718, reports 3763, 3s
+T*S x T*S: 6564 x 780, products 5986368, empty axes 67087, reports 3765, 6s
+family 1 done
+T 132 R 470 Dn 360 S 144
+XY x (T u R): 20031 x 572, products 11457732, empty axes 27457, reports 0, 4s
+family 2 done
+T 132 R 470 Dn 360 S 144
+(T u R u Dn4) x N/cyc: 546 x 119261, products 65116506, empty axes 57422, reports 1603, 13s
+family 3 done
+T 132 R 470 Dn 360 S 144
+Dn(y^k) x (T u R u Dn): 2160 x 908, products 1961280, empty axes 168410, reports 1948, 4s
+family 4 done
+T 132 R 470 Dn 360 S 144
+dense c<=5 x (T u R): 660 x 572, products 377520, empty axes 38061, reports 146, 1s
+dense c<=5 x itself: 660 x 660, products 595650, empty axes 38061, reports 146, 1s
+family 5 done
+done
+T 132 R 470 Dn 360 S 144
+(T u R u Dn4(y^k)) x N/(cyc cyc): 646 x 29006, products 18737876, empty axes 73258, reports 2170, 12s
+family 6 done
+T 132 R 470 Dn 360 S 144
+XY x XY: 3096 x 3096, products 4794156, empty axes 0, reports 0, 1s
+family 7 done
+done2
