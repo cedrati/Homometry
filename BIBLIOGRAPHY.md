@@ -44,6 +44,7 @@
 | *Dark state role in time-reversal symmetry breaking* (2026) ([arXiv](https://arxiv.org/abs/2603.16512)) | Three levels in a closed loop. Read in part |
 | *Towards Reflectivity profile inversion through Artificial Neural Networks* ([arXiv](https://arxiv.org/abs/2010.07634)) | Different stacks with one reflectivity. Read in part |
 | Lawton, Louder, McReynolds, *Decision problems, complexity, traces, and representations* ([arXiv](https://arxiv.org/abs/1312.1261)) | Words with the same trace; cites Anderson's conjecture. Read in part |
+| Lawrence, Rosenstein, *Jones rational coincidences* (2021) ([arXiv](https://arxiv.org/abs/2105.13897)) | The general rule of note 27, for knots, and a conjecture of completeness with a second move. Read in part |
 | Billera, Thomas, van Willigenburg, *Decomposable compositions, symmetric quasisymmetric functions and equality of ribbon Schur functions* (2006) ([arXiv](https://arxiv.org/abs/math/0405434)) | A theorem of the same shape. Abstract only |
 | Goldman, *An exposition of results of Fricke* ([arXiv](https://arxiv.org/abs/math/0402103)) | Traces of products of two matrices. Read in part |
 | *Automatic physical phasing X-ray crystallography* ([arXiv](https://arxiv.org/abs/cond-mat/0409487)) | Triplet invariants measured with three beams. Read in part |

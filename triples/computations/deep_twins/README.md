@@ -6,6 +6,7 @@ For [note 27](../../notes/27_deep_twins.md). Python 3.10 and nothing else, excep
 - `general_rule.py`: the counterexamples to the first conjecture, and the general rule ([output](general_output.txt)).
 - `closed_words.c`: loops in two general matrices, up to 27 letters, against one use of the rule ([output](closed_words_output.txt)).
 - `one_qubit.c`: words that one qubit cannot separate with certainty, up to 18 letters ([output](one_qubit_output.txt)).
+- `loop_pairs.py`: 30 pairs of loops not explained by one use of the rule, and the cut that explains each of them ([output](loop_pairs_output.txt)).
 - `all_stacks.c`: all the stacks up to 29 layers that transmit the same light.
 
 ```bash

@@ -2,7 +2,7 @@
 
 *Olivier Cedrati, with Claude (Anthropic). 26 December 2026.*
 *Status: Theorem 1 (for the transmission), the principle of Theorem 3 and Theorem 5 are checked by Lean. The step from faces to layers, the equality of the reflections and Theorem 4 are written proofs. The completeness of the general rule for stacks is a **conjecture**, true up to 29 layers. The table for loops is a computation. Theorem 6 and the other ingredients are classical (section 6). No human has reviewed this note.*
-*Correction: a first conjecture, published here on 26 December 2026, was wrong. Section 3 gives the counterexamples.*
+*Correction: a first conjecture, published here on 26 December 2026, was wrong. Section 3 gives the counterexamples. Two more corrections the same day: the general rule was already known for knots, in another form (section 6), and we wrongly said that a pair of loops with 24 letters resisted both mechanisms.*
 
 <p align="center">
   <img src="../../assets/deep_twins.svg" alt="Top: the same block of layers repeated at distances 1, 4, 2 and at distances 2, 4, 1. Bottom: two states joined by a trip there and back, and three states in a loop." width="820">
@@ -86,7 +86,7 @@ Close a word in two general matrices $A, B$ of determinant 1 into a loop, and co
 | 12 to 17 | 63 | 0 |
 | 18 to 27 | 10,920 | 1,164 |
 
-Some of the missing pairs come from a second mechanism, the **exchange**. The trace of a word in $U, V$ depends only on the traces of $U$, $V$ and $UV$ (Fricke). So if $U$ and $V$ have the same trace $t$, exchanging them everywhere keeps the trace. One matrix does the whole exchange: with $S = U + V - t$, one has $US = SV$ and $VS = SU$ (`Loops.exchange` in Lean, for every word). Example with 18 letters: $U$ = `aababb`, $V$ = `baabba`, and the loops $UUV$ and $VVU$. We did not sort all the missing pairs. At least one, with 24 letters, resists both mechanisms in our search.
+Some of the missing pairs come from a second mechanism, the **exchange**. The trace of a word in $U, V$ depends only on the traces of $U$, $V$ and $UV$ (Fricke). So if $U$ and $V$ have the same trace $t$, exchanging them everywhere keeps the trace. One matrix does the whole exchange: with $S = U + V - t$, one has $US = SV$ and $VS = SU$ (`Loops.exchange` in Lean, for every word). Example with 18 letters: $U$ = `aababb`, $V$ = `baabba`, and the loops $UUV$ and $VVU$. We did not sort all the missing pairs. We tested 30 of them, up to 24 letters: all are explained by one cut of the loop, whose pieces are put in the opposite order and replaced by partners with the same trace. (*Correction, 26 December 2026:* we first wrote that one pair with 24 letters resisted. We had copied it wrongly.)
 
 **A link with one qubit.** In November 2026 Arnous gave two words of 14 letters, `abbabaabbababa` and `bababaabbabaab`, that one qubit cannot separate with certainty. This refutes a conjecture of Belovs, Montoya and Yakaryılmaz. Our search finds the same four pairs of 14 letters as he announces, with the same minimum of the trace, 47/64. In all four, the two words have the same trace. In two of them, including the pair above, the two words are the same loop, read from two starting points. In the two others, the loops are deep twins, as for `ababbababaabba` and `baabbababaabab`. **But this is not a general cause.** Leaving aside pairs that share a first or a last letter, we found no such pair with 15, 16 or 17 letters, and eight with 18 letters, such as `aababaabbaaababbaa` and `baaabaabbaaababaab`, whose traces are different. This is a numerical search, not a proof.
 
@@ -160,6 +160,8 @@ So triangles and pairs give all the loops, unless a coefficient is zero (`Arrow.
 
 ## 6. What was known
 
+- **The general rule was already known for knots.** Ruth Lawrence and Ori Rosenstein, [*Jones rational coincidences*](https://arxiv.org/abs/2105.13897) (2021), read in part, study the rational knots with the same Jones polynomial. Their Theorem 7.10 puts pieces in the opposite order when they satisfy a condition of the same kind as our equal imbalance. We found their work only after publishing this note. The dictionary between knots and stacks is ours, and no human has checked it. They also **conjecture** that this move and a second one give all the coincidences, and they checked it for 80,317 knots. Their distances can be negative, ours cannot. In our tests with negative distances the second move is needed; with positive ones, we never needed it.
+
 - **Kolmogorov's criterion** says that a random process is reversible when the products around all loops agree in both directions. So two states are always reversible ([arXiv:1806.10154](https://arxiv.org/abs/1806.10154), read in part). The condition of Theorem 5 is the same one.
 - **For a two-level quantum system**, the final populations do not change when the pulse is reversed in time ([arXiv:1106.3501](https://arxiv.org/abs/1106.3501), read in part). With three levels in a closed loop, a symmetry of this kind can fail ([arXiv:2603.16512](https://arxiv.org/abs/2603.16512), read in part).
 - **Reflectivity does not determine a stack**: this is the phase problem of reflectometry ([arXiv:2010.07634](https://arxiv.org/abs/2010.07634), read in part).
@@ -169,7 +171,7 @@ So triangles and pairs give all the loops, unless a coefficient is zero (`Arrow.
 - **Words with the same trace**: Anderson, *Variations on a theme of Horowitz* (2003), known through [this paper](https://arxiv.org/abs/1312.1261), read in part. A theorem of the same shape, "reverse some of the factors", is known for ribbon Schur functions: [Billera, Thomas and van Willigenburg](https://arxiv.org/abs/math/0405434) (2006), abstract only.
 - **One qubit and words**: Belovs, Montoya and Yakaryılmaz made the conjecture ([arXiv:1602.07967](https://arxiv.org/abs/1602.07967)), and Arnous gave the counterexample ([Zenodo](https://zenodo.org/records/24601703), 27 November 2026, not peer reviewed). Read in part.
 - **Loops with the same trace**: counts up to 28 letters and a proved family, in a [student project at George Mason University](https://megl.science.gmu.edu/wp-content/uploads/2021/03/Special-Words-Final-Presentation-Widescreen.pdf) (2021), read in part. The exchange uses only classical identities.
-- **Not found:** the rule for blocks at opposite distances, the rule of faces, the general rule, Theorem 4, and their link with homometric sets. Our search was short. The proof is easy, so a specialist may know it.
+- **Not found:** the use of this rule for light in layers, Theorem 4, and the link with homometric sets. Our search was short. The proof is easy, so a specialist may know it.
 
 ## 7. Reproduce
 

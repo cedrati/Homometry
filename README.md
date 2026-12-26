@@ -69,7 +69,7 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | On a clock, looking at 7 points at a time is not always enough ([how](triples/notes/26_twelve_points.md)) | ✅ Proved in Lean |
 | On a clock, looking at 12 points at a time is always enough ([how](triples/notes/26_twelve_points.md)) | ✅ Proved in Lean, assuming a theorem of Pebody (2004). 📚 Already known |
 | Some twins stay invisible to light, even with all its bounces ([how](triples/notes/27_deep_twins.md)) | ✅ Proved in Lean for the transmitted light |
-| One rule, repeated if needed, finds all of these pairs, for two materials and equal crossing times | ❓ **Our conjecture, second version.** The first one was wrong. No exception among all stacks up to 29 layers |
+| One rule, repeated if needed, finds all of these pairs, for two materials and equal crossing times | ❓ **Our conjecture, second version.** The first one was wrong. No exception among all stacks up to 29 layers. The rule itself was [already known for knots](https://arxiv.org/abs/2105.13897) (Lawrence and Rosenstein, 2021) |
 | From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
 
 **Want a challenge?** Check the search with your own program, or prove one of the last two lines. Or break them.
