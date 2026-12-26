@@ -86,6 +86,14 @@ From 10 points up, there are twins of every size that differ in **exactly 7** tr
 
 Its twin uses the mirror tile {0, 4, 5}. The copies fit together and fill the middle, so only the ends can tell the twins apart. When the size is not a multiple of 3, the same tile is there, but hidden. [Read why it gives 7](triples/notes/20_why_seven.md).
 
+### The ghost point
+
+Each triple has two gaps, so it is a point on a grid of hexagons. This grid has 12 symmetries, and they all turn around one centre. That centre stands for a triple with no size: three points in one place.
+
+> **The centre is the only point that every symmetry leaves in place, and it is always empty.**
+
+Nothing is there, yet everything turns around it. These 12 symmetries are the heart of the proof that, with a long full middle, twins differ in at least 7 triples. [Read the proof](triples/notes/29_at_least_seven.md).
+
 **And each set has only one twin.** Whatever the size, no third set has the same distances. The proof brings the whole question down to placing four points. [Read the proof](triples/notes/23_single_twin.md).
 
 ## Twins have a minimum price
