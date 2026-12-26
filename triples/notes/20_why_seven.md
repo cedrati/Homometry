@@ -83,7 +83,7 @@ The middle has 22 cells here. Longer ends, or a middle with regular holes, are n
 
 1. **Tilings with a defect.** From 10 points up, every pair with exactly 7 unmatched triples is a tiling with one gap, possibly divided by a symmetric factor.
 2. **The smallest tile wins.** Among tiles that cover all remainders modulo 3, $\lbrace0, 1, 2\rbrace$ and $\lbrace0, 2, 4\rbrace$ are symmetric and give no twins. The next ones are $\lbrace0, 1, 5\rbrace$ and its mirror. This would be why the family is alone.
-3. **7 is the price of one defect.** A perfect tiling has a regular middle. One gap costs at least 7 triples near the ends, whatever the length.
+3. **7 is the price of one defect.** A perfect tiling has a regular middle. One gap costs at least 7 triples near the ends, whatever the length. (*Update, 26 December 2026:* [note 29](29_at_least_seven.md) proves, with a small computer search, that all twins with a long full middle cost at least 7.)
 4. **Both pieces are minimal.** The family combines the smallest tile and a smallest gap. This would be why 7 is the lowest price for twins that can grow without limit. What is missing for a proof: larger pieces could cancel more when they are multiplied.
 5. **Two separate worlds.** Up to 6 unmatched triples, the twins are products of two three-point sets, with 9 points ([note 19](19_six_triples.md), computer search). From 7 on, tilings with a defect appear, and they can grow without limit.
 

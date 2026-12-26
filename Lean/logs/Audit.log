@@ -1,4 +1,4 @@
-38 files with theorems, 872 theorems (some written by Lean itself).
+39 files with theorems, 973 theorems (some written by Lean itself).
 Homometry.AtLeastFour.Factorisation: 3
 Homometry.AtLeastFour.Trois0: 174
 Homometry.AtLeastFour.Trois3: 7
@@ -14,6 +14,7 @@ Homometry.Blocks.LongMilieu: 9
 Homometry.Blocks.Bord: 10
 Homometry.Blocks.Bords: 32
 Homometry.Blocks.Lecture: 2
+Homometry.Blocks.Six: 101
 Homometry.Blocks.UneTuile: 7
 Homometry.Clocks.Douze: 25
 Homometry.Clocks.Huit: 48

@@ -12,6 +12,7 @@ import Homometry.Blocks.Bord
 import Homometry.Blocks.Bords
 import Homometry.Blocks.Lecture
 import Homometry.Blocks.LongMilieu
+import Homometry.Blocks.Six
 import Homometry.Blocks.UneTuile
 import Homometry.Clocks.Douze
 import Homometry.Clocks.Huit

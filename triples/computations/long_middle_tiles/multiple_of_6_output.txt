@@ -1,0 +1,1 @@
+all steps checked on 3000 random pairs, coefficients up to 5; min norm 48

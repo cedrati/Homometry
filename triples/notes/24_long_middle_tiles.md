@@ -132,6 +132,8 @@ Lean 4.37.0, Mathlib `b19a33db`, files `LongMilieu`, `UneTuile` and `Bord` in [`
 
 ## 9. What remains for the 7
 
+*Update, 26 December 2026:* [note 29](29_at_least_seven.md) shows that twins with a long full middle always have $m \ge 7$. It also improves the case $s = 0$ of section 4: $l$ is a multiple of 6, and at least 12.
+
 The proof uses the long middle only once, but in an essential way: it separates the short triples from the long ones, and it turns the twins into one tile. A set without a long full middle has no such separation. For these sets, note 22 still states what is missing. The search up to diameter 32 finds no other pair with 7 from 10 points up.
 
 **Related work.** For fixed ends and $N$ large enough, the proposition also follows from a theorem of Schinzel on polynomials with a large gap (see W. Sawin, M. Shusterman, M. Stoll, [*Irreducibility of polynomials with a large gap*](https://arxiv.org/abs/1803.10811), Acta Arith. 192 (2020), Theorem 1.2), under extra hypotheses. The proof above does not use it.

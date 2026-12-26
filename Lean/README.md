@@ -2,7 +2,7 @@
 
 All the Lean files of the project are here, sorted by theme. Lean 4.37.0, Mathlib `b19a33db`.
 
-**39 files. No `sorry`, no `native_decide`, no added axiom.** They were all recompiled from this folder on 26 December 2026. Then [`Audit.lean`](Audit.lean) checked every theorem of the library at once: only `propext`, `Classical.choice` and `Quot.sound` are used ([output](logs/Audit.log)). Lean guarantees the exact statement in the file, not a broader sentence about it.
+**40 files. No `sorry`, no `native_decide`, no added axiom.** They were all recompiled from this folder on 26 December 2026. Then [`Audit.lean`](Audit.lean) checked every theorem of the library at once: only `propext`, `Classical.choice` and `Quot.sound` are used ([output](logs/Audit.log)). Lean guarantees the exact statement in the file, not a broader sentence about it.
 
 ## The main statement
 
@@ -21,7 +21,7 @@ In words: two finite sets of integers with the same size and the same distances 
 | [`AtLeastFour`](#atleastfour) | How different are twins, at least? | [02](../triples/notes/02_at_least_four.md) |
 | [`SevenTriples`](#seventriples) | A family of twins with 7 unmatched triples | [04](../triples/notes/04_seven_triples_family.md), [20](../triples/notes/20_why_seven.md), [23](../triples/notes/23_single_twin.md) |
 | [`Scale`](#scale) | What the unmatched triples say about the whole set | [16](../triples/notes/16_scale_lemma.md) |
-| [`Blocks`](#blocks) | Sets with a long full middle | [11](../triples/notes/11_full_block.md), [24](../triples/notes/24_long_middle_tiles.md) |
+| [`Blocks`](#blocks) | Sets with a long full middle | [11](../triples/notes/11_full_block.md), [24](../triples/notes/24_long_middle_tiles.md), [29](../triples/notes/29_at_least_seven.md) |
 | [`Price`](#price) | A number that shows that a set has no twin | [25](../triples/notes/25_price_of_a_twin.md) |
 | [`Clocks`](#clocks) | How many points to look at on a clock? | [26](../triples/notes/26_twelve_points.md) |
 | [`Lengths`](#lengths) | Knowing only the lengths | [21](../triples/notes/21_lengths_only.md) |
@@ -73,6 +73,7 @@ Some file and theorem names are in French.
 | [`LongMilieu`](Homometry/Blocks/LongMilieu.lean) | `LongMilieu.milieu_plein`: the twin also has a full middle; also `cle`, `candidat` |
 | [`UneTuile`](Homometry/Blocks/UneTuile.lean) | `LongMilieu.une_tuile_laurent`: these twins come from one tile |
 | [`Bord`](Homometry/Blocks/Bord.lean) | `LongMilieu.milieu_famille`: the last step; also `G_nul` |
+| [`Six`](Homometry/Blocks/Six.lean) | Note 29: `Six.multiple_of_24`, `axis_even`, `same_triangle` |
 
 ### Price
 

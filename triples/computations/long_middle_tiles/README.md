@@ -25,6 +25,12 @@ g++ -O3 -march=native -DRAT -pthread solver8.cpp -o solver8
 for c in 12 8+4 6+6 4+4+4; do ./solver8 6 1 $c 8; done   # exact fractions, about 20 minutes
 ```
 
+## At least 7 ([note 29](../../notes/29_at_least_seven.md))
+
+- `multiple_of_6.py`: each step of the proof on 3,000 random pairs ([output](multiple_of_6_output.txt)).
+- `./solver4 4 3` and `./solver4 5 1`: [output](solver4_rational_output_l5_s1.txt).
+- `last_candidate.py` (SymPy): the last candidate is excluded ([output](last_candidate_output.txt)).
+
 ## All pairs with ends of at most 12 cells (section 8)
 
 - `list_pairs.cpp`: the pairs, with a middle of [22](pairs_middle22.txt) and of [34](pairs_middle34.txt) cells: number of unmatched triples, then the two sets.
