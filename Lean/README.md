@@ -44,7 +44,7 @@ Some file and theorem names are in French.
 | [`Trois2`](Homometry/AtLeastFour/Trois2.lean) | the whole certificate |
 | [`Trois3`](Homometry/AtLeastFour/Trois3.lean) | from the certificate to triples |
 | [`Trois`](Homometry/AtLeastFour/Trois.lean) | `Trois.trois_impossible`: 3 unmatched triples are impossible |
-| [`Parite`](Homometry/AtLeastFour/Parite.lean) | sides, and the first form of the parity rule |
+| [`Parite`](Homometry/AtLeastFour/Parite.lean) | from sets of points to triples: sides, and tools for the parity rule |
 | [`Quatre`](Homometry/AtLeastFour/Quatre.lean) | `Trois.parite_h`: the parity rule; `Trois.au_moins_quatre`: **the main statement** |
 
 ### SevenTriples
