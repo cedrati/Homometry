@@ -25,19 +25,21 @@ In words: two finite sets of integers with the same size and the same distances 
 | `Prix`, `Minimum` | Note 25: `prix_jumeau` (a set with a twin costs at least θ², with Smyth's theorem as an explicit assumption), `minimum_atteint` (a pair at price ρ²), `prix_minimal` |
 | `Douze` | Note 26: `double` (2r points without the direction, if r are enough with it), `douze` (12 points are enough on a clock, with Pebody's theorem as an explicit assumption) |
 | `Huit` | Note 26: `huit` (two different sets on a clock with 15,120 positions, with the same shapes up to 7 points) |
+| `Profonds` | Note 27: `DeepTwins.same_transmission` (the same block at opposite distances), `same_product`, `face_sq` |
+| `Fleche` | Note 27: `Arrow.no_arrow` (the general law), `two_states`, `three_states`, `square` |
 | `TroisTriplets` | `TroisTriplets.un`, `deux`: 1 or 2 unmatched triples are impossible |
 | `Trois0` to `Trois3`, `Trois` | `Trois.trois_impossible`: 3 unmatched triples are impossible |
 | `Echelle1`, `Echelle2` | `Echelle.echelle`: the scale lemma |
 | `Echelle3` | `Echelle.bouts`: the ends lemma (note 16, section 3), for sets placed with ends 0 and N |
 | `Parite`, `Quatre` | `Trois.parite_h` (parity rule) and `Trois.au_moins_quatre` (main statement) |
 
-The first 24 files (this folder and `autres/`) were recompiled from scratch on 25 December 2026: no error, no `sorry`. The three files of note 24, the two files of note 25 and the two files of note 26 were added and compiled the same day. The proof of note 24 also uses `classification_ensembles`, in `autres/Bords`.
+The first 24 files (this folder and `autres/`) were recompiled from scratch on 25 December 2026: no error, no `sorry`. The three files of note 24, the two files of note 25 and the two files of note 26 were added and compiled the same day. The two files of note 27 were added on 26 December. The proof of note 24 also uses `classification_ensembles`, in `autres/Bords`.
 
 ## Build
 
 Run `gunzip -k trois.json.gz`, keep `trois.json` next to the files, then compile in this order:
 
-1. `Factorisation`, `SeptTriplets`, `Brique`, `Longueurs` and `Douze` (independent)
+1. `Factorisation`, `SeptTriplets`, `Brique`, `Longueurs`, `Douze`, `Profonds` and `Fleche` (independent)
 2. `Trois0`, `Trois1`, `Trois2`, `Trois3`, `Trois`
 3. `TroisTriplets`, `Parite`, `Quatre`
 4. `Echelle1`, `Echelle2`, `Echelle3`, `UnJumeau`

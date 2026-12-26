@@ -32,6 +32,7 @@ flowchart TD
 | [The price of a twin](notes/25_price_of_a_twin.md) | English | A number read from the distances: below 1.7548…, a set has no twin |
 | [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere, in a network, in space-time: how many points must we look at together? |
 | [Twelve points](notes/26_twelve_points.md) | English | On a clock of any size, groups of at most 12 points are always enough, and 7 are not. Checked in Lean; the first part assumes a theorem of Pebody (2004) |
+| ⭐ [Deep twins](notes/27_deep_twins.md) | English | Pairs that light cannot tell apart even with all its bounces, the rule that finds them, and why three states are needed to see an order |
 | [Why seven?](notes/20_why_seven.md) | English | The family is a tiling with one gap, why the 7 never moves, and some hypotheses |
 | [Factorization](notes/03_factorization_fr.md) | French | Why the difference is a product |
 | [Audit](notes/05_audit_fr.md) and [supplement](notes/06_audit_supplement_fr.md) | French | Checks of the main note |
@@ -79,6 +80,10 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-36 | A set with a twin has Mahler measure at least $\rho^{2} = 1.7548\ldots$, where $\rho^{3} = \rho + 1$, and this bound is reached | `LEAN_VERIFIED`, with Smyth's theorem (1971) as an assumption for the bound; none for the equality case | `Prix.prix_minimal`, note 25 |
 | TRI-37 | On a clock of any size, the shapes with at most 12 points determine a set, up to a rotation or a flip | `LEAN_VERIFIED`, with Pebody's theorem (2004) as an assumption. `KNOWN`: it follows from Radcliffe and Scott | `Douze.douze`, note 26 |
 | TRI-38 | On a clock with 15,120 positions, two different sets have the same shapes up to 7 points | `LEAN_VERIFIED`; construction of Domina and Ceriotti, with other patterns | `Douze.huit`, note 26 |
+| TRI-39 | The same block at distances $g_1, \ldots, g_k$ and at the opposite distances transmits the same light | `LEAN_VERIFIED`; the equality of the reflections, without absorption, is a `WRITTEN_PROOF` | `DeepTwins.same_transmission`, note 27 |
+| TRI-40 | With two materials and layers of equal crossing time, the rule of faces gives all the pairs that light cannot tell apart | `CONJECTURE`; no exception among the 4,586 pairs up to 24 layers. The other direction is a `WRITTEN_PROOF` | note 27, [program](computations/deep_twins/README.md) |
+| TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
+| TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |
 | TRI-13 | TRI-3 on a circle | `REFUTED` | note 08 |
 

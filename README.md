@@ -67,9 +67,11 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | A number read from the distances can tell that a set has no twin ([how](triples/notes/25_price_of_a_twin.md)) | ✅ Proved in Lean, assuming a theorem of Smyth (1971) |
 | On a clock, looking at 7 points at a time is not always enough ([how](triples/notes/26_twelve_points.md)) | ✅ Proved in Lean |
 | On a clock, looking at 12 points at a time is always enough ([how](triples/notes/26_twelve_points.md)) | ✅ Proved in Lean, assuming a theorem of Pebody (2004). 📚 Already known |
+| Some twins stay invisible to light, even with all its bounces ([how](triples/notes/27_deep_twins.md)) | ✅ Proved in Lean for the transmitted light |
+| One rule finds all of these pairs, for two materials and equal crossing times | ❓ **Our conjecture.** No exception among 4,586 pairs |
 | From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
 
-**Want a challenge?** Check the search with your own program, or prove the last line. Or break them.
+**Want a challenge?** Check the search with your own program, or prove one of the last two lines. Or break them.
 
 ## A family that always stops at 7
 
@@ -94,6 +96,16 @@ The price does not explain the number 7, and above 1.7548… it says nothing. [R
 ## What twins can do: two quasicrystals, one X-ray picture
 
 These twins also live in a sister project, [Cedra](https://github.com/cedrati/cedra). Used as windows, they draw **two different quasicrystals with exactly the same diffraction**. They can share 98 % of their points, or more, and diffraction still cannot tell them apart. Three points at a time can. [See the picture and the proof](https://github.com/cedrati/cedra/blob/main/docs/homometric-twins.md). The principle is due to Baake and Grimm (2007).
+
+## Deep twins: what light cannot see either
+
+X-rays bounce once. Visible light bounces many times inside a stack of thin layers, and it tells most twins apart. **But not all.** Repeat the same block at some distances, then at the opposite distances: the light that comes out is exactly the same.
+
+<p align="center">
+  <img src="assets/deep_twins.svg" alt="Top: the same block of layers repeated at distances 1, 4, 2 and at distances 2, 4, 1. Bottom: two states joined by a trip there and back, and three states in a loop." width="820">
+</p>
+
+The reason goes beyond light. **A system with two states never sees this change of order. With three states, a loop can show it.** This is also why pairs of points miss the twins and triples catch them: pairs are loops with two steps, triples are loops with three. [Read the note](triples/notes/27_deep_twins.md).
 
 ## And in space?
 

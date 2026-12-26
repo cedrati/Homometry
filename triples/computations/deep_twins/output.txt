@@ -1,0 +1,24 @@
+Theorem 1 on 2000 random stacks: largest difference in transmission 1e-15, in reflection 1e-15
+width  pairs  twins for light (equal / any thickness)  rule: false alarms, misses
+    7      0      0 / 0      0, 0
+    8      0      0 / 0      0, 0
+    9      0      0 / 0      0, 0
+   10      0      0 / 0      0, 0
+   11      2      0 / 0      0, 0
+   12      6      2 / 1      0, 0
+   13     12      3 / 1      0, 0
+   14     16      6 / 2      0, 0
+   15     37     10 / 4      0, 0
+   16     55     16 / 6      0, 0
+   17    106     23 / 9      0, 0
+   18    160     39 / 18     0, 0
+   19    288     53 / 22     0, 0
+   20    424     88 / 36     0, 0
+   21    740    136 / 57     0, 0
+   22    987    202 / 78     0, 0
+   23   1753    287 / 106    0, 0
+total   4586    865 / 340    0, 0
+Twins of Cedra: cluster and distances ((2, 1), (4, 0, 0))
+Order of the waits, largest difference: 2 states 2e-16, 3 states 0.13, 3 balanced states 1e-16
+Loops of the twins with 9 points, largest difference: 2 steps 6e-14, 3 steps 77; flip and conjugate, 3 steps 0e+00
+First clock where oriented triples fail (positions, two sets, zeros): 12 (0, 1, 2, 4, 5, 9) (0, 1, 2, 5, 9, 10) [2, 4, 6, 8, 10]

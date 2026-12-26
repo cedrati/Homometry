@@ -35,6 +35,19 @@
 | Mandereau, Ghisi, Amiot, Andreatta, Agon, *Discrete phase retrieval in musical structures*, J. Math. Music 5 (2011), 99–116 ([PDF](https://core.ac.uk/download/47721109.pdf)) | Pairs on a clock with the same 3-point shapes (18 positions) and 4-point shapes (36 positions). Used in note 21 |
 | Domina, Ceriotti, *Using large language models to probe the limits of atom-centered structural descriptors* (2026) ([arXiv](https://arxiv.org/abs/2607.26984)) | Pairs on a circle that agree up to 7 points. Used in note 21 |
 
+## Light in layers, and the order of events (note 27)
+
+| Reference | Used for |
+| --- | --- |
+| *Reversibility Checking for Markov Chains* ([arXiv](https://arxiv.org/abs/1806.10154)) | Kolmogorov's criterion; two states are always reversible. Read in part |
+| *Carrier-envelope phase sensitive inversion in two-level systems* ([arXiv](https://arxiv.org/abs/1106.3501)) | A two-level system and a pulse reversed in time. Read in part |
+| *Dark state role in time-reversal symmetry breaking* (2026) ([arXiv](https://arxiv.org/abs/2603.16512)) | Three levels in a closed loop. Read in part |
+| *Towards Reflectivity profile inversion through Artificial Neural Networks* ([arXiv](https://arxiv.org/abs/2010.07634)) | Different stacks with one reflectivity. Read in part |
+| Goldman, *An exposition of results of Fricke* ([arXiv](https://arxiv.org/abs/math/0402103)) | Traces of products of two matrices. Read in part |
+| *Automatic physical phasing X-ray crystallography* ([arXiv](https://arxiv.org/abs/cond-mat/0409487)) | Triplet invariants measured with three beams. Read in part |
+| Jaming, Kolountzakis, *Reconstruction of functions from their triple correlations* ([arXiv](https://arxiv.org/abs/math/0207051)) | Zeros of the transform and triples. Abstract only |
+| Rosner, *Present and Future Aspects of CP Violation* ([arXiv](https://arxiv.org/abs/hep-ph/9506364)) | The count of phases for $n$ families of quarks. Read in part |
+
 ## Recent related work (December 2026)
 
 These are public projects, mostly written with AI tools and not peer reviewed. We read their front pages and searched their texts for our keywords; we did not check their proofs. None of them, as far as we could see, counts how many triples differ between two homometric sets.

@@ -1,0 +1,3 @@
+'DeepTwins.same_transmission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeepTwins.same_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeepTwins.face_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
