@@ -1,0 +1,4 @@
+Lemma 1: 20000 exact tests
+theorem: 4000 pairs, wrong winners for each power: {1: 0, 2: 0, 3: 0, 1.1: 0, 1.5: 0, 2.5: 0, 0.7: 323, -3: 462}
+formula for s = 2: 300 exact tests
+P = (0, 1000, 2001) Q = (0, 1, 5) winner: {'-3': 'A', '0.5': 'A', '0.999': 'A', '1.001': 'B', '2': 'B'}

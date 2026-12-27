@@ -34,6 +34,7 @@ This takes about 2 seconds and should accept the certificates for 2 and 3 unmatc
 | [`mod_three/`](mod_three/README.md) | Counting triples modulo 3, and products with empty axes |
 | [`energy_of_squares/`](energy_of_squares/README.md) | The energy of squares of all pairs up to diameter 27, and two kinds of witness |
 | [`three_body/`](three_body/README.md) | Three-body energy of twins: the family, argon, and all pairs up to diameter 27 |
+| [`who_wins/`](who_wins/README.md) | Checks of the rule of note 33, and all pairs up to diameter 27 |
 | [`deep_twins/`](deep_twins/README.md) | Which pairs can light not tell apart? The rules, their tests up to 29 layers, and the counterexamples to the first conjecture |
 | `m4_m5/` | Exploration of 4 and 5 unmatched triples, and all pairs up to diameter 27 |
 | `circle_and_strings/` | Sets on a circle (6 to 22 positions) and binary strings |

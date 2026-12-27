@@ -33,6 +33,7 @@ flowchart TD
 | [Counting by three](notes/30_counting_by_three.md) | English | Why 9? A proof for about half of the pairs with 6 unmatched triples, and a conjecture for the others |
 | [The energy of squares](notes/31_energy_of_squares.md) | English | Another way to measure the difference between twins, and why a method of proof stops |
 | [Which twin has the lower energy?](notes/32_three_body_energy.md) | English | With the classical force between three atoms, the same twin of the family with seven always has the lower energy, for every size |
+| [Who wins? A general rule](notes/33_who_wins.md) | English | For twins built from two sets that lean, the side decides which one has the larger sum, for all powers from 1 up |
 | [The price of a twin](notes/25_price_of_a_twin.md) | English | A number read from the distances: below 1.7548…, a set has no twin |
 | [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere, in a network, in space-time: how many points must we look at together? |
 | [Twelve points](notes/26_twelve_points.md) | English | On a clock of any size, groups of at most 12 points are always enough, and 7 are not. Checked in Lean; the first part assumes a theorem of Pebody (2004) |
@@ -100,6 +101,7 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-54 | In the family of TRI-4, the twin with the unmatched triple $\lbrace2, 2\rbrace$ always has the lower three-body energy (Axilrod–Teller formula, atoms on a line) | `LEAN_VERIFIED` | `ThreeBody.energy_lt`, note 32 |
 | TRI-55 | No two twins of diameter at most 27 have the same sum of $1/p^{3}$, where $p$ is the product of the sides of a triple | `COMPUTED` | note 32 |
 | TRI-56 | Among twins of diameter at most 27 with 10 to 22 points, the smallest energy of squares is 16 | `COMPUTED` | note 31 |
+| TRI-57 | If $P$ and $Q$ lean to the same side, then for every $s \ge 1$ the sum of $p^{s}$ over the triples of $P + Q$ is at most the sum for $P - Q$, where $p$ is the product of the sides of a triple | `LEAN_VERIFIED` | `WhoWins.who_wins_pow`, note 33 |
 | TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
 | TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |

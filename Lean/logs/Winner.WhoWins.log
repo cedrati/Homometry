@@ -1,0 +1,5 @@
+'WhoWins.key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WhoWins.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WhoWins.who_wins_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WhoWins.who_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WhoWins.who_wins_pow' depends on axioms: [propext, Classical.choice, Quot.sound]

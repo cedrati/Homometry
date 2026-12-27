@@ -80,6 +80,15 @@ The [main note](triples/notes/01_main_note.md) lists its own references, includi
 | Dakić, *On the Turnpike Problem*, PhD thesis, Simon Fraser University (2000) | Semidefinite relaxations, in levels, for the reconstruction from distances. Read in part |
 | OpenAI, *An atomic certificate for triangular-lattice universal optimality* (26 September 2026) ([text](https://github.com/openai/math/tree/main/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026)) | The idea of a witness function, for note 31. Introduction, overview and one section read |
 
+## Inequalities (note 33)
+
+| Reference | Why it matters here |
+| --- | --- |
+| Pompe, Neff, *On the generalized sum of squared logarithms inequality* (2015) ([arXiv](https://arxiv.org/abs/1410.2706)) | Contains Lemma 2 of note 33 for positive numbers. Read in part (statement of Theorem 2.3) |
+| Cîrtoaje, *The Equal Variable Method*, JIPAM 8 (2007), article 15 ([PDF](https://emis.univie.ac.at/journals/JIPAM/images/059_06_JIPAM/059_06.pdf)) | The same case, with an equivalent condition. Read in part |
+| Buja, Logan, Reeds, Shepp, *Inequalities and positive-definite functions arising from a problem in multidimensional scaling*, Ann. Statist. (1994) ([PDF](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Positive-definite-functions.pdf)) | Sums and differences of independent variables. Read in part |
+| Lifshits, Schilling, Tyurin, *A Probabilistic Inequality Related to Negative Definite Functions* (2012) ([arXiv](https://arxiv.org/abs/1205.1284)) | The same comparison, more general. Read in part |
+
 ## Tools from number theory
 
 | ID | Reference | Link | Used for |
