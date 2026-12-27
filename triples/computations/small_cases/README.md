@@ -1,6 +1,6 @@
 # Pairs with 4 or 5 unmatched triples
 
-**Result: they all have 9 points.** So from 10 points up, at least 6 triples are unmatched. This is a computer search based on [note 16](../../notes/16_scale_lemma.md) and [note 17](../../notes/17_identical_ends.md), not a formal proof.
+**Result: they all have 9 points.** So from 10 points up, at least 6 triples are unmatched. This is a computer search based on [note 16](../../notes/16_scale_lemma.md) and [note 17](../../notes/17_identical_ends.md), not a formal proof. A [second search](../independent_check/README.md), written separately, gives the same result.
 
 ## Steps
 

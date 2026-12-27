@@ -60,7 +60,7 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | For every size from 10 points up, some twins differ in exactly 7 triples ([the family](triples/notes/04_seven_triples_family.md)) | ✅ Proved in Lean |
 | If all triples match, the sets are the same up to a shift or a flip | 📚 Already known |
 | If the unmatched triples are all multiples of one number, so are the twins ([scale lemma](triples/notes/16_scale_lemma.md)) | ✅ Proved in Lean |
-| From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, not a proof yet.** No one else has reproduced it |
+| From 10 points up, twins always differ in at least 7 triples ([how](triples/notes/19_six_triples.md)) | 💻 **Computer search, done twice.** Two separately written sets of programs [agree](triples/computations/independent_check/README.md), for any size. Both are by Claude, and no human has checked them |
 | This family is a tiling with one gap, for every size | ✅ Proved in Lean |
 | In this family, each set has exactly one twin ([how](triples/notes/23_single_twin.md)) | ✅ Proved in Lean |
 | When the middle is full and long, we know why at least 7: 2 small triples, and 5 large ones that pay for them ([how](triples/notes/29_at_least_seven.md)) | 💻 **Written proof with a small computer search.** Its main theorem is checked in Lean |
@@ -71,8 +71,9 @@ Change the points in [`demo.py`](demo.py) and hunt for your own twins.
 | Some twins stay invisible to light, even with all its bounces ([how](triples/notes/27_deep_twins.md)) | ✅ Proved in Lean for the transmitted light |
 | One rule, repeated if needed, finds all of these pairs, for two materials and equal crossing times | ❓ **Our conjecture, second version.** The first one was wrong. No exception among all stacks up to 29 layers. The rule itself was [already known for knots](https://arxiv.org/abs/2105.13897) (Lawrence and Rosenstein, 2021) |
 | From 10 points up, this family is the only one with exactly 7, up to scaling | ❓ **Our conjecture.** No exception known |
+| From 10 points up, twins differ in exactly 7 triples, or in at least 10. Two exceptions: 9 with 12 points, 8 with 15 points ([how](triples/notes/22_moved_part.md)) | ❓ **Our conjecture.** No other exception found |
 
-**Want a challenge?** Check the search with your own program, or prove one of the last two lines. Or break them.
+**Want a challenge?** Check the search for 7 with your own program, or prove one of the last three lines. Or break them.
 
 ## A family that always stops at 7
 

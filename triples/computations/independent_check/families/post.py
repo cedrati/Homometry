@@ -139,7 +139,7 @@ def main():
             assert min(r) >= 0
             assert all(p >= q for p, q in A + B)
         for trial in range(5):
-            w = [random.randint(1, 1000) for _ in rays]
+            w = [random.randint(1, 10**12) for _ in rays]
             x = [sum(wi*r[i] for wi, r in zip(w, rays)) for i in range(4*m)]
             res = check_point(x, m)
             assert res is None, ('generic point fails', res, rays)

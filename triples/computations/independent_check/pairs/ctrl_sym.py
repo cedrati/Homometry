@@ -20,7 +20,7 @@ for p in pairs:
             a,b=x[7:].split('| B:'); leaves.append((tuple(map(int,a.split())),tuple(map(int,b.split()))))
         if x.startswith('line'): stat=x
     if 'unfinished=0' not in stat: print("UNFINISHED",p[:3],stat)
-    if (A,B) in leaves: ok+=1
+    if any((a,b) in leaves for a in (A,mir(A,N)) for b in (B,mir(B,N))): ok+=1
     else: bad.append((p,stat))
     for s in leaves:
         if not ((s[0] in (A,mir(A,N))) and (s[1] in (B,mir(B,N)))): extra+=1

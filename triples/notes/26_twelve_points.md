@@ -92,6 +92,6 @@ Lean checks all of this, from the two lists to the final statement. A separate [
 ## 7. Sources
 
 - L. Pebody, [*The reconstructibility of finite abelian groups*](https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/reconstructibility-of-finite-abelian-groups/AC34CE37E4EADC905C023A24E93C9951), Combin. Probab. Comput. 13 (2004), 867–892. Abstract only; the case $r = 3$ is quoted from [Keleti and Kolountzakis](https://arxiv.org/abs/math/0603415).
-- $A$. $J$. Radcliffe, $A$. $D$. Scott, [*Reconstructing under group actions*](https://people.maths.ox.ac.uk/scott/Papers/actions.pdf). Read in part.
+- A. J. Radcliffe, A. D. Scott, [*Reconstructing under group actions*](https://people.maths.ox.ac.uk/scott/Papers/actions.pdf). Read in part.
 - L. Pebody, A. J. Radcliffe, A. D. Scott, [*Finite subsets of the plane are 18-reconstructible*](https://people.maths.ox.ac.uk/scott/Papers/plane.pdf), SIAM J. Discrete Math. 16 (2003), 262–275. Read in part.
 - M. Domina, M. Ceriotti, [*Using large language models to probe the limits of atom-centered structural descriptors*](https://arxiv.org/abs/2607.26984) (2026). Read in part.

@@ -1,8 +1,8 @@
 # Homometric sets that differ in few triples: a factorization, an extremal family and a conjecture
 
-Olivier Cedrati. AI contributors: Claude (Anthropic) and ChatGPT (OpenAI). Preprint, 23 December 2026. Not peer reviewed.
+Olivier Cedrati. AI contributors: Claude (Anthropic) and ChatGPT (OpenAI). Preprint, 23 December 2026, updated on 27 December 2026. Not peer reviewed.
 
-**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size $n \ge 10$, in which exactly seven differ. This family is a tiling by $\lbrace0, 1, 5\rbrace$ with one gap, which explains why the number seven does not depend on $n$. In an exhaustive computation up to diameter 32, seven is the minimum for $n \ge 10$. A further computer search, with no bound on the diameter, also gives at least seven for $n \ge 10$. This search has not been checked independently, and we state the bound as a conjecture.
+**Abstract.** Two finite sets of integers are homometric if they have the same multiset of pairwise distances. The multiset of three-point subsets, each taken up to isometry, is known to determine a finite set of integers up to isometry. We ask how few of these triples can separate two non-congruent homometric sets. We show that the difference of their triple counts factors as a product of two asymmetry terms, one for each factor of the pair. Combining this with a parity argument, we show that at least four triples always differ, which is best possible, and we give an infinite family, one pair for every size $n \ge 10$, in which exactly seven differ. This family is a tiling by $\lbrace0, 1, 5\rbrace$ with one gap, which explains why the number seven does not depend on $n$. In an exhaustive computation up to diameter 32, seven is the minimum for $n \ge 10$. A further computer search, with no bound on the diameter, also gives at least seven for $n \ge 10$. A second search, written separately, gives the same result. Both were written by an AI and have not been checked by a human, so we still state the bound as a conjecture.
 
 ## 1. Notation
 
@@ -168,7 +168,7 @@ The proof is that of Theorem 5, with the condition that $g$ does not divide $N -
 
 **Computational result.** If 4, 5 or 6 triples are unmatched, then $n = 9$. So for $n \ge 10$, at least 7 triples are unmatched.
 
-This result depends on the programs. They were all written by Claude, and no one else has reproduced the search for 6 triples. Notes 17 and 19 of the repository describe them. The uniqueness of the family of Theorem 3 is a separate question, and it is open.
+This result depends on the programs. A second set of programs, written separately, gives the same configurations and the same result. Both sets were written by Claude, and no human has checked them. Notes 17 and 19 of the repository describe the first search. The uniqueness of the family of Theorem 3 is a separate question, and it is open.
 
 ## 7. Related work
 
@@ -187,6 +187,6 @@ Theorems 1, 3 and 5, the ends lemma and the two identities of the tiling proposi
 3. D. Rautenbach and E. Triesch, *Reconstruction up to isometries*, Discrete Mathematics 259 (2002), 331–336.
 4. P. Jaming and M. N. Kolountzakis, *Reconstruction of functions from their triple correlations*, New York J. Math. 9 (2003), 149–164.
 5. foundanotusedname, *Three-term sum collisions in binary phase retrieval and homometric lattice sets*, preprint and repository github.com/foundanotusedname/binary-phase-retrieval, Zenodo (2026), [doi:10.5281/zenodo.25269290](https://doi.org/10.5281/zenodo.25269290).
-6. $P$. Lemke, $S$. $S$. Skiena and $W$. $D$. Smith, Reconstructing sets from interpoint distances, DIMACS Technical Report 2002-37.
+6. P. Lemke, S. S. Skiena and W. D. Smith, Reconstructing sets from interpoint distances, DIMACS Technical Report 2002-37.
 7. S. S. Skiena and G. Sundaram, A partial digest approach to restriction site mapping, Proc. First International Conference on Intelligent Systems for Molecular Biology (1993).
 8. J. Mandereau, D. Ghisi, E. Amiot, M. Andreatta and C. Agon, Z-relation and homometry in musical distributions, J. Math. Music 5 (2011), no. 2, 83–98.

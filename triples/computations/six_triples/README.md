@@ -1,6 +1,6 @@
 # Exactly 6 unmatched triples
 
-**Result: every pair with exactly 6 unmatched triples has 9 points.** With the cases 4 and 5, this gives at least 7 unmatched triples from 10 points up. It is a computer search based on [note 19](../../notes/19_six_triples.md), not a formal proof, and nobody else has checked it.
+**Result: every pair with exactly 6 unmatched triples has 9 points.** With the cases 4 and 5, this gives at least 7 unmatched triples from 10 points up. It is a computer search based on [note 19](../../notes/19_six_triples.md), not a formal proof. A [second search](../independent_check/README.md), also by Claude but written separately, gives the same list and the same result.
 
 | Step | Program | Outcome |
 | --- | --- | --- |

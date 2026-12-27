@@ -1,0 +1,4 @@
+DONE m=3 graphs[0,1073741824) reps 114 positive 10 nodes 169 leaves 0 dead 16 ng 8 common 99 time 0.0 samp 1 depth: 10 37 75 47 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DONE m=4 graphs[0,1073741824) reps 2085 positive 159 nodes 4625 leaves 12 dead 845 ng 177 common 2533 time 0.0 samp 1 depth: 159 742 1265 1528 931 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DONE m=5 graphs[0,1073741824) reps 54035 positive 5090 nodes 517470 leaves 57 dead 145692 ng 22114 common 217926 time 1.2 samp 1 depth: 5090 35799 98948 159583 137792 80258 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DONE m=6 graphs[0,1073741824) reps 1821263 positive 196801 nodes 131299952 leaves 18982 dead 45237149 ng 7249371 common 45227378 time 407.7 samp 1 depth: 196801 2008776 9019340 26484550 44387365 31437286 15782112 1983722 0 0 0 0 0 0 0 0 0 0 0 0

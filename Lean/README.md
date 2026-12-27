@@ -158,6 +158,6 @@ lake env lean Lean/Audit.lean                        # the axioms of every theor
 
 ## Other files
 
-- [`logs/`](logs/): what Lean printed for each file, on 26 December 2026.
+- [`logs/`](logs/): what Lean printed for each file, on 26 December 2026. The six files with no log print nothing.
 - [`claims.json`](claims.json): exact statement and scope of eight results of `Deformations`.
 - [`validation-2026-12-21/`](validation-2026-12-21/): an earlier report on these eight results. It uses the old name of the folder, `CedratiMaths`.

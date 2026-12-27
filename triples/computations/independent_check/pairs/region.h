@@ -34,8 +34,20 @@ static int rankOf(const vector<V>&vs){ // exact rank, fraction-free elimination 
     for(int i=r+1;i<(int)M.size();i++) if(M[i][col]){ LL a=M[r][col],b=M[i][col]; LL g=0; for(int j=0;j<MD;j++){ M[i][j]=M[i][j]*a-M[r][j]*b; LL u=M[i][j]<0?-M[i][j]:M[i][j]; LL p=g,q=u; while(q){LL t=p%q;p=q;q=t;} g=p;} if(g>1) for(int j=0;j<MD;j++) M[i][j]/=g; for(int j=0;j<MD;j++) if(M[i][j]>((LL)1<<100)||M[i][j]<-((LL)1<<100)) fail("overflow rank"); }
     r++; }
   return r; }
+struct Cache { unordered_map<V,int,VH> sg; unordered_map<V,bool,VH> zero; vector<array<ll,MD>> G; bool small=true; bool init=false;
+  void prep(const vector<V>&gens){ init=true; for(auto&g:gens){ array<ll,MD> a; for(int i=0;i<MD;i++){ a[i]=g.c[i]; if(llabs(a[i])>(1LL<<36)) small=false; } G.push_back(a);} }
+  // quick exact test: +1/-1 when h has the same strict sign on every ray, 5 otherwise
+  int quick(const V&h){ if(!small) return 5; ll mx=0; for(int i=0;i<MD;i++) mx|= (h.c[i]<0?-h.c[i]:h.c[i]); if(mx>=(1LL<<20)) return 5;
+    bool p=false,n=false; for(auto&a:G){ ll s=0; for(int i=0;i<MD;i++) s+=a[i]*h.c[i]; if(s>0) p=true; else if(s<0) n=true; else return 5; if(p&&n) return 5; } return p?1:-1; } };
+#ifdef CHK
+const bool CHKDD=true;
+#else
+const bool CHKDD=false;
+#endif
+static long long nChk=0;
 struct Region {
-  vector<V> gens, cons, strict, neq, eqs; int dim=0;
+  shared_ptr<Cache> ch=make_shared<Cache>();  // facts on exactly this region; a new one is created by every cut
+  vector<V> gens, consAll, cons, strict, neq, eqs; int dim=0;
   bool feasible() const {
     if(gens.empty()) return false;
     for(auto&h:strict){ bool ok=false; for(auto&g:gens) if(sgnDot(h,g)>0){ok=true;break;} if(!ok) return false; }
@@ -49,13 +61,19 @@ struct Region {
     return true; }
   void prune(){ // keep constraints tight on >= dim-1 generators (others are redundant)
     vector<V> nc; for(auto&h:cons){ int t=0; for(auto&g:gens) if(sgnDot(h,g)==0) t++; if(t>=dim-1&&t<(int)gens.size()) nc.push_back(h);} cons.swap(nc); }
+  // debug: the adjacency decision against the algebraic one, made with ALL inequalities ever added (never pruned):
+  // rays x,y are adjacent iff the smallest face containing both has dimension 2; that face is spanned by the rays tight on every constraint tight at x and y
+  void chk(const V&x,const V&y,const vector<int>&zz) const { nChk++;
+    vector<V> F; for(auto&g:gens){ bool in=true; for(auto&h:consAll) if(sgnDot(h,x)==0&&sgnDot(h,y)==0&&sgnDot(h,g)!=0){in=false;break;} if(in) F.push_back(g); }
+    bool a1=rankOf(F)==2; bool a2=(int)zz.size()>=dim-2; if(a2) for(auto&g:gens){ if(g==x||g==y) continue; bool sup=true; for(int k:zz) if(sgnDot(cons[k],g)!=0){sup=false;break;} if(sup) a2=false; }
+    if(a1!=a2) fail("adjacency"); for(auto&h:consAll) if(sgnDot(h,x)<0||sgnDot(h,y)<0) fail("ray outside"); }
   // K ∩ {h>=0} (eq=false) or K ∩ {h=0} (eq=true)
   Region cut(const V&h,bool eq) const {
-    Region R; R.strict=strict; R.neq=neq; R.eqs=eqs;
+    Region R; R.consAll=consAll; if(CHKDD) R.consAll.push_back(h); R.strict=strict; R.neq=neq; R.eqs=eqs;
     vector<int> sg(gens.size()); bool anyP=false,anyN=false;
     for(size_t i=0;i<gens.size();i++){ sg[i]=sgnDot(h,gens[i]); if(sg[i]>0)anyP=true; if(sg[i]<0)anyN=true; }
-    if(!eq && !anyN){ R=*this; R.cons.push_back(h); R.prune(); return R; }
-    if(eq && !anyN && !anyP){ R=*this; return R; }
+    if(!eq && !anyN){ R=*this; R.ch=make_shared<Cache>(); if(CHKDD) R.consAll.push_back(h); R.cons.push_back(h); R.prune(); return R; }
+    if(eq && !anyN && !anyP){ R=*this; R.ch=make_shared<Cache>(); return R; }
     // tight sets
     int nc=cons.size(); vector<vector<char>> Z(gens.size(),vector<char>(nc));
     for(size_t i=0;i<gens.size();i++) for(int j=0;j<nc;j++) Z[i][j]=(sgnDot(cons[j],gens[i])==0);
@@ -63,6 +81,7 @@ struct Region {
     for(size_t i=0;i<gens.size();i++) if(sg[i]>0) for(size_t j=0;j<gens.size();j++) if(sg[j]<0){
       // adjacency test
       vector<int> zz; for(int k=0;k<nc;k++) if(Z[i][k]&&Z[j][k]) zz.push_back(k);
+      if(CHKDD) chk(gens[i],gens[j],zz);
       if((int)zz.size()<dim-2) continue;
       bool adj=true; for(size_t t=0;t<gens.size()&&adj;t++){ if(t==i||t==j) continue; bool sup=true; for(int k:zz) if(!Z[t][k]){sup=false;break;} if(sup) adj=false; }
       if(!adj) continue;
@@ -73,8 +92,8 @@ struct Region {
     R.dim = R.gens.empty()?0:rankOf(R.gens);
     R.prune();
     return R; }
-  Region addStrict(const V&h) const { Region R=cut(h,false); R.strict.push_back(h); return R; }
-  Region addNeq(const V&h) const { Region R=*this; R.neq.push_back(h); return R; }
+  Region addStrict(const V&h) const { Region R=cut(h,false); R.strict.push_back(h); R.ch=make_shared<Cache>(); return R; }
+  Region addNeq(const V&h) const { Region R=*this; R.neq.push_back(h); R.ch=make_shared<Cache>(); return R; }
   Region addEq(const V&h) const { return cut(h,true); }
   Region addGE(const V&h) const { return cut(h,false); }
 };

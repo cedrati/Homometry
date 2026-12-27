@@ -1,7 +1,7 @@
 # At most 6 unmatched triples: 9 points
 
 *Olivier Cedrati, with Claude (Anthropic) and ChatGPT (OpenAI). December 2026.*
-*Status: section 1 is a written proof, read by ChatGPT, which found no error. Section 2 is a computer search; ChatGPT read the programs and its objections were tested ([details](../computations/six_triples/README.md)), but nobody has reproduced the search. Nothing here has been checked by Lean or by a human.*
+*Status: section 1 is a written proof, read by ChatGPT, which found no error. Section 2 is a computer search; ChatGPT read the programs and its objections were tested ([details](../computations/six_triples/README.md)), and a [second search](../computations/independent_check/README.md), also by Claude but written separately, gives the same result. Nothing here has been checked by Lean or by a human.*
 
 > **Result (computer search).** Let $A$ and $B$ be finite sets of integers with the same distances, not congruent. If at most 6 triples are unmatched, then both sets have 9 points.
 > So **from 10 points up, at least 7 triples are unmatched**. The value 7 is reached for every size ([note 04](04_seven_triples_family.md)).
@@ -56,5 +56,5 @@ The programs, outputs and controls are in [`six_triples`](../computations/six_tr
 
 ## 3. What remains
 
-- **Checks by others.** Every program was written by Claude. An independent program is needed before this can be called a computer-assisted proof. *Update, 26 December 2026:* a [second search](../computations/independent_check/README.md), also by Claude but written separately, agrees for 4 and 5. For 6 it is not finished.
+- **Checks by others.** Every program was written by Claude. *Update, 27 December 2026:* a [second search](../computations/independent_check/README.md), also by Claude but written separately, gives the same 3,131 families, cut differently, and 9 points only. A program by someone else would still be valuable.
 - **Uniqueness for 7.** Is the family of note 04 the only one with exactly 7 unmatched triples, up to scaling? This part of the conjecture is still open. The known searches found no other pair with 7 from 10 points up. *Update, 25 December 2026:* [note 24](24_long_middle_tiles.md) treats the sets with a long full middle, also with a computer search.

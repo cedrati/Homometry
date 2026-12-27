@@ -1,0 +1,8 @@
+// all integer points with m types per side, gaps<=G, F1+F2, no common type. Group by hash(sides, parity mask), exact recheck.
+#include <bits/stdc++.h>
+using namespace std; typedef unsigned long long u; 
+int main(int c,char**v){ int m=atoi(v[1]),G=atoi(v[2]); vector<array<int,2>> t; for(int p=1;p<=G;p++)for(int q=1;q<=p;q++)t.push_back({p,q}); int n=t.size(); mt19937_64 r(5); vector<u> hs(3*G+1),hp(3*G+1); for(auto&x:hs)x=r();for(auto&x:hp)x=r();
+ vector<u> S(n),P(n); for(int i=0;i<n;i++){int p=t[i][0],q=t[i][1]; S[i]=hs[p]+hs[q]+hs[p+q]; P[i]=hp[2*p+q]^hp[p+2*q]^(p>q?hp[p-q]:0);}
+ vector<pair<u,u>> L; vector<int> k(m); function<void(int,int,u,u,u)> go=[&](int i,int f,u s,u p,u code){ if(i==m){L.push_back({s*0x9E3779B97F4A7C15ULL^p,code});return;} for(int a=f;a<n;a++)go(i+1,a,s+S[a],p^P[a],code*n+a);}; go(0,0,0,0,0); sort(L.begin(),L.end()); fprintf(stderr,"half configs %zu\n",L.size());
+ long cnt=0; for(size_t i=0;i<L.size();){ size_t j=i; while(j<L.size()&&L[j].first==L[i].first)j++; for(size_t a=i;a<j;a++)for(size_t b=a+1;b<j;b++){ int A[8],B[8]; u x=L[a].second,y=L[b].second; for(int q=m-1;q>=0;q--){A[q]=x%n;x/=n;B[q]=y%n;y/=n;} bool ok=true; for(int q=0;q<m;q++)for(int w=0;w<m;w++)if(A[q]==B[w])ok=false; if(!ok)continue;
+   map<int,int> s,p; for(int q=0;q<m;q++)for(int z=0;z<2;z++){ auto&T=t[z?B[q]:A[q]]; int g=z?-1:1; s[T[0]]+=g;s[T[1]]+=g;s[T[0]+T[1]]+=g; p[2*T[0]+T[1]]^=1;p[T[0]+2*T[1]]^=1; if(T[0]!=T[1])p[T[0]-T[1]]^=1;} for(auto&e:s)if(e.second)ok=false; for(auto&e:p)if(e.second)ok=false; if(!ok)continue; cnt++; for(int q=0;q<m;q++)printf("%d %d ",t[A[q]][0],t[A[q]][1]); for(int q=0;q<m;q++)printf("%d %d ",t[B[q]][0],t[B[q]][1]); puts(""); } i=j; } fprintf(stderr,"m=%d G=%d solutions %ld\n",m,G,cnt); }

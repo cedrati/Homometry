@@ -129,7 +129,7 @@ Environ 455 millions de cas d’au moins 10 points ont été examinés, une mêm
 
 **Pour des jumeaux homométriques d’au moins 10 points, $m \ge 7$.** L’égalité n’aurait lieu que pour la famille des sept triplets, à translation, miroir et changement d’échelle près.
 
-Le théorème des sept triplets, vérifié en Lean, montre que 7 est atteint pour tout nombre de points $n \ge 10$. La minoration est démontrée pour les échelles séparées (théorème 5). En général, seul $m \ge 3$ est démontré.
+Le théorème des sept triplets, vérifié en Lean, montre que 7 est atteint pour tout nombre de points $n \ge 10$. La minoration est démontrée pour les échelles séparées (théorème 5). En général, cette note démontre seulement $m \ge 3$ ; la [note 02](02_at_least_four.md) démontre $m \ge 4$, avec Lean.
 
 **Pourquoi la formule ne suffit pas.** Prenons $P = \lbrace0, 2, 3\rbrace$ et $Q = \lbrace0, 1, 3, 4, 5\rbrace$. Le produit $PQ$ a un poids total de 15, mais certaines sommes se répètent : ce n’est pas un ensemble. L’écart calculé par la formule vaut alors 5. Une preuve de $m \ge 7$ doit donc utiliser que $A$ et $B$ n’ont que des coefficients 0 ou 1. C’est la partie manquante.
 
@@ -228,5 +228,5 @@ Les fichiers Factorisation.lean et TroisTriplets.lean compilent avec Lean 4.37.0
 ## Antériorité
 
 - **Connu :** la forme $A = PQ$, $B = PQ^{\ast}$ (Rosenblatt et Seymour, 1982) ; la reconstruction par les triplets orientés (Radcliffe et Scott, 1999) et non orientés (Rautenbach et Triesch, 2002) ; la multiplicativité de la corrélation triple par convolution.
-- **À citer aussi :** $P$. Jaming et $M$. Kolountzakis, *Reconstruction of functions from their triple correlations*, pour le cadre général des corrélations triples.
+- **À citer aussi :** P. Jaming et M. Kolountzakis, *Reconstruction of functions from their triple correlations*, pour le cadre général des corrélations triples.
 - **Non trouvé :** la factorisation appliquée aux jumeaux, un nombre minimal de triplets différents, et la conjecture. Cinq recherches ont été faites le 23 décembre 2026, sur des extraits. L’identité est si simple qu’elle peut figurer quelque part sous un autre nom.

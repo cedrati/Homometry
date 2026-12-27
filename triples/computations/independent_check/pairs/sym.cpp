@@ -8,7 +8,7 @@ struct WT { V p,q; int sg; }; vector<WT> W; vector<V> sides;
 V e(int i){ V v; v[i]=1; return v; }
 // ---------------- statistics
 ll nNodes=0, nSplit=0, nNine=0, nNineReal=0, nUnfinished=0, nCounter=0, nPruned=0, nStop=0;
-int MAXPTS=14; bool SHOW=false; bool HAVEPT=false; V PTV; bool USEF4=true; // per-set point limit before declaring a branch unfinished
+int MAXPTS=14; bool SHOW=false; bool HAVEPT=false; V PTV; bool USEF4=true, MIR=true; // per-set point limit before declaring a branch unfinished
 FILE* logf_=stderr;
 struct Undec { V h; int opts; };
 bool TRACE=false; V TG; vector<int> TA_,TB_; // target point and sets
@@ -16,13 +16,15 @@ static ll ev(const V&h){ LL s=dotL(h,TG); return (ll)s; }
 
 struct State { Region R; V N; vector<V> L[4]; V f; bool mid=false, stop=false; int depth=0; };
 // query helpers (throw Undec when undecided)
-struct Ctx { const Region* R; unordered_map<V,int,VH> cache; };
-static int qsign(Ctx&c,const V&h){ auto it=c.cache.find(h); if(it!=c.cache.end()) { if(it->second==2) throw Undec{h,0}; return it->second;} int o; int s=signInfo(*c.R,h,o); c.cache[h]=s; if(s==2) throw Undec{h,o}; return s; }
-static int trysign(Ctx&c,const V&h){ auto it=c.cache.find(h); if(it!=c.cache.end()) return it->second; int o; int s=signInfo(*c.R,h,o); c.cache[h]=s; return s; }
-static bool qzero(Ctx&c,const V&h){ // is h==0 ? (decided) ; undecided between 0 and nonzero -> throw
-  int t=trysign(c,h); if(t==0) return true; if(t==1||t==-1) return false;
-  int o; signInfo(*c.R,h,o); if(!(o&2)) return false; // zero impossible
-  throw Undec{h,o}; }
+struct Ctx { const Region* R; Cache* K; unordered_map<V,bool,VH>& zero; Ctx(const Region*r):R(r),K(r->ch.get()),zero(r->ch->zero){ if(!K->init) K->prep(r->gens); } };
+static int trysign(Ctx&c,const V&h){ int q=c.K->quick(h); if(q!=5) return q; auto it=c.K->sg.find(h); if(it!=c.K->sg.end()) return it->second; int s;
+  bool p=false,n=false; for(auto&g:c.R->gens){ int t=sgnDot(h,g); if(t>0)p=true; else if(t<0)n=true; }
+  if(p&&n) s=2; else if(!p&&!n) s=0; else s=c.R->faceFeasible(h)?2:(p?1:-1);
+  c.K->sg[h]=s; return s; }
+static int qsign(Ctx&c,const V&h){ int s=trysign(c,h); if(s==2) throw Undec{h,0}; return s; }
+static bool canZero(Ctx&c,const V&h){ int t=trysign(c,h); if(t==0) return true; if(t!=2) return false; auto z=c.zero.find(h); if(z!=c.zero.end()) return z->second; int o; signInfo(*c.R,h,o); return c.zero[h]=(o&2)!=0; }
+static bool qzero(Ctx&c,const V&h){ // is h==0 ? undecided between 0 and nonzero -> throw
+  int t=trysign(c,h); if(t==0) return true; if(t!=2) return false; if(!canZero(c,h)) return false; throw Undec{h,0}; }
 // ----------------
 struct KP { V pos; int zone; }; // zone 0 left 1 right
 static void knownPts(const State&S,int X,vector<KP>&P){ P.clear(); for(auto&l:S.L[2*X]) P.push_back({l,0}); const auto&R=S.L[2*X+1]; for(int j=(int)R.size()-1;j>=0;j--){ if(S.mid && j+1==(int)R.size() && R[j]==S.f) continue; P.push_back({S.N-R[j],1}); } }
@@ -123,21 +125,31 @@ static bool f4Checks(Ctx&c,const State&S){
     vector<Mono> Rh=XX; if(X==1) for(auto&m:Rh) m.c=-m.c;
     if(!checkIdentity(c,S,T,Rh,X?"F4b-B":"F4b-A")) return false; }
   return true; }
+#include "compat.h"
+#include "compat2.h"
+static int THETA=5; static bool PENDING=false; static V PENDH;
 static bool checks(Ctx&c,const State&S){
   bool full=S.stop||S.mid;
+  knownPts(S,0,PT[0]); knownPts(S,1,PT[1]);
+  // every check is run; one that meets an undecided comparison is put aside, and the split is only made if no check rejects the whole region
+  map<V,int> pend; bool ok=true; bool force=false; V fh;
+  auto ds=[&](const V&h,int w){ V a=h; for(int i=0;i<MD;i++) if(a[i]){ if(a[i]<0) a=V()-a; break; } pend[a]+=w; };
   // exclude A-type == B-type
   for(int i=0;i<(int)W.size();i++) for(int j=0;j<(int)W.size();j++){ if(W[i].sg!=1||W[j].sg!=-1) continue;
-    for(int t=0;t<2;t++){ V a=W[i].p-(t?W[j].q:W[j].p), b=W[i].q-(t?W[j].p:W[j].q); if(qzero(c,a)&&qzero(c,b)) return false; } }
-  knownPts(S,0,PT[0]); knownPts(S,1,PT[1]);
-  for(auto&w:W) if(!checkType(c,S,w.p,w.q,full)) return false;
+    for(int t=0;t<2;t++){ V a=W[i].p-(t?W[j].q:W[j].p), b=W[i].q-(t?W[j].p:W[j].q); if(isNull(a)&&isNull(b)) return false;
+      try{ if(trysign(c,b)==0){ if(qzero(c,a)) return false; } else if(qzero(c,a)&&qzero(c,b)) return false; }catch(Undec&u){ ds(u.h,1); } } }
+#define DEFER(expr,w) { try{ ok=(expr); }catch(Undec&u){ ds(u.h,w); ok=true; } if(!ok) return false; }
+  for(auto&w:W) DEFER(checkType(c,S,w.p,w.q,full),4)
   for(int X=0;X<2;X++){ const auto&P=PT[X];
     for(size_t i=0;i<P.size();i++) for(size_t j=i+2;j<P.size();j++){
       if(!full){ int t=trysign(c,P[j].pos-P[i].pos-(S.N-S.f)); if(t==2||t<0) continue; }
-      for(size_t k=i+1;k<j;k++) if(!checkType(c,S,P[k].pos-P[i].pos,P[j].pos-P[k].pos,full)) return false;
+      for(size_t k=i+1;k<j;k++) DEFER(checkType(c,S,P[k].pos-P[i].pos,P[j].pos-P[k].pos,full),1)
     }
   }
-  if(!layerChecks(c,S)) return false;
-  if(USEF4){ if(!f4Checks(c,S)) return false; State S2=S; swap(S2.L[2],S2.L[3]); if(!(S2.L[2]==S.L[2]&&S2.L[3]==S.L[3])) if(!f4Checks(c,S2)) return false; }
+  DEFER(layerChecks(c,S),2)
+  if(USEC) DEFER(compat(c,S),2)
+  if(USEF4){ DEFER(f4Checks(c,S),2) State S2=S; swap(S2.L[2],S2.L[3]); if(!(S2.L[2]==S.L[2]&&S2.L[3]==S.L[3])) DEFER(f4Checks(c,S2),2) }
+  PENDING=false; if(!pend.empty()){ V b; int bw=-1; for(auto&x:pend) if(x.second>bw){bw=x.second;b=x.first;} if(full||bw>=THETA) throw Undec{b,0}; PENDING=true; PENDH=b; }
   return true;
 }
 static string fs(const V&v){ string s="("; for(int i=0;i<DIMG;i++){ s+=to_string(v[i]); if(i+1<DIMG) s+=","; } return s+")"; }
@@ -146,9 +158,10 @@ static void dumpState(const State&S,const char*tag){
   const char* nm[4]={"AL","AR","BL","BR"}; for(int k=0;k<4;k++){ fprintf(logf_,"  %s:",nm[k]); for(auto&x:S.L[k]) fprintf(logf_," %s",fs(x).c_str()); fprintf(logf_,"\n"); }
   fprintf(logf_,"  gens:"); for(auto&g:S.R.gens) fprintf(logf_," %s",fs(g).c_str()); fprintf(logf_,"\n");
 }
+static ll PROFN=0;
 static void process(State S);
 static void refineAndGo(const State&S,const Undec&u){
-  nSplit++;
+  nSplit++; if(getenv("DBG")) fprintf(stderr,"SPLIT depth=%d dim=%d gens=%zu nL=%zu %zu %zu %zu str=%zu h=%s\n",S.depth,S.R.dim,S.R.gens.size(),S.L[0].size(),S.L[1].size(),S.L[2].size(),S.L[3].size(),S.R.strict.size(),fs(u.h).c_str());
   int o=u.opts; if(o==0){ int oo; signInfo(S.R,u.h,oo); o=oo; }
   if(o&1){ State T=S; T.R=S.R.addStrict(V()-u.h); if(T.R.feasible()) process(T); }
   if(o&2){ State T=S; T.R=S.R.addEq(u.h); if(T.R.feasible()) process(T); }
@@ -162,10 +175,10 @@ static bool onTarget(const State&S){
   for(int k=0;k<4;k++){ auto&T=(k<2)?inA:inB; vector<ll> want; for(ll d=0;d<=f;d++){ ll pos=(k%2)?N-d:d; if(T[pos]) want.push_back(d);} vector<ll> have; for(auto&x:S.L[k]) have.push_back(ev(x)); if(want!=have) return false; }
   return true; }
 static void process(State S){
-  nNodes++;
+  nNodes++; if(PROFN && nNodes>PROFN){ fprintf(stderr,"PROFILE STOP splits=%lld nine=%lld crej=%lld csplit=%lld\n",nSplit,nNine,nCompatRej,nCompatSplit); exit(9); }
   bool OT=onTarget(S); if(OT) fprintf(logf_,"[on target node depth=%d f=%lld stop=%d mid=%d]\n",S.depth,ev(S.f),S.stop,S.mid);
   if(nNodes%100000==0){ fprintf(logf_,"  ..nodes=%lld splits=%lld nine=%lld unf=%lld\n",nNodes,nSplit,nNine,nUnfinished); fflush(logf_);}
-  Ctx c; c.R=&S.R; OTG=OT;
+  Ctx c(&S.R); OTG=OT;
   vector<State> kids;
   try{
     if(!checks(c,S)){ nPruned++; if(OT) fprintf(logf_,"  target pruned by checks\n"); return; }
@@ -180,12 +193,12 @@ static void process(State S){
       if(nA!=nB){ nPruned++; if(OT) fprintf(logf_,"  target pruned size\n"); return; }
       if(nA==9){ nNine++; return; }
       nCounter++; dumpState(S,"COUNTEREXAMPLE?"); return; }
-    if(nA>MAXPTS||nB>MAXPTS){ nUnfinished++; dumpState(S,"UNFINISHED"); return; }
+    if(nA>MAXPTS||nB>MAXPTS){ if(PENDING) throw Undec{PENDH,0}; nUnfinished++; dumpState(S,"UNFINISHED"); return; }
     // STOP child
     { State T=S; T.stop=true; T.depth++; kids.push_back(T); }
     // candidates
     vector<V> cand; set<V> seen;
-    auto addc=[&](const V&x){ if(seen.count(x)) return; seen.insert(x); int t=qsign(c,x-S.f); if(t<=0) return; int u=trysign(c,S.N-2*x); if(u==-1) return; cand.push_back(x); };
+    auto addc=[&](const V&x){ if(seen.count(x)) return; seen.insert(x); int t=trysign(c,x-S.f); if(t<=0) return; int u=trysign(c,S.N-2*x); if(u==-1) return; cand.push_back(x); };
     for(auto&s:sides) addc(S.N-s);
     for(int X=0;X<2;X++) for(auto&u:S.L[2*X]) for(auto&v:S.L[2*X+1]) if(!isNull(u)&&!isNull(v)) addc(u+v);
     bool symId=symmetricIdentical(S);
@@ -199,6 +212,7 @@ static void process(State S){
         if(!R2.feasible()) continue;
         for(int msk=1;msk<16;msk++){
           if(midc){ if(((msk>>0)&1)!=((msk>>1)&1) || ((msk>>2)&1)!=((msk>>3)&1)) continue; }
+          if(MIR){ int a=msk&3,b=msk>>2; if(a==2&&S.L[0]==S.L[1]) continue; if(b==2&&S.L[2]==S.L[3]) continue; }
           State T=S; T.R=R2; T.f=x; T.mid=midc; T.depth++;
           for(int k=0;k<4;k++) if(msk>>k&1) T.L[k].push_back(x);
           if(symId && msk==15){
@@ -217,7 +231,7 @@ int main(int argc,char**argv){
   // input: one family line on stdin ; args: maxpts
   if(argc>1) MAXPTS=atoi(argv[1]);
   if(getenv("POINT")){ HAVEPT=true; istringstream ps(getenv("POINT")); for(int i=0;i<MD;i++) ps>>PTV[i]; }
-  if(getenv("SHOW")) SHOW=true; if(getenv("NOF4")) USEF4=false;
+  initC(); if(getenv("THETA")) THETA=atoi(getenv("THETA")); if(getenv("PROFN")) PROFN=atoll(getenv("PROFN")); if(getenv("SHOW")) SHOW=true; if(getenv("NOMIR")) MIR=false; if(getenv("NOC")) USEC=false; if(getenv("NOF4")) USEF4=false;
   if(getenv("TRACE")){ TRACE=true; istringstream ts(getenv("TRACE")); for(int i=0;i<MD;i++) ts>>TG[i]; int x; string tok; ts>>tok; while(ts>>tok){ if(tok=="|") break; TA_.push_back(stoi(tok)); } while(ts>>tok) TB_.push_back(stoi(tok)); }
   string line; int ln=0; int lineFilter=-1; if(argc>2) lineFilter=atoi(argv[2]);
   while(getline(cin,line)){ ln++; if(lineFilter>0&&ln!=lineFilter) continue;
@@ -242,13 +256,13 @@ int main(int argc,char**argv){
           V w; for(int k2=0;k2<d;k2++){ vector<vector<LL>> A(d-1); for(int i=0;i<d-1;i++) for(int j=0;j<d;j++) if(j!=k2) A[i].push_back(M[i][j]); LL dt=(d-1==0)?1:det(A); if(k2%2) dt=-dt; w=w+((ll)dt)*R0.gens[basis[k2]]; }
           w=primitive(w); bool pos=false,neg=false; for(auto&g:R0.gens){ int s=sgnDot(w,g); if(s>0)pos=true; if(s<0)neg=true; }
           if(pos&&neg) return; if(!pos&&!neg) return; if(neg) w=V()-w;
-          R0.cons.push_back(w); return; }
+          R0.cons.push_back(w); if(CHKDD) R0.consAll.push_back(w); return; }
         for(int t=st;t<r;t++){ idx[k]=t; rec(t+1,k+1);} };
       rec(0,0);
     }
     for(int i=0;i<2*m;i++){ R0=R0.addStrict(e(i)); }
     for(auto&w:W){ R0=R0.addStrict(w.p); R0=R0.addStrict(w.q); }
-    nNodes=nSplit=nNine=nUnfinished=nCounter=nPruned=nStop=0;
+    nNodes=nSplit=nNine=nUnfinished=nCounter=nPruned=nStop=0; nCompatRej=nCompatSplit=nCompatFail=0;
     auto t0=clock();
     if(R0.feasible()){
       vector<V> spans; for(auto&w:W){ V s=w.p+w.q; if(find(spans.begin(),spans.end(),s)==spans.end()) spans.push_back(s);}
@@ -260,7 +274,7 @@ int main(int argc,char**argv){
         process(S);
       }
     }
-    printf("line %d m=%d dim=%d nodes=%lld splits=%lld stopleaves=%lld nine=%lld unfinished=%lld counter=%lld time=%.2f\n",ln,m,d,nNodes,nSplit,nStop,nNine,nUnfinished,nCounter,(double)(clock()-t0)/CLOCKS_PER_SEC);
-    fflush(stdout);
+    printf("line %d m=%d dim=%d nodes=%lld splits=%lld stopleaves=%lld nine=%lld unfinished=%lld counter=%lld time=%.2f crej=%lld csplit=%lld cfail=%lld\n",ln,m,d,nNodes,nSplit,nStop,nNine,nUnfinished,nCounter,(double)(clock()-t0)/CLOCKS_PER_SEC,nCompatRej,nCompatSplit,nCompatFail);
+    fflush(stdout); if(CHKDD) fprintf(stderr,"adjacency checks %lld\n",nChk);
   }
 }

@@ -56,6 +56,6 @@ This rests on the parity rule, the scale and ends lemmas of note 16 (both checke
 
 A second program, in exact arithmetic, gives the same result for the families. The special directions were confirmed by a search that does not use section 1.
 
-*Update, 26 December 2026:* a [second search](../computations/independent_check/README.md), written separately by Claude from the statements only, gives the same configurations and the same result.
+*Update, 27 December 2026:* a [second search](../computations/independent_check/README.md), written separately by Claude, gives the same configurations and the same result.
 
 **Six unmatched triples** are treated in [note 19](19_six_triples.md).

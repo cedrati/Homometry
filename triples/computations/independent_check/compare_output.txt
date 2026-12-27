@@ -1,6 +1,6 @@
-4 triples: 5 families in the first list, 3 in the second
-  first in second: 2000 points, 0 not covered
-  second in first: 1200 points, 0 not covered
-5 triples: 22 families in the first list, 19 in the second
-  first in second: 8800 points, 0 not covered
-  second in first: 7600 points, 0 not covered
+first in second: 5 families, 50 points, 0 not covered
+second in first: 3 families, 30 points, 0 not covered
+first in second: 22 families, 220 points, 0 not covered
+second in first: 19 families, 190 points, 0 not covered
+first in second: 3131 families, 31310 points, 0 not covered
+second in first: 512 families, 5120 points, 0 not covered

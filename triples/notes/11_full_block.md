@@ -98,7 +98,7 @@ This recurrence is not new in spirit. It is a one-dimensional binary instance of
 - M. Guizar-Sicairos, J. R. Fienup, [Holography with extended reference by autocorrelation linear differential operation](https://www.osapublishing.org/abstract.cfm?uri=oe-15-26-17592), 2007.
 - D. A. Barmherzig et al., [Holographic phase retrieval and reference design](https://arxiv.org/pdf/1901.06453), 2019.
 
-The ambiguities of one-dimensional phase retrieval, and ways to remove them with known signal values, are studied by $R$. Beinert and $G$. Plonka ([Ambiguities in one-dimensional discrete phase retrieval](https://num.math.uni-goettingen.de/plonka/pdfs/Beinert_Plonka.pdf)). Theorem 3 differs in one respect: the competing set $S'$ is not assumed to have a clean edge. Whether it follows from their results remains to be checked.
+The ambiguities of one-dimensional phase retrieval, and ways to remove them with known signal values, are studied by R. Beinert and G. Plonka ([Ambiguities in one-dimensional discrete phase retrieval](https://num.math.uni-goettingen.de/plonka/pdfs/Beinert_Plonka.pdf)). Theorem 3 differs in one respect: the competing set $S'$ is not assumed to have a clean edge. Whether it follows from their results remains to be checked.
 
 **Simulation.** With $K = 8$ and $N = 40$, we added independent Gaussian noise to each distance count and chose the closest candidate. A clean edge brings no visible gain over random edges: exact recovery is 82% against 86% at noise level 0.5. It removes exact twins, but these are rare here (8 candidates out of 16,384).
 
@@ -110,9 +110,9 @@ The ambiguities of one-dimensional phase retrieval, and ways to remove them with
 
 ## References
 
-- $J$. Rosenblatt, $P$. Seymour, The structure of homometric sets, 1982.
+- J. Rosenblatt, P. Seymour, The structure of homometric sets, 1982.
 - D. Rautenbach, E. Triesch, Reconstruction up to isometries, Discrete Mathematics 259 (2002), 331–336.
-- $A$. $J$. Radcliffe, $A$. $D$. Scott, [Reconstructing subsets of reals](https://people.maths.ox.ac.uk/scott/Papers/zqr.pdf), 1999.
+- A. J. Radcliffe, A. D. Scott, [Reconstructing subsets of reals](https://people.maths.ox.ac.uk/scott/Papers/zqr.pdf), 1999.
 - P. Jaming, M. Kolountzakis, [Reconstruction of functions from their triple correlations](https://arxiv.org/abs/math/0207051), 2003.
 
 We consulted these works mostly through abstracts and excerpts.

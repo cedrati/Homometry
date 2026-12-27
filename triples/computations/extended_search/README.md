@@ -24,6 +24,6 @@ g++ -O3 -march=native -pthread scale.cpp -o scale
 ```
 
 - **Result:** for diameters 5 to 31, 73 pairs have g > 1, and in every one of them the sets are multiples of g. No counterexample.
-- The statement now has a written proof: see the [scale lemma](../../notes/16_scale_lemma.md).
+- The statement now has a proof, checked in Lean: see the [scale lemma](../../notes/16_scale_lemma.md).
 
 `ends.cpp` tests the stronger "ends lemma" of the same note on every position of every pair: 87,807 pairs of diameter 5 to 30, no violation. Output: `ends_output_5_to_30.txt`.

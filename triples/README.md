@@ -2,7 +2,7 @@
 
 Two sets are *homometric* when they have the same distances. When they also have different shapes, we call them twins. This folder answers one question: **how many of their triples must differ?**
 
-**At least 4.** And from 10 points up, at least 7, according to a computer search.
+**At least 4.** And from 10 points up, at least 7, according to two separately written computer searches.
 
 ```mermaid
 flowchart TD
@@ -26,7 +26,7 @@ flowchart TD
 | [Identical ends](notes/17_identical_ends.md) | English | Why 4 or 5 unmatched triples force 9 points |
 | [Six triples](notes/19_six_triples.md) | English | The computer search that gives at least 7 from 10 points up |
 | [Three-point factors](notes/18_three_point_factors.md) | English | Why pairs with 4 to 6 unmatched triples are made of two factors with three points |
-| [Moving a part](notes/22_moved_part.md) | English | The family as one necklace cut at two places, or one tile that moves; what remains for the uniqueness of 7 |
+| [Moving a part](notes/22_moved_part.md) | English | The family as one necklace cut at two places, or one tile that moves; what remains for the uniqueness of 7; the gap between 7 and 10 |
 | [Only one twin](notes/23_single_twin.md) | English | Each member of the family with seven has exactly one twin, for every size |
 | ⭐ [Long middle](notes/24_long_middle_tiles.md) | English | With a long full middle and ends of any size, only the family has exactly 7 (rests on a computer search) |
 | [Why at least 7](notes/29_at_least_seven.md) | English | With a long full middle: the hexagon, the short triples and the long ones that pay for them |
@@ -55,13 +55,13 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-7 | TRI-3 holds in any dimension when the difference *vectors* agree | `WRITTEN_PROOF` | note 08 |
 | TRI-8 | If $m$ triples are unmatched, at least $m(n-3)/4$ quadruples are too | `WRITTEN_PROOF` | note 08 |
 | TRI-9 | The longest unmatched side equals the diameter | `WRITTEN_PROOF` | note 02 |
-| TRI-10 | From 10 points up, at least 7 triples are unmatched. Pairs with 4 to 6 have 9 points | `COMPUTED`: search with no bound on the size, exact certificates; not checked by others | note 19, [programs](computations/six_triples/README.md) |
+| TRI-10 | From 10 points up, at least 7 triples are unmatched. Pairs with 4 to 6 have 9 points | `COMPUTED`: search with no bound on the size, exact certificates. A [second search](computations/independent_check/README.md), written separately, gives the same lists and the same result. Both are by Claude | note 19, [programs](computations/six_triples/README.md) |
 | TRI-23 | The family of TRI-4 is a tiling by $\lbrace0, 1, 5\rbrace$ with one gap, for every $n \ge 10$ | `LEAN_VERIFIED` for the identity | `Brique.pavage`, note 20 |
 | TRI-21 | From 10 points up, the family of TRI-4 is the only one with exactly 7, up to scaling | `CONJECTURE`; no exception known | main note |
 | TRI-11 | Scale lemma: if all unmatched sides are multiples of $g$, so are the sets | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 31](computations/extended_search/README.md) | `Echelle.echelle`, note 16, main note (Theorem 5) |
 | TRI-18 | Ends lemma: the sides of the unmatched triples generate all positions, starting from the two ends | `LEAN_VERIFIED`; also tested on [all pairs up to diameter 30](computations/extended_search/README.md) | `Echelle.bouts`, note 16 |
 | TRI-19 | If $t(P) = t(Q) = 1$, both factors have three points, so $n = 9$ and $m \le 6$ | `WRITTEN_PROOF` | note 18 |
-| TRI-20 | Rigidity: if $m \le 6$, then $A$ and $B$ have a factorization with $t(P) = t(Q) = 1$, that is with three points in each factor. Other factorizations of the same sets can have more | `COMPUTED`, same search as TRI-10 | notes 18 and 19 |
+| TRI-20 | Rigidity: if $m \le 6$, then $A$ and $B$ have a factorization with $t(P) = t(Q) = 1$, that is with three points in each factor. Other factorizations of the same sets can have more | `COMPUTED`, first search of TRI-10 | notes 18 and 19 |
 | TRI-22 | Closing rule: two three-point factors with the right ratio and the right unmatched triples determine the pair | `WRITTEN_PROOF` | note 19 |
 | TRI-14 | The conjecture on 7 holds for "separated scales": $A = P + MQ$, $B = P - MQ$ with $M \gt 2\cdot\mathrm{diam}(P)$. There $m = 6$ with 9 points, and $m \ge 12$ otherwise | `WRITTEN_PROOF` | main note, Theorem 4 |
 | TRI-15 | With a long full block, triples can only differ near the ends, whatever the length of the block | `LEAN_VERIFIED` for the main statement | `BlocPlein.bloc_plein`, note 11 |
@@ -118,17 +118,16 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 
 ## Limits, dead ends and corrections
 
-- The bound 7 rests on programs written by Claude. The uniqueness of the family with 7 is open in general. For sets with a long full middle it rests on a search that no one else has reproduced (note 24).
-- The result for 4 and 5 unmatched triples depends on programs. Separately written ones [agree](computations/independent_check/README.md), but all were written by Claude. For 6, the second search is not finished.
+- The bound 7 rests on programs. Two separately written sets [agree](computations/independent_check/README.md) for 4, 5 and 6 unmatched triples, but both were written by Claude, and they share some rules. The uniqueness of the family with 7 is open in general. For sets with a long full middle it rests on a search that no one else has reproduced (note 24).
 - The enumeration up to diameter 27 groups sets by a 64-bit fingerprint and does not recheck the distances.
 - An earlier claim that 5 unmatched triples never occur was wrong: they do, at 9 points.
 - A proposed coprimality lemma for the scale problem was refuted.
 - A first conjecture on deep twins, published on 26 December 2026, was refuted the same day by a larger search (TRI-40).
 - Building the pairs from their ends without a list of configurations is [too slow](computations/six_triples/first_attempt/README.md) for 6 unmatched triples.
-- Two approaches lead nowhere so far: one-variable derivatives, and quadruples modulo 9.
+- Some approaches lead nowhere so far: one-variable derivatives, quadruples modulo 9, and those listed in [note 30](notes/30_counting_by_three.md), section 6.
 
 ## Next steps
 
-1. Have the search for 4, 5 and 6 unmatched triples checked by a program written by someone else.
+1. Have the search for 4, 5 and 6 unmatched triples checked by someone else than Claude, or by Lean.
 2. Settle whether the family with exactly 7 is unique. [Note 24](notes/24_long_middle_tiles.md) treats the sets with a long full middle; for the others, [note 22](notes/22_moved_part.md) reduces it to two statements. The search of note 24 should be repeated by a program written by someone else.
 3. Have the main note reviewed by a specialist.
