@@ -1,0 +1,13 @@
+balanced triples: formula checked on 3000 random sets
+family with 7, 10 points: largest |F| / 24 = 2.493
+family with 7, 11 points: largest |F| / 24 = 2.512
+family with 7, 12 points: largest |F| / 24 = 2.667
+family with 7, 13 points: largest |F| / 24 = 2.550
+family with 7, 14 points: largest |F| / 24 = 2.563
+family with 7, 15 points: largest |F| / 24 = 1.949
+family with 7, 16 points: largest |F| / 24 = 2.667
+family with 7, 17 points: largest |F| / 24 = 2.591
+family with 7, 18 points: largest |F| / 24 = 2.100
+family with 7, 19 points: largest |F| / 24 = 2.604
+family with 7, 20 points: largest |F| / 24 = 2.667
+family with 7, 21 points: largest |F| / 24 = 2.245

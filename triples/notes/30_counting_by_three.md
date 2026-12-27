@@ -39,6 +39,8 @@ $$T(A) - T(B) = \tfrac{3}{2}\delta, \qquad \delta = r_{0}r_{1}r_{2} - s_{0}s_{1}
 
 It remains to show that 4 divides $\delta$, that 9 divides it if $3 \nmid n$, and that 3 divides it if $3 \mid n$ and $9 \nmid n$.
 
+**A shortcut for the factor 3** *(added on 27 December 2026).* For three points, count 1, take away 1 for each pair with equal remainders, and add 3 if the three remainders are equal. The result is 1 if the triple is balanced, and 0 if not. The first two parts only depend on the distances. So $T(A) - T(B)$ is 3 times the difference of the numbers of triples with three equal remainders. This shows at once that it is a multiple of 3. The same function, "all equal or all different modulo 3", is used for sunflower-free families in recent work on tensors ([Maaz](https://www.mmaaz.ca/writings/tensorgeometry.html), read through a summary).
+
 **A shift.** Put $a = s_{0} - r_{0}$, $b = s_{1} - r_{0}$, $c = s_{2} - r_{0}$, $x = r_{1} - r_{0}$, $y = r_{2} - r_{0}$. Then
 
 $$x + y = a + b + c, \qquad xy = ab + bc + ca, \qquad \delta = -abc.$$
@@ -138,6 +140,7 @@ $K(P)$ is always even, because $M_{1} \equiv M_{2} \equiv M_{3}$ modulo 2. So **
 - **Tomography.** Reading $F$ along lines, like a scanner, gives again the balance of the sides ([note 24](24_long_middle_tiles.md)), and less than the parity rule. This is an observation, not a theorem.
 - **The border alone.** With $Q = 1 + y + y^{3}$ and $P = 1 + y^{2} + y^{3} + y^{4} + y^{5} + y^{12}$, we have $e = 4$, the smallest value, but $m = 35$ (the axes are not empty here). The border does not control the inside: a proof must enter the inner rings.
 - **Large sets, large norms.** One could hope that some size of $F$ grows with $n$. It does not: in the family with seven, the sum of the absolute values is 168 for every $n$.
+- **A price** *(added on 27 December 2026).* In the same work on tensors, an impossibility is proved by one "price": a function that respects products. Here $F$ is a product too, and $24m \ge \lvert F(x, y, z)\rvert$ whenever $\lvert x\rvert = \lvert y\rvert = \lvert z\rvert = 1$. By a classical theorem of Gelfand, the linear functions that respect products and never exceed the sum of the absolute values are exactly these values at one point. For the family with 7, from 10 to 21 points, the best point only gives $m \ge 2$ or $m \ge 3$ ([numerical](../computations/mod_three/price_output.txt)). So prices of this kind cannot prove the bound 7.
 
 ## 7. What is open
 
