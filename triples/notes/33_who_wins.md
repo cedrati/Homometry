@@ -41,11 +41,11 @@ Extend $f$ to an even function on the line. It is then convex.
 
 > **Lemma 2.** Let $X$ and $Y$ be two triples of real numbers with the same sum and the same product. If $X_{1}X_{2} + X_{2}X_{3} + X_{3}X_{1} \ge Y_{1}Y_{2} + Y_{2}Y_{3} + Y_{3}Y_{1}$, then $\sum f(X_{j}) \le \sum f(Y_{j})$.
 
-*Proof.* Changing all signs, we may suppose that the sum $S$ is $\ge 0$. Let $K \ge 0$ be the difference of the two middle coefficients. Then $\prod (x - X_{j}) = \prod (x - Y_{j}) + Kx$.
+*Proof.* Changing all signs, we may suppose that we have $S \ge 0$ for the sum $S$. Let $K \ge 0$ be the difference of the two middle coefficients. Then $\prod (x - X_{j}) = \prod (x - Y_{j}) + Kx$.
 
-*If the product is $\le 0$*, write $X = (a, b, -c)$ and $Y = (a', b', -c')$ with $a \ge b \ge 0$, $c \ge 0$, and the same for $Y$. Taking $x = a$, then $x = -c'$, in the identity gives $a' \ge a$ and $c' \ge c$. As $a + b = S + c$ and $a' + b' = S + c'$, the absolute values of $Y$ weakly majorize those of $X$. This is enough, because $f$ is convex and does not decrease on $[0, \infty)$.
+*If the product is negative or 0*, write $X = (a, b, -c)$ and $Y = (a', b', -c')$ with $a \ge b \ge 0$, $c \ge 0$, and the same for $Y$. Taking $x = a$, then $x = -c'$, in the identity gives $a' \ge a$ and $c' \ge c$. As $a + b = S + c$ and $a' + b' = S + c'$, the absolute values of $Y$ weakly majorize those of $X$. This is enough, because $f$ is convex and does not decrease on $[0, \infty)$.
 
-*If the product is $\gt 0$*, each triple is either made of three positive numbers, or of one positive and two negative numbers.
+*If the product is positive*, each triple is either made of three positive numbers, or of one positive and two negative numbers.
 
 - Both of the second kind: the same method works.
 - $X$ of the first kind, $Y$ of the second: the positive number of $Y$ is at least $S = X_{1} + X_{2} + X_{3}$, and weak majorization holds again. The opposite case is impossible, by the signs of the middle coefficients.
