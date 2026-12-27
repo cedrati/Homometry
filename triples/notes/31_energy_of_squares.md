@@ -85,11 +85,11 @@ We also searched for simple witnesses, with a three-point relaxation that does n
 
 ## 4. The witness with squares
 
-Now we look for an identity $E - c\,w_{t}^{2} = \sum g_{i}^{2}$, valid for all homometric pairs of given $n$ and $D$. The $g_{i}$ are polynomials of degree at most 3 in the indicator variables of $A$ and $B$, and they change sign when $A$ and $B$ are exchanged. The identity is taken modulo the equations of the problem, up to degree 6. It gives $E \ge c$ as soon as $w_{t} \ne 0$.
+Now we look for an identity $E - c\thinspace w_{t}^{2} = \sum g_{i}^{2}$, valid for all homometric pairs of given $n$ and $D$. The $g_{i}$ are polynomials of degree at most 3 in the indicator variables of $A$ and $B$, and they change sign when $A$ and $B$ are exchanged. The identity is taken modulo the equations of the problem, up to degree 6. It gives $E \ge c$ as soon as $w_{t} \ne 0$.
 
 > **Lemma 3.** Fix $n$ and $D$. If the vectors $w$ of the pairs of twins are linearly independent, there is such an identity on the set of these pairs, with $c$ the smallest $E/w_{t}^{2}$ over the pairs with $w_{t} \ne 0$, and with $g_{i}$ linear in $w$.
 
-*Proof.* For each pair $p$, independence gives a linear form $u_{p}$ equal to 1 on $w(p)$ and 0 on the other vectors. Take $g_{p} = \sqrt{E(p) - c\,w_{t}(p)^{2}}\,u_{p}$. ∎
+*Proof.* For each pair $p$, independence gives a linear form $u_{p}$ equal to 1 on $w(p)$ and 0 on the other vectors. Take $g_{p} = \sqrt{E(p) - c\thinspace w_{t}(p)^{2}}\thinspace u_{p}$. ∎
 
 This is ordinary interpolation on a finite set.
 
@@ -112,10 +112,10 @@ For (7, 12), 28 types occur in the two pairs. The bound is the true value for 24
 
 For $n = 9$, $D = 11$, the only pair is
 
-- $A = \{0, 1, 2, 3, 4, 6, 7, 8, 11\}$
-- $B = \{0, 1, 4, 5, 6, 7, 8, 9, 11\}$
+- $A = \lbrace 0, 1, 2, 3, 4, 6, 7, 8, 11\rbrace$
+- $B = \lbrace 0, 1, 4, 5, 6, 7, 8, 9, 11\rbrace$
 
-With $P = \{0, 1, 4\}$ and $Q = \{0, 2, 7\}$, one is $P + Q$ and the other is $P - Q$, up to a shift.
+With $P = \lbrace 0, 1, 4\rbrace$ and $Q = \lbrace 0, 2, 7\rbrace$, one is $P + Q$ and the other is $P - Q$, up to a shift.
 
 Its unmatched types are (1, 5), (2, 4), (3, 8), (1, 9) on one side and (1, 2), (5, 6), (4, 6), (1, 8) on the other. Once $w_{(1,2)}^{2} = 1$ is imposed, the solution found satisfies $w_{s} = \pm w_{(1,2)}$ for these eight types, with the signs of the real pair, and $w_{s} = 0$ for the others. So $E = 8$. The solution seems to be unique (numerical test in three random directions).
 

@@ -50,7 +50,7 @@ This is not a general rule for twins. Among the 26,209 pairs of diameter at most
 
 The classical formula of Axilrod and Teller gives, for three atoms with distances $x, y, z$ and angles $\gamma_{1}, \gamma_{2}, \gamma_{3}$, the energy
 
-$$C\,\frac{1 + 3\cos\gamma_{1}\cos\gamma_{2}\cos\gamma_{3}}{(xyz)^{3}}, \qquad C \gt 0.$$
+$$C\thinspace \frac{1 + 3\cos\gamma_{1}\cos\gamma_{2}\cos\gamma_{3}}{(xyz)^{3}}, \qquad C \gt 0.$$
 
 For aligned atoms this is $-2C/(xyz)^{3}$. So, by the theorem with $s = -3$, **$B$ has the lower three-body energy, for every $n \ge 10$ and every step between the points**. In Lean, `ThreeBody.energy_lt` starts from the formula with its cosines.
 
