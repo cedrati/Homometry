@@ -66,6 +66,20 @@ We found no list of homometric sets that also counts unmatched triples (searches
 
 The [main note](triples/notes/01_main_note.md) lists its own references, including the closest recent work we found.
 
+## Energies and three bodies (notes 31 and 32)
+
+| Reference | Why it matters here |
+| --- | --- |
+| Huang, von Lilienfeld, *Understanding molecular representations in machine learning: The role of uniqueness and target similarity*, J. Chem. Phys. 145 (2016), 161102 ([arXiv](https://arxiv.org/abs/1608.06194)) | Homometric clusters of four argon atoms, separated only by a three-body energy. Read in part |
+| Stillinger, Torquato, *Structural degeneracy in pair distance distributions*, J. Chem. Phys. 150 (2019), 204125 ([PDF](https://fhstillinger.github.io/FrankStillingerWebsite/fhspapers/fhspaper404.pdf)) | Three-body forces and sets with the same distances. Read in part |
+| Jiao, Stillinger, Torquato, *Geometrical Ambiguity of Pair Statistics. I. Point Configurations* (2010) ([arXiv](https://arxiv.org/abs/0908.1366)) | Examples in the plane and in space. Read in part |
+| Axilrod, Teller, *Interaction of the van der Waals Type Between Three Atoms*, J. Chem. Phys. 11 (1943), 299 | The three-body formula of note 32. Not read; the formula is quoted in later papers |
+| Kumar, Meath, Mol. Phys. 54 (1985), 823 | Credited with the constant 518.3 for argon. Not read; the value is in Table V of Tang et al. ([arXiv](https://arxiv.org/abs/1201.1532)) |
+| Musin, *Majorization and minimal energy on spheres* (2020) ([arXiv](https://arxiv.org/abs/2001.04067)) | Majorization to compare energies, for forces between two points. Read in part |
+| Kurlin, *Simplexwise Distance Distributions for finite spaces with metrics and measures* (2023) ([arXiv](https://arxiv.org/abs/2303.14161)) | Distances between descriptions of sets by their groups of points. Abstract and excerpts read |
+| Dakić, *On the Turnpike Problem*, PhD thesis, Simon Fraser University (2000) | Semidefinite relaxations, in levels, for the reconstruction from distances. Read in part |
+| OpenAI, *An atomic certificate for triangular-lattice universal optimality* (26 September 2026) ([text](https://github.com/openai/math/tree/main/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026)) | The idea of a witness function, for note 31. Introduction, overview and one section read |
+
 ## Tools from number theory
 
 | ID | Reference | Link | Used for |

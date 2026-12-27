@@ -1,0 +1,14 @@
+n 10 D 15 pairs 8 smallest E 16 ceiling for the worst pair with its best type: 10.75
+n 10 D 16 pairs 10 smallest E 30 ceiling for the worst pair with its best type: 16.00
+n 10 D 17 pairs 16 smallest E 26 ceiling for the worst pair with its best type: 9.29
+n 10 D 18 pairs 33 smallest E 24 ceiling for the worst pair with its best type: 6.34
+n 10 D 19 pairs 38 smallest E 26 ceiling for the worst pair with its best type: 5.34
+n 10 D 20 pairs 39 smallest E 28 ceiling for the worst pair with its best type: 6.31
+n 10 D 21 pairs 68 smallest E 28 ceiling for the worst pair with its best type: 3.84
+n 12 D 15 pairs 1 smallest E 20 ceiling for the worst pair with its best type: 20.00
+n 12 D 16 pairs 7 smallest E 20 ceiling for the worst pair with its best type: 16.98
+n 12 D 17 pairs 27 smallest E 16 ceiling for the worst pair with its best type: 5.99
+n 12 D 18 pairs 45 smallest E 20 ceiling for the worst pair with its best type: 4.53
+n 12 D 19 pairs 99 smallest E 20 ceiling for the worst pair with its best type: 2.52
+n 12 D 20 pairs 148 smallest E 20 ceiling for the worst pair with its best type: 2.44
+n 7 D 12 pairs 2 smallest E 16 ceiling for the worst pair with its best type: 16.00

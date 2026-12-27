@@ -1,0 +1,23 @@
+checks 1.375 -2.0
+d 3.76 C9/d^9 = 3.545508893237453 K
+10 E2 -879.0308 K E3(A) -2.824317 E3(B) -2.825984 E3A-E3B 1.666476e-03 K relative to pairs -1.90e-06 bound 14 eps 2.4237e-02 relative to E3 -5.90e-04
+11 E2 -1027.1446 K E3(A) -3.787192 E3(B) -3.788853 E3A-E3B 1.661226e-03 K relative to pairs -1.62e-06 bound 14 eps 2.4237e-02 relative to E3 -4.39e-04
+12 E2 -1175.2703 K E3(A) -4.751828 E3(B) -4.753487 E3A-E3B 1.658264e-03 K relative to pairs -1.41e-06 bound 14 eps 2.4237e-02 relative to E3 -3.49e-04
+13 E2 -1323.3996 K E3(A) -5.716965 E3(B) -5.718622 E3A-E3B 1.656574e-03 K relative to pairs -1.25e-06 bound 14 eps 2.4237e-02 relative to E3 -2.90e-04
+20 E2 -2360.3197 K E3(A) -12.474813 E3(B) -12.476467 E3A-E3B 1.654031e-03 K relative to pairs -7.01e-07 bound 14 eps 2.4237e-02 relative to E3 -1.33e-04
+50 E2 -6804.2739 K E3(A) -41.438256 E3(B) -41.439910 E3A-E3B 1.653832e-03 K relative to pairs -2.43e-07 bound 14 eps 2.4237e-02 relative to E3 -3.99e-05
+100 E2 -14210.8646 K E3(A) -89.710687 E3(B) -89.712341 E3A-E3B 1.653831e-03 K relative to pairs -1.16e-07 bound 14 eps 2.4237e-02 relative to E3 -1.84e-05
+A (4, 5) 1 -1.216e-06 K
+A (4, 11) 1 -2.466e-08 K
+A (2, 6) 1 -8.015e-06 K
+A (2, 12) 1 -1.869e-07 K
+A (1, 7) 2 -8.076e-05 K
+A (4, 8) 1 -1.252e-07 K
+B (1, 8) 1 -1.900e-05 K
+B (1, 11) 1 -3.083e-06 K
+B (5, 7) 1 -9.571e-08 K
+B (7, 8) 1 -1.196e-08 K
+B (4, 4) 1 -3.381e-06 K
+B (6, 8) 1 -2.337e-08 K
+B (2, 2) 1 -1.731e-03 K
+limit for large n 0.001653830832689268

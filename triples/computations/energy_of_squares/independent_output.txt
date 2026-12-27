@@ -1,0 +1,13 @@
+n 7 D 12 pairs 2 types 28 rank 2 independent True smallest E 16 worst pair with its best type 16.0
+n 9 D 11 pairs 1 types 8 rank 1 independent True smallest E 8 worst pair with its best type 8.0
+n 10 D 15 pairs 8 types 53 rank 8 independent True smallest E 16 worst pair with its best type 16.0
+n 10 D 16 pairs 10 types 61 rank 10 independent True smallest E 30 worst pair with its best type 30.0
+n 10 D 17 pairs 16 types 69 rank 16 independent True smallest E 26 worst pair with its best type 26.0
+n 10 D 18 pairs 33 types 79 rank 33 independent True smallest E 24 worst pair with its best type 24.0
+n 10 D 19 pairs 38 types 88 rank 38 independent True smallest E 26 worst pair with its best type 26.0
+n 10 D 20 pairs 39 types 98 rank 39 independent True smallest E 28 worst pair with its best type 28.0
+n 10 D 21 pairs 68 types 108 rank 68 independent True smallest E 28 worst pair with its best type 28.0
+n 12 D 16 pairs 7 types 54 rank 7 independent True smallest E 20 worst pair with its best type 20.0
+n 12 D 17 pairs 27 types 69 rank 27 independent True smallest E 16 worst pair with its best type 16.0
+n 12 D 18 pairs 45 types 79 rank 45 independent True smallest E 20 worst pair with its best type 20.0
+n 12 D 19 pairs 99 types 88 rank 64 independent False smallest E 20 worst pair with its best type 20.0

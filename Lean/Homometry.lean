@@ -34,6 +34,7 @@ import Homometry.Scale.Echelle2
 import Homometry.Scale.Echelle3
 import Homometry.SevenTriples.Brique
 import Homometry.SevenTriples.SeptTriplets
+import Homometry.SevenTriples.ThreeBody
 import Homometry.SevenTriples.UnJumeau
 import Homometry.SideNotes.Echange
 import Homometry.SideNotes.Etape3

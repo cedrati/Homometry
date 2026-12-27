@@ -81,6 +81,6 @@ In the second one, up to scaling: the pairs with 7 are the family, one for each 
 
 This is computed, not proved. It is stronger than "at least 7", but it does not say that the family is the only one with 7.
 
-**An image: energy.** Suppose that the energy of a set of particles is a sum over the pairs, which depends on the distances only. Then twins have the same energy. Add a sum over the triples, where each triple gives at most $\varepsilon$ in absolute value, and depends only on its shape. The matched triples cancel, so the energies of two twins differ by at most $2m\varepsilon$. For the family with 7, this is $14\varepsilon$, whatever the size.
+**An image: energy.** Suppose that the energy of a set of particles is a sum over the pairs, which depends on the distances only. Then twins have the same energy. Add a sum over the triples, where each triple gives at most $\varepsilon$ in absolute value, and depends only on its shape. The matched triples cancel, so the energies of two twins differ by at most $2m\varepsilon$. For the family with 7, this is $14\varepsilon$, whatever the size. [Note 32](32_three_body_energy.md) says which twin has the lower energy.
 
 Programs: [`moved_part`](../computations/moved_part/README.md).

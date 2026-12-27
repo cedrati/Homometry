@@ -31,6 +31,8 @@ flowchart TD
 | ⭐ [Long middle](notes/24_long_middle_tiles.md) | English | With a long full middle and ends of any size, only the family has exactly 7 (rests on a computer search) |
 | [Why at least 7](notes/29_at_least_seven.md) | English | With a long full middle: the hexagon, the short triples and the long ones that pay for them |
 | [Counting by three](notes/30_counting_by_three.md) | English | Why 9? A proof for about half of the pairs with 6 unmatched triples, and a conjecture for the others |
+| [The energy of squares](notes/31_energy_of_squares.md) | English | Another way to measure the difference between twins, and why a method of proof stops |
+| [Which twin has the lower energy?](notes/32_three_body_energy.md) | English | With the classical force between three atoms, the same twin of the family with seven always has the lower energy, for every size |
 | [The price of a twin](notes/25_price_of_a_twin.md) | English | A number read from the distances: below 1.7548…, a set has no twin |
 | [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere, in a network, in space-time: how many points must we look at together? |
 | [Twelve points](notes/26_twelve_points.md) | English | On a clock of any size, groups of at most 12 points are always enough, and 7 are not. Checked in Lean; the first part assumes a theorem of Pebody (2004) |
@@ -94,6 +96,10 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-50 | If the map of the differences is empty on its axes, $m \le 6$ and the first and last coefficients of $P$ and $Q$ are 1, the size is 9 | `CONJECTURE`; no exception among about 600,000 products with empty axes. Without the condition on the ends: `REFUTED` | note 30, Conjecture 3 |
 | TRI-51 | For twins $A = PQ$, $B = PQ^{\circ}$, the sum of the squares of the products of the three sides, over the triples of $A$ minus those of $B$, is $-4\thinspace K(P)\thinspace K(Q)$. It is a multiple of 16 | `WRITTEN_PROOF`, tested on random products | note 30, section 5 |
 | TRI-52 | From 10 points up, twins have exactly 7 unmatched triples or at least 10, except 9 with 12 points and 8 with 15 points | `CONJECTURE`; true for all pairs up to diameter 32, and for pairs with a short factor up to diameter 50 | note 22, section 6, [programs](computations/levels/README.md) |
+| TRI-53 | For two sets with the same size and the same distances, the product of the three sides, multiplied over the unmatched triples, is the same on both sides | `LEAN_VERIFIED` | `ThreeBody.unmatched_prod`, note 32 |
+| TRI-54 | In the family of TRI-4, the twin with the unmatched triple $\lbrace2, 2\rbrace$ always has the lower three-body energy (Axilrod–Teller formula, atoms on a line) | `LEAN_VERIFIED` | `ThreeBody.energy_lt`, note 32 |
+| TRI-55 | No two twins of diameter at most 27 have the same sum of $1/p^{3}$, where $p$ is the product of the sides of a triple | `COMPUTED` | note 32 |
+| TRI-56 | Among twins of diameter at most 27 with 10 to 22 points, the smallest energy of squares is 16 | `COMPUTED` | note 31 |
 | TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
 | TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |

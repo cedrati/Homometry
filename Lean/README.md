@@ -2,7 +2,7 @@
 
 All the Lean files of the project are here, sorted by theme. Lean 4.37.0, Mathlib `b19a33db`.
 
-**41 files. No `sorry`, no `native_decide`, no added axiom.** They were all recompiled from this folder on 26 December 2026. Then [`Audit.lean`](Audit.lean) checked every theorem of the library at once: only `propext`, `Classical.choice` and `Quot.sound` are used ([output](logs/Audit.log)). Lean guarantees the exact statement in the file, not a broader sentence about it.
+**42 files. No `sorry`, no `native_decide`, no added axiom.** They were all recompiled from this folder on 26 December 2026, except `ThreeBody`, added and compiled on 27 December. Then [`Audit.lean`](Audit.lean) checked every theorem of the library at once: only `propext`, `Classical.choice` and `Quot.sound` are used ([output](logs/Audit.log)). Lean guarantees the exact statement in the file, not a broader sentence about it.
 
 ## The main statement
 
@@ -19,7 +19,7 @@ In words: two finite sets of integers with the same size and the same distances 
 | Theme | Question | Notes |
 | --- | --- | --- |
 | [`AtLeastFour`](#atleastfour) | How different are twins, at least? | [02](../triples/notes/02_at_least_four.md), [30](../triples/notes/30_counting_by_three.md) |
-| [`SevenTriples`](#seventriples) | A family of twins with 7 unmatched triples | [04](../triples/notes/04_seven_triples_family.md), [20](../triples/notes/20_why_seven.md), [23](../triples/notes/23_single_twin.md) |
+| [`SevenTriples`](#seventriples) | A family of twins with 7 unmatched triples | [04](../triples/notes/04_seven_triples_family.md), [20](../triples/notes/20_why_seven.md), [23](../triples/notes/23_single_twin.md), [32](../triples/notes/32_three_body_energy.md) |
 | [`Scale`](#scale) | What the unmatched triples say about the whole set | [16](../triples/notes/16_scale_lemma.md) |
 | [`Blocks`](#blocks) | Sets with a long full middle | [11](../triples/notes/11_full_block.md), [24](../triples/notes/24_long_middle_tiles.md), [29](../triples/notes/29_at_least_seven.md) |
 | [`Price`](#price) | A number that shows that a set has no twin | [25](../triples/notes/25_price_of_a_twin.md) |
@@ -55,6 +55,7 @@ Some file and theorem names are in French.
 | [`SeptTriplets`](Homometry/SevenTriples/SeptTriplets.lean) | `SeptTriplets.homometrique`, `triplets_eq`, `sept_triplets`: the family |
 | [`Brique`](Homometry/SevenTriples/Brique.lean) | `Brique.pavage`: the family is a tiling with one gap |
 | [`UnJumeau`](Homometry/SevenTriples/UnJumeau.lean) | `UnJumeau.un_seul_jumeau`: each set of the family has exactly one twin; `B_jumeau`, `B_different` |
+| [`ThreeBody`](Homometry/SevenTriples/ThreeBody.lean) | Note 32: `ThreeBody.unmatched_prod`: twins share a product; `power_ne`, `energy_lt`: which twin has the lower three-body energy |
 
 ### Scale
 
@@ -158,6 +159,6 @@ lake env lean Lean/Audit.lean                        # the axioms of every theor
 
 ## Other files
 
-- [`logs/`](logs/): what Lean printed for each file, on 26 December 2026. The six files with no log print nothing.
+- [`logs/`](logs/): what Lean printed for each file, on 26 December 2026 (27 December for `ThreeBody` and `Audit`). The six files with no log print nothing.
 - [`claims.json`](claims.json): exact statement and scope of eight results of `Deformations`.
 - [`validation-2026-12-21/`](validation-2026-12-21/): an earlier report on these eight results. It uses the old name of the folder, `CedratiMaths`.

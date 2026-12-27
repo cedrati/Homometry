@@ -1,0 +1,7 @@
+'ThreeBody.unmatched_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeBody.sorted_of_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeBody.convex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeBody.convex_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeBody.power_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeBody.energy_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeBody.two_two' depends on axioms: [propext, Classical.choice, Quot.sound]

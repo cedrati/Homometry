@@ -1,0 +1,14 @@
+numbers p correct True
+same total product True
+1 40 largest real root -
+2 1088 largest real root -
+3 384*(n - 2)*(11*n - 60) largest real root 5.45454545454545
+4 256*(n - 2)*(n + 2)*(41*n**2 - 776) largest real root 4.35049758858601
+5 7168*(n - 5)*(n - 2)*(n - 1)*(n + 2)*(5*n**2 - 6*n - 116) largest real root 5.45386443980464
+6 100352*(n - 5)*(n - 2)**2*(n - 1)*(n + 2)**2*(n**2 - 6*n - 37) largest real root 9.78232998312527
+order: largest root 8.385164807134505 True
+order: largest root 0.0 True
+order: largest root 17.88819441731559 True
+order: largest root 1.5 True
+order: largest root -1.5 True
+n=10..17 ok
