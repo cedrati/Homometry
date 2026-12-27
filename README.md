@@ -111,6 +111,10 @@ The price does not explain the number 7, and above 1.7548… it says nothing. [R
 
 These twins also live in a sister project, [Cedra](https://github.com/cedrati/cedra). Used as windows, they draw **two different quasicrystals with exactly the same diffraction**. They can share 98 % of their points, or more, and diffraction still cannot tell them apart. Three points at a time can. [See the picture and the proof](https://github.com/cedrati/cedra/blob/main/docs/homometric-twins.md). The principle is due to Baake and Grimm (2007).
 
+## Twin knots: a conjecture that fails
+
+Knots have twins too: different knots with the same Jones polynomial. In another sister project, [Jones rational coincidences](https://github.com/cedrati/jones-rational-coincidences), we give two knots that the two moves of Lawrence and Rosenstein (2021) do not explain. So their conjecture, as stated on arXiv, is false. The proof is written, and one step is checked in Lean. **No human has reviewed it yet.**
+
 ## Deep twins: what light cannot see either
 
 X-rays bounce once. Visible light bounces many times inside a stack of thin layers, and it tells most twins apart. **But not all.** Repeat the same block at some distances, then at the opposite distances: the light that comes out is exactly the same.
