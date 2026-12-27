@@ -35,6 +35,7 @@ flowchart TD
 | [Which twin has the lower energy?](notes/32_three_body_energy.md) | English | With the classical force between three atoms, the same twin of the family with seven always has the lower energy, for every size |
 | [Who wins? A general rule](notes/33_who_wins.md) | English | For twins built from two sets that lean, the side decides which one has the larger sum, for all powers from 1 up |
 | [No winner at every width](notes/34_no_winner_at_every_width.md) | English | With a bell, neither twin wins at every width: a short remark, close to known results |
+| [A ladder of winners](notes/35_a_ladder_of_winners.md) | English | Powers, exponential, bell, counting: how often does the winner change? And why some twins need a copy |
 | [The price of a twin](notes/25_price_of_a_twin.md) | English | A number read from the distances: below 1.7548…, a set has no twin |
 | [Lengths only](notes/21_lengths_only.md) | English | On a circle, in a cube, on a sphere, in a network, in space-time: how many points must we look at together? |
 | [Twelve points](notes/26_twelve_points.md) | English | On a clock of any size, groups of at most 12 points are always enough, and 7 are not. Checked in Lean; the first part assumes a theorem of Pebody (2004) |
@@ -104,6 +105,8 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 | TRI-56 | Among twins of diameter at most 27 with 10 to 22 points, the smallest energy of squares is 16 | `COMPUTED` | note 31 |
 | TRI-57 | If $P$ and $Q$ lean to the same side, then for every $s \ge 1$ the sum of $p^{s}$ over the triples of $P + Q$ is at most the sum for $P - Q$, where $p$ is the product of the sides of a triple | `LEAN_VERIFIED` | `WhoWins.who_wins_pow`, note 33 |
 | TRI-58 | Two finite sets with the same size and the same distances, in any metric spaces, and $p$ the product of the distances in a group of $k$ points: if the lists of $p$ differ, the difference of the sums of $e^{-tp}$ takes both signs. Same for $e^{-(tp)^{2}}$ | `LEAN_VERIFIED` | `NoWinner.twins_exp`, `NoWinner.twins_bell`, note 34. The general fact on lists is close to known results |
+| TRI-59 | If the test on partial products succeeds for the products of $n$ terms, the same twin has the larger sum of $p^{s}$ for every real $s$. For {0, 2, 3, 5, 9, 10, 15} and {0, 2, 5, 6, 7, 12, 15}, one copy fails and two are enough | `LEAN_VERIFIED`, with $\le$ | `Copies.copies`, `Copies.example_wins`, note 35 |
+| TRI-60 | The sum of $e^{-tp}$ changes winner at most as often as the sum of $e^{-(tp)^{2}}$, and this one at most as often as the count of the $p$ below a limit | Written proof, not in Lean | note 35, section 1 |
 | TRI-41 | A balanced block does not see the order of the waits; two states are always balanced when both exchanges are possible, three states can fail | `LEAN_VERIFIED`; the condition is Kolmogorov's criterion, `KNOWN` | `Arrow.no_arrow`, note 27 |
 | TRI-42 | Distances are the loops with two steps, and oriented triples the loops with three steps, of one matrix; a flip conjugates them | `WRITTEN_PROOF`; `KNOWN` as the triplet invariants of crystallography | note 27, section 5 |
 | TRI-12 | TRI-3 in the plane, knowing only the *lengths* | `REFUTED` | note 08 |

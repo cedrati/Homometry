@@ -1,4 +1,4 @@
-43 files with theorems, 1120 theorems (some written by Lean itself).
+44 files with theorems, 1158 theorems (some written by Lean itself).
 Homometry.AtLeastFour.Factorisation: 3
 Homometry.AtLeastFour.Trois0: 174
 Homometry.AtLeastFour.Trois3: 7
@@ -42,4 +42,5 @@ Homometry.SideNotes.Miroirs: 4
 Homometry.SideNotes.ThR: 3
 Homometry.Winner.WhoWins: 40
 Homometry.Winner.NoWinner: 14
+Homometry.Winner.Copies: 38
 They only use propext, Classical.choice and Quot.sound.

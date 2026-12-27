@@ -1,0 +1,7 @@
+'Copies.sum_exp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Copies.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Copies.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Copies.check_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Copies.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Copies.one_copy_fails' depends on axioms: [propext, Classical.choice]
+'Copies.example_wins' depends on axioms: [propext, Classical.choice, Quot.sound]

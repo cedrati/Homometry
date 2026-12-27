@@ -98,6 +98,16 @@ The [main note](triples/notes/01_main_note.md) lists its own references, includi
 | Cai, Wu, *Characterization of life distributions under some generalized stochastic orderings*, J. Appl. Probab. 34 (1997), 711–719 | The same question. Abstract only |
 | Cohn, Kumar, *Universally optimal distribution of points on spheres*, J. Amer. Math. Soc. 20 (2007) ([arXiv](https://arxiv.org/abs/math/0607446)) | One shape best for a whole class of forces. Read in part |
 
+## Copies and catalysts (note 35)
+
+| Reference | Why it matters here |
+| --- | --- |
+| Mu, Pomatto, Strack, Tamuz, *Laws of Large Numbers for Stochastic Orders* (2019) ([arXiv, version 1](https://arxiv.org/abs/1906.02838v1)) | Theorem 4: with enough copies, the test succeeds. Read in part |
+| Klimesh, *Inequalities that Collectively Completely Characterize the Catalytic Majorization Relation* (2007) ([arXiv](https://arxiv.org/abs/0709.3680)) | The exact condition for catalysts. Read in part |
+| Turgut, *Necessary and Sufficient Conditions for the Trumping Relation* (2007) ([arXiv](https://arxiv.org/abs/0707.0444)) | The same condition. Read in part |
+| Aubrun, Nechita, *Stochastic domination for iterated convolutions and catalytic majorization*, Ann. Inst. H. Poincaré Probab. Statist. 45 (2009), 611–625 ([arXiv](https://arxiv.org/abs/0707.0211)) | Copies and catalysts. Read in part |
+| Jensen, *Asymptotic majorization of finite probability distributions* (2019) ([arXiv](https://arxiv.org/abs/1808.05157)) | Large numbers of copies. Read in part |
+
 ## Tools from number theory
 
 | ID | Reference | Link | Used for |
