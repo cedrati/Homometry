@@ -89,6 +89,15 @@ The [main note](triples/notes/01_main_note.md) lists its own references, includi
 | Buja, Logan, Reeds, Shepp, *Inequalities and positive-definite functions arising from a problem in multidimensional scaling*, Ann. Statist. (1994) ([PDF](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Positive-definite-functions.pdf)) | Sums and differences of independent variables. Read in part |
 | Lifshits, Schilling, Tyurin, *A Probabilistic Inequality Related to Negative Definite Functions* (2012) ([arXiv](https://arxiv.org/abs/1205.1284)) | The same comparison, more general. Read in part |
 
+## Order between Laplace transforms (note 34)
+
+| Reference | Why it matters here |
+| --- | --- |
+| Vila, Nakano, Castro, *Tail representations for absolute, signed-power, inverse, and logarithmic moments* (2026) ([arXiv](https://arxiv.org/abs/2606.14019)) | Theorem 5.2 and Corollary 5.3: the integral of note 34 and the comparison of the means of the logarithm. Read in part |
+| Bhattacharjee, *Exponentiality within class L and stochastic equivalence of Laplace ordered survival times*, Probab. Engrg. Inform. Sci. 13 (1999), 201–207 ([DOI](https://doi.org/10.1017/S0269964899132066)) | When are two ordered variables equal in law? Abstract only |
+| Cai, Wu, *Characterization of life distributions under some generalized stochastic orderings*, J. Appl. Probab. 34 (1997), 711–719 | The same question. Abstract only |
+| Cohn, Kumar, *Universally optimal distribution of points on spheres*, J. Amer. Math. Soc. 20 (2007) ([arXiv](https://arxiv.org/abs/math/0607446)) | One shape best for a whole class of forces. Read in part |
+
 ## Tools from number theory
 
 | ID | Reference | Link | Used for |
