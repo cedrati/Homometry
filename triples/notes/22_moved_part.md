@@ -1,7 +1,7 @@
 # Twins by moving a part
 
 *Olivier Cedrati, with Claude (Anthropic). 25 December 2026.*
-*Status: sections 1 to 3 are written proofs; the last statement of section 3 rests on the computer search of note 19. Section 4 is a computation. Section 5 is open. Nothing here has been checked by Lean or by a human.*
+*Status: sections 1 to 3 are written proofs; the last statement of section 3 rests on the computer search of note 19. Section 4 is a computation. Section 5 is open. Section 6 is a conjecture supported by computation, except its last paragraph, which is a short proof. Nothing here has been checked by Lean or by a human.*
 
 The [family with seven triples](04_seven_triples_family.md) has a third description. Its twins are one necklace cut at two places, or one set in which a part of three points has moved.
 
@@ -65,5 +65,22 @@ The uniqueness of the family would follow from two statements.
 
 1. Among twins that differ by the move of three points, with 10 points or more, only the family has 7 unmatched triples or fewer. *Computed within the limits above, not proved.*
 2. **From 10 points up, exactly 7 unmatched triples force the move of three points.** *True for every pair up to diameter 32 ([search](../computations/extended_search/README.md)). We have no idea of a proof in general. For sets with a long full middle, [note 24](24_long_middle_tiles.md) gives the uniqueness directly, with a computer search.*
+
+## 6. A gap above 7
+
+*Added on 27 December 2026.* The table of section 4 is about the moves of three points. The same thing happens for all the pairs we know.
+
+> **Conjecture.** From 10 points up, twins have exactly 7 unmatched triples, or at least 10. There are only two exceptions: 9 with 12 points, and 8 with 15 points.
+
+Two searches found no other exception:
+
+- all pairs up to diameter 32 ([search](../computations/extended_search/README.md));
+- all pairs with a short factor, up to diameter 50 ([programs](../computations/levels/README.md)). This search is not complete.
+
+In the second one, up to scaling: the pairs with 7 are the family, one for each size from 10 to 45. There are 31 pairs with 8, all with 15 points, and one pair with 9, with 12 points. There are pairs with 10 for every size from 10 to 43, so 10 could not be replaced by 11.
+
+This is computed, not proved. It is stronger than "at least 7", but it does not say that the family is the only one with 7.
+
+**An image: energy.** Suppose that the energy of a set of particles is a sum over the pairs, which depends on the distances only. Then twins have the same energy. Add a sum over the triples, where each triple gives at most $\varepsilon$ in absolute value, and depends only on its shape. The matched triples cancel, so the energies of two twins differ by at most $2m\varepsilon$. For the family with 7, this is $14\varepsilon$, whatever the size.
 
 Programs: [`moved_part`](../computations/moved_part/README.md).
