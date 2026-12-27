@@ -129,5 +129,5 @@ The labels are defined in [CONTRIBUTING.md](../CONTRIBUTING.md). Only `LEAN_VERI
 ## Next steps
 
 1. Have the search for 4, 5 and 6 unmatched triples checked by someone else than Claude, or by Lean.
-2. Settle whether the family with exactly 7 is unique. [Note 24](notes/24_long_middle_tiles.md) treats the sets with a long full middle; for the others, [note 22](notes/22_moved_part.md) reduces it to two statements. The search of note 24 should be repeated by a program written by someone else.
+2. Settle whether the family with exactly 7 is unique. [Note 24](notes/24_long_middle_tiles.md) treats the sets with a long full middle; for the others, [note 22](notes/22_moved_part.md) reduces it to two statements. A [computation](computations/unique_seven/README.md) that could settle it is ready, but it has not been run. The search of note 24 should be repeated by a program written by someone else.
 3. Have the main note reviewed by a specialist.

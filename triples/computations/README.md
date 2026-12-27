@@ -29,6 +29,7 @@ This takes about 2 seconds and should accept the certificates for 2 and 3 unmatc
 | [`long_middle_tiles/`](long_middle_tiles/README.md) | Long full middle: the puzzle with red and blue edges, and all pairs with short ends |
 | [`price/`](price/README.md) | The lowest price of a twin, and why it does not explain 7 |
 | [`independent_check/`](independent_check/README.md) | A second, separately written search for 4, 5 and 6 unmatched triples: same lists, same result |
+| [`unique_seven/`](unique_seven/README.md) | **To run:** is the family with 7 the only one? About 45 hours of one core, in parts |
 | [`levels/`](levels/README.md) | How many pairs for each number of unmatched triples |
 | [`mod_three/`](mod_three/README.md) | Counting triples modulo 3, and products with empty axes |
 | [`deep_twins/`](deep_twins/README.md) | Which pairs can light not tell apart? The rules, their tests up to 29 layers, and the counterexamples to the first conjecture |
