@@ -1,7 +1,7 @@
 # A ladder of winners, and why some twins need a copy
 
 *Olivier Cedrati and Claude (Anthropic). 27 December 2026.*
-*Status: section 1 has a written proof, not checked by Lean. In section 2, Lean checks the test, the converse in Proposition 2 for sums of powers (both with $\le$), and the example ([`Copies`](../../Lean/Homometry/Winner/Copies.lean)). The direct part of Proposition 2 is a published theorem. The rest has a written proof only. The counts are [computed](../computations/ladder/README.md). All the tools are known; what we add is their use for twins.*
+*Status: section 1 has a written proof, not checked by Lean. In section 2, Lean checks the test, the converse in Proposition 2 for sums of powers (both with ≤), and the example ([`Copies`](../../Lean/Homometry/Winner/Copies.lean)). The direct part of Proposition 2 is a published theorem. The rest has a written proof only. The counts are [computed](../computations/ladder/README.md). All the tools are known; what we add is their use for twins.*
 
 Two sets are twins when they have the same distances, repetitions included, but not the same shape. Here the points are integers. For a group of three points, $p$ is the product of the three distances. We cancel the values of $p$ that the two sets share. Two lists remain, $a_{1}, \dots, a_{m}$ and $b_{1}, \dots, b_{m}$. They have no common value, they have the same length, and they have the same product ([note 32](32_three_body_energy.md)). We suppose that they are not empty.
 
@@ -28,10 +28,10 @@ So the winner changes with the exponential at most as often as with the bell, an
 
 *Proof.* We use one classical fact (Schoenberg, Karlin). Take a function $f$ on the line, piecewise continuous, not 0 everywhere, with a finite number of changes of sign, and its integral $F(x) = \int f(y)\thinspace e^{xy}\thinspace dy$, on an open interval where it converges. Then $F$ has at most as many zeros, with multiplicity, as $f$ has changes of sign. A change of variable that is increasing or decreasing, and positive factors in $x$ or in $y$, change nothing. The functions $E$, $B$ and $N$ are not 0 everywhere, because the two lists have no common value.
 
-- *From $E$ to $P$.* For $s \gt -1$ we have $\int_{0}^{\infty} E(t)\thinspace t^{s-1}\thinspace dt = \Gamma(s)\thinspace P(-s)$. The integral converges because $E(0) = 0$. The factor $\Gamma(s)$ is never 0 and has a simple pole at 0. So a zero of $P$ of order $m$ at 0 gives a zero of order $m - 1$, and the zeros of $P$ below 1 give the others.
-- *From $B$ to $P$.* In the same way, $\int_{0}^{\infty} B(t)\thinspace t^{s-1}\thinspace dt = \tfrac{1}{2}\Gamma(s/2)\thinspace P(-s)$ for $s \gt -2$, because $B(t)$ is at most of the order of $t^{2}$ near 0.
-- *From $B$ to $E$.* We have $e^{-x} = \pi^{-1/2} \int_{0}^{\infty} e^{-u}\thinspace u^{-1/2}\thinspace e^{-x^{2}/(4u)}\thinspace du$. Put $x = tp$ and $u = t^{2}/(4r^{2})$. Then $E(t)$ is an integral of $B(r)$ against $e^{-t^{2}/(4r^{2})}$, with positive factors in $t$ or in $r$.
-- *From $N$ to $B$.* We have $B(t) = \int_{0}^{\infty} N(x)\thinspace 2t^{2}x\thinspace e^{-t^{2}x^{2}}\thinspace dx$. ∎
+- From $E$ to $P$. For $s \gt -1$ we have $\int_{0}^{\infty} E(t)\thinspace t^{s-1}\thinspace dt = \Gamma(s)\thinspace P(-s)$. The integral converges because $E(0) = 0$. The factor $\Gamma(s)$ is never 0 and has a simple pole at 0. So a zero of $P$ of order $m$ at 0 gives a zero of order $m - 1$, and the zeros of $P$ below 1 give the others.
+- From $B$ to $P$. In the same way, $\int_{0}^{\infty} B(t)\thinspace t^{s-1}\thinspace dt = \tfrac{1}{2}\Gamma(s/2)\thinspace P(-s)$ for $s \gt -2$, because $B(t)$ is at most of the order of $t^{2}$ near 0.
+- From $B$ to $E$. We have $e^{-x} = \pi^{-1/2} \int_{0}^{\infty} e^{-u}\thinspace u^{-1/2}\thinspace e^{-x^{2}/(4u)}\thinspace du$. Put $x = tp$ and $u = t^{2}/(4r^{2})$. Then $E(t)$ is an integral of $B(r)$ against $e^{-t^{2}/(4r^{2})}$, with positive factors in $t$ or in $r$.
+- From $N$ to $B$. We have $B(t) = \int_{0}^{\infty} N(x)\thinspace 2t^{2}x\thinspace e^{-t^{2}x^{2}}\thinspace dx$. ∎
 
 ## 2. One winner for every power
 
